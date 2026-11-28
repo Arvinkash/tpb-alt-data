@@ -1,0 +1,598 @@
+brand,product,handle,product_type,created_at,published_at,variant,sku,mg,price,available,is_pouch
+FRE,Limited Edition 100 Thieves x FRE Vice Camo Travel Tin,fre-x-100t-premium-tin-gun-metal-copy,,2026-11-12T09:29:17-08:00,2026-11-19T09:13:58-08:00,Default Title,00840158652382,,1000.0,False,False
+FRE,FRE x 100 Thieves Gun Metal Tin,fre-x-100t-premium-tin-gun-metal,,2026-11-12T09:22:41-08:00,2026-11-19T09:13:57-08:00,Default Title,00840158652405,,89.99,True,False
+FRE,FRE x 100 Thieves Silver Tin,fre-x-100t-premium-tin-anodized-camo-copy,,2026-11-12T09:29:46-08:00,2026-11-19T09:13:45-08:00,Default Title,00840158652429,,89.99,True,False
+FRE,Heavyweight Oversized Tee,fre-logo-oversized-tee,,2026-10-14T15:38:25-07:00,2026-10-29T12:03:42-07:00,S,00840158652061,,29.99,True,False
+FRE,Heavyweight Oversized Tee,fre-logo-oversized-tee,,2026-10-14T15:38:25-07:00,2026-10-29T12:03:42-07:00,M,00840158652085,,29.99,True,False
+FRE,Heavyweight Oversized Tee,fre-logo-oversized-tee,,2026-10-14T15:38:25-07:00,2026-10-29T12:03:42-07:00,L,00840158652108,,29.99,True,False
+FRE,Heavyweight Oversized Tee,fre-logo-oversized-tee,,2026-10-14T15:38:25-07:00,2026-10-29T12:03:42-07:00,XL,00840158652122,,29.99,True,False
+FRE,Heavyweight Oversized Tee,fre-logo-oversized-tee,,2026-10-14T15:38:25-07:00,2026-10-29T12:03:42-07:00,2XL,00840158652146,,29.99,True,False
+FRE,Heavyweight Hoodie,fre-eagle-hoodie-charcoal,,2026-10-14T15:33:03-07:00,2026-10-29T12:03:40-07:00,XS,00840158652160,,69.99,True,False
+FRE,Heavyweight Hoodie,fre-eagle-hoodie-charcoal,,2026-10-14T15:33:03-07:00,2026-10-29T12:03:40-07:00,S,00840158652184,,69.99,True,False
+FRE,Heavyweight Hoodie,fre-eagle-hoodie-charcoal,,2026-10-14T15:33:03-07:00,2026-10-29T12:03:40-07:00,M,00840158652207,,69.99,True,False
+FRE,Heavyweight Hoodie,fre-eagle-hoodie-charcoal,,2026-10-14T15:33:03-07:00,2026-10-29T12:03:40-07:00,L,00840158652221,,69.99,True,False
+FRE,Heavyweight Hoodie,fre-eagle-hoodie-charcoal,,2026-10-14T15:33:03-07:00,2026-10-29T12:03:40-07:00,XL,00840158652245,,69.99,True,False
+FRE,Heavyweight Hoodie,fre-eagle-hoodie-charcoal,,2026-10-14T15:33:03-07:00,2026-10-29T12:03:40-07:00,2XL,00840158652269,,69.99,True,False
+FRE,Dark Camo Trucker Hat,fre-dark-camo-trucker-hat,,2026-10-14T15:23:30-07:00,2026-10-29T12:03:37-07:00,Default Title,00840158652009,,29.99,True,False
+FRE,Freedom Premium Bandana,freedom-bandana-white,,2026-10-14T15:15:27-07:00,2026-10-29T12:03:23-07:00,Default Title,00840158652023,,19.99,True,False
+FRE,Red Denim Mega Tote,fre-mega-tote-bag,,2026-10-14T15:27:18-07:00,2026-10-22T15:23:24-07:00,Default Title,00840158652047,,34.99,True,False
+FRE,FRE Labs Taster Bundle 12mg (5-Can Rolls),fre-labs-taster-bundle-12mg-5-can-rolls,Nicotine Pouches,2026-10-06T11:39:07-07:00,2026-10-06T12:16:03-07:00,Default Title,,12.0,99.99,True,True
+FRE,FRE Labs Taster Bundle 6mg (5-Can Rolls),fre-labs-taster-bundle-6mg-5-can-rolls,Nicotine Pouches,2026-10-06T12:05:51-07:00,2026-10-06T12:10:34-07:00,Default Title,,6.0,99.99,True,True
+FRE,FRE Labs Taster Bundle 12mg,fre-labs-taster-bundle-12mg,,2026-09-30T13:43:22-07:00,2026-09-30T13:50:45-07:00,Default Title,,12.0,22.99,True,False
+FRE,FRE Labs Taster Bundle 6mg,fre-labs-taster-bundle-6mg,,2026-09-30T11:45:19-07:00,2026-09-30T13:50:28-07:00,Default Title,,6.0,22.99,True,False
+FRE,Peach Mango Ice,peach-mango-ice,,2026-06-22T06:21:44-07:00,2026-09-30T00:12:14-07:00,6mg / Single Tin,00840158651187,6.0,5.29,True,True
+FRE,Peach Mango Ice,peach-mango-ice,,2026-06-22T06:21:44-07:00,2026-09-30T00:12:14-07:00,6mg / 5-Can Roll,00840158651194,6.0,24.99,True,True
+FRE,Peach Mango Ice,peach-mango-ice,,2026-06-22T06:21:44-07:00,2026-09-30T00:12:14-07:00,12mg / Single Tin,00840158651217,12.0,5.29,True,True
+FRE,Peach Mango Ice,peach-mango-ice,,2026-06-22T06:21:44-07:00,2026-09-30T00:12:14-07:00,12mg / 5-Can Roll,00840158651224,12.0,24.99,True,True
+FRE,Strawberry Kiwi Ice,strawberry-kiwi-ice,,2026-06-25T05:02:14-07:00,2026-09-16T00:06:58-07:00,6mg / Single Tin,00840158651064,6.0,5.29,True,True
+FRE,Strawberry Kiwi Ice,strawberry-kiwi-ice,,2026-06-25T05:02:14-07:00,2026-09-16T00:06:58-07:00,6mg / 5-Can Roll,00840158651071,6.0,24.99,True,True
+FRE,Strawberry Kiwi Ice,strawberry-kiwi-ice,,2026-06-25T05:02:14-07:00,2026-09-16T00:06:58-07:00,12mg / Single Tin,00840158651095,12.0,5.29,True,True
+FRE,Strawberry Kiwi Ice,strawberry-kiwi-ice,,2026-06-25T05:02:14-07:00,2026-09-16T00:06:58-07:00,12mg / 5-Can Roll,00840158651101,12.0,24.99,True,True
+FRE,Pink Lemonade Ice,pink-lemonade-ice,,2026-06-25T05:15:43-07:00,2026-09-01T23:57:56-07:00,6mg / Single Tin,00840158651125,6.0,5.29,True,True
+FRE,Pink Lemonade Ice,pink-lemonade-ice,,2026-06-25T05:15:43-07:00,2026-09-01T23:57:56-07:00,6mg / 5-Can Roll,00840158651132,6.0,24.99,True,True
+FRE,Pink Lemonade Ice,pink-lemonade-ice,,2026-06-25T05:15:43-07:00,2026-09-01T23:57:56-07:00,12mg / Single Tin,00840158651156,12.0,5.29,True,True
+FRE,Pink Lemonade Ice,pink-lemonade-ice,,2026-06-25T05:15:43-07:00,2026-09-01T23:57:56-07:00,12mg / 5-Can Roll,00840158651163,12.0,24.99,True,True
+FRE,Limited Edition Aerospace Grade Aluminum Tin - Magma,limited-edition-aerospace-grade-aluminum-tin-magma,,2026-08-19T11:42:38-07:00,2026-08-24T11:54:57-07:00,Default Title,00840158650906,,69.99,True,False
+FRE,Limited Edition Aerospace Grade Aluminum Tin - Obsidian,limited-edition-aerospace-grade-aluminum-tin-obsidian,,2026-08-19T10:49:16-07:00,2026-08-24T11:54:45-07:00,Default Title,00840158650883,,69.99,True,False
+FRE,Strawberry Mango Ice,strawberry-mango-ice,,2026-06-25T05:19:06-07:00,2026-08-18T19:17:45-07:00,6mg / Single Tin,00840158651248,6.0,5.29,True,True
+FRE,Strawberry Mango Ice,strawberry-mango-ice,,2026-06-25T05:19:06-07:00,2026-08-18T19:17:45-07:00,6mg / 5-Can Roll,00840158651255,6.0,24.99,True,True
+FRE,Strawberry Mango Ice,strawberry-mango-ice,,2026-06-25T05:19:06-07:00,2026-08-18T19:17:45-07:00,12mg / Single Tin,00840158651279,12.0,5.29,True,True
+FRE,Strawberry Mango Ice,strawberry-mango-ice,,2026-06-25T05:19:06-07:00,2026-08-18T19:17:45-07:00,12mg / 5-Can Roll,00840158651286,12.0,24.99,True,True
+FRE,FRE Premium Camo Metal Tin,fre-premium-camo-metal-tin,,2025-11-04T16:22:50-08:00,2026-08-03T16:05:20-07:00,Camouflage,00840158650517,,29.99,True,False
+FRE,FRE Gift Card,fre-gift-card,Nicotine Pouches,2025-02-05T11:46:11-08:00,2026-07-29T12:42:34-07:00,$10.00,,,10.0,True,True
+FRE,FRE Gift Card,fre-gift-card,Nicotine Pouches,2025-02-05T11:46:11-08:00,2026-07-29T12:42:34-07:00,$25.00,,,25.0,True,True
+FRE,FRE Gift Card,fre-gift-card,Nicotine Pouches,2025-02-05T11:46:11-08:00,2026-07-29T12:42:34-07:00,$50.00,,,50.0,True,True
+FRE,FRE Gift Card,fre-gift-card,Nicotine Pouches,2025-02-05T11:46:11-08:00,2026-07-29T12:42:34-07:00,$100.00,,,100.0,True,True
+FRE,Smooth Nicotine Pouches,smooth-nicotine-pouches,Nicotine Pouches,2026-07-14T16:17:38-07:00,2026-07-16T13:42:40-07:00,15mg / 5-Can Roll,00840158613833,15.0,25.99,True,True
+FRE,Smooth Nicotine Pouches,smooth-nicotine-pouches,Nicotine Pouches,2026-07-14T16:17:38-07:00,2026-07-16T13:42:40-07:00,15mg / Single Tin,00840158613826,15.0,5.69,True,True
+FRE,Smooth Nicotine Pouches,smooth-nicotine-pouches,Nicotine Pouches,2026-07-14T16:17:38-07:00,2026-07-16T13:42:40-07:00,12mg / 5-Can Roll,00840158613802,12.0,25.99,True,True
+FRE,Smooth Nicotine Pouches,smooth-nicotine-pouches,Nicotine Pouches,2026-07-14T16:17:38-07:00,2026-07-16T13:42:40-07:00,12mg / Single Tin,00840158613796,12.0,5.69,True,True
+FRE,Smooth Nicotine Pouches,smooth-nicotine-pouches,Nicotine Pouches,2026-07-14T16:17:38-07:00,2026-07-16T13:42:40-07:00,9mg / 5-Can Roll,00840158613772,9.0,25.99,True,True
+FRE,Smooth Nicotine Pouches,smooth-nicotine-pouches,Nicotine Pouches,2026-07-14T16:17:38-07:00,2026-07-16T13:42:40-07:00,9mg / Single Tin,00840158613765,9.0,5.69,True,True
+FRE,Smooth Nicotine Pouches,smooth-nicotine-pouches,Nicotine Pouches,2026-07-14T16:17:38-07:00,2026-07-16T13:42:40-07:00,6mg / Single Tin,00840158613734,6.0,5.69,True,True
+FRE,Smooth Nicotine Pouches,smooth-nicotine-pouches,Nicotine Pouches,2026-07-14T16:17:38-07:00,2026-07-16T13:42:40-07:00,6mg / 5-Can Roll,00840158613741,6.0,25.99,True,True
+FRE,Smooth Nicotine Pouches,smooth-nicotine-pouches,Nicotine Pouches,2026-07-14T16:17:38-07:00,2026-07-16T13:42:40-07:00,3mg / Single Tin,00840158613703,3.0,5.69,True,True
+FRE,Smooth Nicotine Pouches,smooth-nicotine-pouches,Nicotine Pouches,2026-07-14T16:17:38-07:00,2026-07-16T13:42:40-07:00,3mg / 5-Can Roll,00840158613710,3.0,25.99,True,True
+FRE,FRE Pool Float,fre-pool-float,,2026-05-27T12:30:12-07:00,2026-07-16T11:10:48-07:00,Default Title,00840158650869,,45.99,True,False
+FRE,GTPLAYER Gaming Chair,gaming-chair-ii,,2026-02-18T05:22:11-08:00,2026-06-26T15:44:57-07:00,Default Title,Gaming Chair II,,160.0,True,False
+FRE,Gaming Chair I,gaming-chair-i,,2026-02-18T05:28:54-08:00,2026-06-26T15:44:05-07:00,Default Title,Gaming Chair I,,180.0,True,False
+FRE,VR Headset,vr-headset,,2026-02-18T05:35:34-08:00,2026-06-26T15:39:30-07:00,Default Title,VR Headset,,350.0,True,False
+FRE,XCHIEF Knife Set,xchief-knife-set,,2026-02-18T05:38:13-08:00,2026-06-26T15:37:05-07:00,Default Title,XCHIEF Knife Set,,150.0,True,False
+FRE,Rooftop Tent,rooftop-tent,,2026-02-18T05:44:05-08:00,2026-06-26T15:33:10-07:00,Default Title,Rooftop Tent,,1600.0,True,False
+FRE,Sleeping Bag,sleeping-bag,,2026-02-18T05:48:57-08:00,2026-06-26T15:31:37-07:00,Default Title,Sleeping Bag,,200.0,True,False
+FRE,Xbox Series X Console,xbox-series-x-console,,2026-02-18T01:53:41-08:00,2026-06-25T20:47:11-07:00,Default Title,Xbox Series X Console,,600.0,True,False
+FRE,Travel Fishing Rods,travel-fishing-rods,,2026-02-18T05:42:52-08:00,2026-06-25T20:33:50-07:00,Default Title,Travel Fishing Rods,,125.0,True,False
+FRE,KastKing Tackle Backpack,kastking-tackle-backpack,,2026-02-18T05:39:27-08:00,2026-06-25T20:30:14-07:00,Default Title,KastKing Tackle Backpack,,100.0,True,False
+FRE,JBL Headphones,jbl-headphones,,2026-02-18T05:33:05-08:00,2026-06-25T20:28:47-07:00,Default Title,JBL Headphones,,50.0,True,False
+FRE,DJI Drone,dji-drone,,2026-02-18T05:34:29-08:00,2026-06-25T20:25:59-07:00,Default Title,DJI Drone,,350.0,True,False
+FRE,JBL Portable Speaker,jbl-portable-speaker,,2026-01-27T13:04:18-08:00,2026-06-25T20:22:36-07:00,red,JBL Speaker,,80.0,True,False
+FRE,Camping Chair,camping-chair,,2026-02-18T05:50:29-08:00,2026-06-25T20:18:19-07:00,Default Title,Camping Chair,,50.0,True,False
+FRE,Garmin Sat Phone,garmin-sat-phone,,2026-02-18T05:52:24-08:00,2026-06-25T20:16:29-07:00,Default Title,Garmin Sat Phone,,350.0,True,False
+FRE,Trekking Poles,trekking-poles,,2026-02-18T05:53:17-08:00,2026-06-25T20:15:21-07:00,Default Title,Trekking Poles,,65.0,True,False
+FRE,Portable Campfire,portable-campfire,,2026-02-18T05:54:43-08:00,2026-06-25T20:13:05-07:00,Default Title,Portable Campfire,,70.0,True,False
+FRE,YETI Cooler,yeti-cooler,,2026-02-18T05:55:43-08:00,2026-06-25T20:12:13-07:00,Default Title,YETI Cooler,,200.0,True,False
+FRE,Emergency Roadside Kit,emergency-roadside-kit,,2026-02-18T06:00:47-08:00,2026-06-25T20:09:45-07:00,Default Title,Emergency Roadside Kit,,70.0,True,False
+FRE,Callaway Golf Club Set,callaway-golf-club-set,,2026-02-18T06:01:48-08:00,2026-06-25T20:08:26-07:00,Default Title,Callaway Golf Club Set,,500.0,True,False
+FRE,Indoor Putting Green,indoor-putting-green,,2026-02-18T06:02:50-08:00,2026-06-25T20:07:40-07:00,Default Title,Indoor Putting Green,,70.0,True,False
+FRE,Cornhole Set,cornhole-set,,2026-02-18T06:04:21-08:00,2026-06-25T20:06:25-07:00,Default Title,Cornhole Set,,130.0,True,False
+FRE,Foosball Table,foosball-table,,2026-02-18T06:05:29-08:00,2026-06-25T20:04:29-07:00,Default Title,Foosball Table,,150.0,True,False
+FRE,PlayStation® 5 console,playstation-5-console,,2026-02-18T06:12:17-08:00,2026-06-25T19:58:55-07:00,Default Title,PlayStation® 5 console,,650.0,True,False
+FRE,Fitbit Inspire 3 Fitness Tracker,fitbit-inspire-3-fitness-tracker,,2026-02-18T06:08:01-08:00,2026-06-25T19:55:21-07:00,Default Title,Fitbit Inspire 3 Fitness Tracker,,100.0,True,False
+FRE,TheraGun Massage Gun,theragun-massage-gun,,2026-02-18T06:09:09-08:00,2026-06-25T19:53:57-07:00,Default Title,TheraGun Massage Gun,,160.0,True,False
+FRE,Cold Plunge,cold-plunge,,2026-02-18T06:06:28-08:00,2026-06-25T19:52:52-07:00,Default Title,Cold Plunge,,70.0,True,False
+FRE,BBQ Accessories Set,bbq-accessories-set,,2026-02-18T05:56:35-08:00,2026-06-25T19:51:00-07:00,Default Title,BBQ Accessories Set,,75.0,True,False
+FRE,Home Resistance Training Kit - All In One,home-resistance-training-kit,,2026-02-18T06:10:18-08:00,2026-06-25T18:31:11-07:00,Default Title,Home Resistance Training Kit,,50.0,True,False
+FRE,Electric Bike,electric-bike,,2026-02-18T05:59:02-08:00,2026-06-25T18:22:48-07:00,Default Title,Electric Bike,,400.0,True,False
+FRE,Mega Pack + LED Sign Bundle,mega-pack-led-sign-bundle,,2026-05-04T12:26:23-07:00,2026-06-22T11:26:15-07:00,Default Variant,,,148.99,True,False
+FRE,Blackberry Lemon Ice,blackberry-lemon-ice,,2026-06-12T06:13:12-07:00,2026-06-22T08:00:12-07:00,6mg / Single Tin,00840158651002,6.0,5.29,True,True
+FRE,Blackberry Lemon Ice,blackberry-lemon-ice,,2026-06-12T06:13:12-07:00,2026-06-22T08:00:12-07:00,6mg / 5-Can Roll,00840158651019,6.0,24.99,True,True
+FRE,Blackberry Lemon Ice,blackberry-lemon-ice,,2026-06-12T06:13:12-07:00,2026-06-22T08:00:12-07:00,12mg / Single Tin,00840158651033,12.0,5.29,True,True
+FRE,Blackberry Lemon Ice,blackberry-lemon-ice,,2026-06-12T06:13:12-07:00,2026-06-22T08:00:12-07:00,12mg / 5-Can Roll,00840158651040,12.0,24.99,True,True
+FRE,FRE Wintergreen Beanie,fre-wintergreen-beanie,,2026-06-10T11:20:22-07:00,2026-06-19T19:05:15-07:00,Default Title,00840158650647,,19.99,True,False
+FRE,FRE Red Slides,fre-red-slides,,2026-06-10T11:17:24-07:00,2026-06-19T19:05:14-07:00,S,00840158650661,,24.99,True,False
+FRE,FRE Red Slides,fre-red-slides,,2026-06-10T11:17:24-07:00,2026-06-19T19:05:14-07:00,M,00840158650685,,24.99,True,False
+FRE,FRE Red Slides,fre-red-slides,,2026-06-10T11:17:24-07:00,2026-06-19T19:05:14-07:00,L,00840158650708,,24.99,True,False
+FRE,FRE Red Slides,fre-red-slides,,2026-06-10T11:17:24-07:00,2026-06-19T19:05:14-07:00,XL,00840158650722,,24.99,True,False
+FRE,FRE Baseball Jersey,fre-baseball-jersey,,2026-06-10T11:14:47-07:00,2026-06-19T19:05:12-07:00,M,00840158650784,,50.0,True,False
+FRE,FRE Baseball Jersey,fre-baseball-jersey,,2026-06-10T11:14:47-07:00,2026-06-19T19:05:12-07:00,L,00840158650807,,50.0,True,False
+FRE,FRE Baseball Jersey,fre-baseball-jersey,,2026-06-10T11:14:47-07:00,2026-06-19T19:05:12-07:00,XL,00840158650821,,50.0,True,False
+FRE,FRE Baseball Jersey,fre-baseball-jersey,,2026-06-10T11:14:47-07:00,2026-06-19T19:05:12-07:00,2XL,00840158650845,,50.0,True,False
+FRE,FRE Corduroy Hat,fre-corduroy-hat,,2026-06-10T10:59:44-07:00,2026-06-19T19:05:11-07:00,Default Title,00840158650623,,24.99,True,False
+FRE,FRE Wintergreen Socks (2 pair),fre-socks-winter-pack,,2026-06-02T06:31:23-07:00,2026-06-19T19:05:10-07:00,Default Title,00840158650746,,19.99,True,False
+FRE,FRE OG Socks (2 pair),fre-socks-og-pack,,2026-06-02T06:30:25-07:00,2026-06-19T19:05:08-07:00,Default Title,00840158650760,,19.99,True,False
+FRE,Bulge Be Gone,bulge-be-gone,,2026-03-27T09:41:05-07:00,2026-06-11T02:18:24-07:00,Default Title,,,50.0,False,False
+FRE,Mega Pack & Inflatable bundle,mega-pack-inflatable-bundle,,2026-05-31T03:34:24-07:00,2026-06-01T01:52:44-07:00,Default Variant,,,35.99,True,False
+FRE,FRE Premium Rose Gold Metal Tin,fre-premium-rose-gold-metal-tin,,2026-05-26T16:26:15-07:00,2026-05-28T11:08:26-07:00,Default Title,00840158650562,,29.99,True,False
+FRE,FRE Slim Leopard Metal Tin,fre-slim-leopard-metal-tin,,2026-05-26T16:31:57-07:00,2026-05-28T11:08:18-07:00,Default Title,00840158650609,,29.99,True,False
+FRE,FRE Slim Black Crocodile Metal Tin,fre-premium-rose-gold-metal-tin-copy,,2026-05-26T16:29:06-07:00,2026-05-28T11:08:11-07:00,Default Title,00840158650586,,29.99,True,False
+FRE,FRE Inflatable - Original,fre-inflatable-original,,2026-05-15T12:33:19-07:00,2026-05-26T12:35:04-07:00,Default Title,00111116943300,,19.99,True,False
+FRE,FRE Inflatable - Mint,fre-inflatable-mint,,2026-05-15T12:33:05-07:00,2026-05-26T12:34:54-07:00,Default Title,00111116943317,,19.99,True,False
+FRE,FRE LED Sign,fre-led-sign,,2026-04-28T17:19:30-07:00,2026-04-29T10:59:48-07:00,Default Title,00333336943285,,139.99,True,False
+FRE,Watermelon Mega Pack Bundle - 12MG,watermelon-mega-pack-bundle-12mg,,2026-04-21T12:15:39-07:00,2026-04-21T13:13:29-07:00,Default Title,,12.0,69.99,True,False
+FRE,Watermelon Mega Pack Bundle - 15MG,watermelon-mega-pack-bundle-15mg,,2026-04-21T12:20:13-07:00,2026-04-21T13:13:16-07:00,Default Title,,15.0,69.99,True,False
+FRE,Watermelon Mega Pack Bundle - 3MG,watermelon-mega-pack-bundle-3mg,,2026-04-15T02:01:50-07:00,2026-04-15T11:09:33-07:00,Default Title,,3.0,69.99,True,False
+FRE,Watermelon Mega Pack Bundle - 6MG,watermelon-mega-pack-bundle-6mg,,2026-04-15T01:57:05-07:00,2026-04-15T11:09:23-07:00,Default Title,,6.0,69.99,True,False
+FRE,Watermelon Mega Pack Bundle - 9MG,watermelon-mega-pack-bundle-9mg,,2026-04-15T01:46:49-07:00,2026-04-15T11:09:10-07:00,Default Title,,9.0,69.99,True,False
+FRE,FRE Forty Flavor Bundle (40 Cans),the-fre-forty-flavor-bundle-40-cans,,2026-03-03T12:02:46-08:00,2026-03-05T14:25:06-08:00,Default Title,10840158650545,,150.0,True,False
+FRE,Mint Mixer Bundle 6mg (8 Cans),mint-mixer-bundle-6mg-8-cans,Nicotine Pouches,2025-12-11T09:11:53-08:00,2025-12-11T09:14:59-08:00,Default Title,,6.0,39.99,True,True
+FRE,Mint Mixer Bundle 6mg (10 Cans),mint-mixer-bundle-6mg-10-cans,Nicotine Pouches,2025-12-11T09:04:13-08:00,2025-12-11T09:07:51-08:00,Default Title,,6.0,48.99,True,True
+FRE,Mega Pack Bundle - 9MG,mega-pack-bundle-9mg,,2025-10-15T11:28:15-07:00,2025-10-15T11:45:26-07:00,Default Title,,9.0,69.99,True,False
+FRE,Watermelon Nicotine Pouches,watermelon-nicotine-pouches,Nicotine Pouches,2025-09-18T14:24:44-07:00,2025-10-01T18:57:05-07:00,15mg / 5-Can Roll,00840158650340,15.0,25.99,True,True
+FRE,Watermelon Nicotine Pouches,watermelon-nicotine-pouches,Nicotine Pouches,2025-09-18T14:24:44-07:00,2025-10-01T18:57:05-07:00,15mg / Single Tin,00840158650333,15.0,5.69,True,True
+FRE,Watermelon Nicotine Pouches,watermelon-nicotine-pouches,Nicotine Pouches,2025-09-18T14:24:44-07:00,2025-10-01T18:57:05-07:00,15mg / 100-Count Pack,00840158650487,15.0,25.99,True,True
+FRE,Watermelon Nicotine Pouches,watermelon-nicotine-pouches,Nicotine Pouches,2025-09-18T14:24:44-07:00,2025-10-01T18:57:05-07:00,12mg / 5-Can Roll,00840158650319,12.0,25.99,True,True
+FRE,Watermelon Nicotine Pouches,watermelon-nicotine-pouches,Nicotine Pouches,2025-09-18T14:24:44-07:00,2025-10-01T18:57:05-07:00,12mg / Single Tin,00840158650302,12.0,5.69,True,True
+FRE,Watermelon Nicotine Pouches,watermelon-nicotine-pouches,Nicotine Pouches,2025-09-18T14:24:44-07:00,2025-10-01T18:57:05-07:00,12mg / 100-Count Pack,00840158650456,12.0,25.99,True,True
+FRE,Watermelon Nicotine Pouches,watermelon-nicotine-pouches,Nicotine Pouches,2025-09-18T14:24:44-07:00,2025-10-01T18:57:05-07:00,9mg / 5-Can Roll,00840158650289,9.0,25.99,True,True
+FRE,Watermelon Nicotine Pouches,watermelon-nicotine-pouches,Nicotine Pouches,2025-09-18T14:24:44-07:00,2025-10-01T18:57:05-07:00,9mg / Single Tin,00840158650272,9.0,5.69,True,True
+FRE,Watermelon Nicotine Pouches,watermelon-nicotine-pouches,Nicotine Pouches,2025-09-18T14:24:44-07:00,2025-10-01T18:57:05-07:00,9mg / 100-Count Pack,00840158650425,9.0,25.99,True,True
+FRE,Watermelon Nicotine Pouches,watermelon-nicotine-pouches,Nicotine Pouches,2025-09-18T14:24:44-07:00,2025-10-01T18:57:05-07:00,6mg / 100-Count Pack,00840158650395,6.0,25.99,True,True
+FRE,Watermelon Nicotine Pouches,watermelon-nicotine-pouches,Nicotine Pouches,2025-09-18T14:24:44-07:00,2025-10-01T18:57:05-07:00,3mg / 100-Count Pack,00840158650364,3.0,25.99,True,True
+FRE,Watermelon Nicotine Pouches,watermelon-nicotine-pouches,Nicotine Pouches,2025-09-18T14:24:44-07:00,2025-10-01T18:57:05-07:00,6mg / Single Tin,00840158650241,6.0,5.69,True,True
+FRE,Watermelon Nicotine Pouches,watermelon-nicotine-pouches,Nicotine Pouches,2025-09-18T14:24:44-07:00,2025-10-01T18:57:05-07:00,6mg / 5-Can Roll,00840158650258,6.0,25.99,True,True
+FRE,Watermelon Nicotine Pouches,watermelon-nicotine-pouches,Nicotine Pouches,2025-09-18T14:24:44-07:00,2025-10-01T18:57:05-07:00,3mg / Single Tin,00840158650210,3.0,5.69,True,True
+FRE,Watermelon Nicotine Pouches,watermelon-nicotine-pouches,Nicotine Pouches,2025-09-18T14:24:44-07:00,2025-10-01T18:57:05-07:00,3mg / 5-Can Roll,00840158650227,3.0,14.99,True,True
+FRE,FRE Motto Tee - Black,fre-power-feel-flavor-tee,,2025-04-21T14:04:49-07:00,2025-09-17T10:11:48-07:00,Medium,00840158650036,,29.99,False,False
+FRE,FRE Motto Tee - Black,fre-power-feel-flavor-tee,,2025-04-21T14:04:49-07:00,2025-09-17T10:11:48-07:00,Large,00840158650050,,29.99,False,False
+FRE,FRE Motto Tee - Black,fre-power-feel-flavor-tee,,2025-04-21T14:04:49-07:00,2025-09-17T10:11:48-07:00,X-Large,00840158650074,,29.99,False,False
+FRE,FRE Motto Tee - Black,fre-power-feel-flavor-tee,,2025-04-21T14:04:49-07:00,2025-09-17T10:11:48-07:00,XX-Large,00840158650098,,29.99,False,False
+FRE,FRE Motto Hoodie - Red,fre-hoodie,,2025-04-21T13:55:43-07:00,2025-09-17T10:11:47-07:00,Medium,00840158650111,,49.99,True,False
+FRE,FRE Motto Hoodie - Red,fre-hoodie,,2025-04-21T13:55:43-07:00,2025-09-17T10:11:47-07:00,Large,00840158650135,,49.99,False,False
+FRE,FRE Motto Hoodie - Red,fre-hoodie,,2025-04-21T13:55:43-07:00,2025-09-17T10:11:47-07:00,X-Large,00840158650159,,49.99,False,False
+FRE,FRE Motto Hoodie - Red,fre-hoodie,,2025-04-21T13:55:43-07:00,2025-09-17T10:11:47-07:00,XX-Large,00840158650173,,49.99,True,False
+FRE,Mega Pack Bundle - 3MG,mega-pack-bundle-3mg,Nicotine Pouches,2025-08-26T16:07:20-07:00,2025-08-26T16:11:57-07:00,Default Title,,3.0,69.99,True,True
+FRE,Mega Pack Bundle - 15MG,mega-pack-bundle-15mg,Nicotine Pouches,2025-08-26T15:31:31-07:00,2025-08-26T15:39:01-07:00,Default Title,,15.0,69.99,True,True
+FRE,Pick 5 Cans Bundle,pick-5-cans-bundle,,2025-04-28T11:46:51-07:00,2025-07-21T15:17:19-07:00,Default Variant,,,0.0,True,False
+FRE,Mega Pack + Premium Tin Bundle,mega-pack-premium-tin-bundle,,2025-06-18T05:18:09-07:00,2025-06-18T05:18:10-07:00,Default Variant,,,0.0,False,False
+FRE,Pick 5 Bundle,custom-5-can-bundle,,2025-03-26T12:44:12-07:00,2025-05-13T04:51:44-07:00,Default Variant,,,0.0,True,False
+FRE,FRE Slim Black Metal Tin,fre-slim-black-metal-tin,,2025-03-24T11:07:18-07:00,2025-05-12T13:05:57-07:00,black,00840158615530,,24.99,True,False
+FRE,FRE Premium Silver Metal Tin,fre-premium-metal-tin-silver,,2025-04-28T16:57:31-07:00,2025-04-28T17:00:01-07:00,silver,00840158615479,,29.99,False,False
+FRE,FRE Slim Green Metal Tin,fre-slim-metal-tin-green,,2025-04-28T16:50:46-07:00,2025-04-28T16:55:58-07:00,green,00840158615554,,24.99,True,False
+FRE,Original Nicotine Pouches,original-nicotine-pouches,Nicotine Pouches,2025-03-24T10:09:21-07:00,2025-03-25T12:00:29-07:00,15mg / 5-Can Roll,00840158615158,15.0,25.99,True,True
+FRE,Original Nicotine Pouches,original-nicotine-pouches,Nicotine Pouches,2025-03-24T10:09:21-07:00,2025-03-25T12:00:29-07:00,15mg / Single Tin,00840158615141,15.0,5.69,True,True
+FRE,Original Nicotine Pouches,original-nicotine-pouches,Nicotine Pouches,2025-03-24T10:09:21-07:00,2025-03-25T12:00:29-07:00,15mg / 100-Count Pack,00840158615295,15.0,25.99,True,True
+FRE,Original Nicotine Pouches,original-nicotine-pouches,Nicotine Pouches,2025-03-24T10:09:21-07:00,2025-03-25T12:00:29-07:00,12mg / 5-Can Roll,00840158615127,12.0,25.99,True,True
+FRE,Original Nicotine Pouches,original-nicotine-pouches,Nicotine Pouches,2025-03-24T10:09:21-07:00,2025-03-25T12:00:29-07:00,12mg / Single Tin,00840158615110,12.0,5.69,True,True
+FRE,Original Nicotine Pouches,original-nicotine-pouches,Nicotine Pouches,2025-03-24T10:09:21-07:00,2025-03-25T12:00:29-07:00,12mg / 100-Count Pack,00840158615264,12.0,25.99,True,True
+FRE,Original Nicotine Pouches,original-nicotine-pouches,Nicotine Pouches,2025-03-24T10:09:21-07:00,2025-03-25T12:00:29-07:00,9mg / 5-Can Roll,00840158615097,9.0,14.99,True,True
+FRE,Original Nicotine Pouches,original-nicotine-pouches,Nicotine Pouches,2025-03-24T10:09:21-07:00,2025-03-25T12:00:29-07:00,9mg / Single Tin,00840158615080,9.0,5.69,True,True
+FRE,Original Nicotine Pouches,original-nicotine-pouches,Nicotine Pouches,2025-03-24T10:09:21-07:00,2025-03-25T12:00:29-07:00,9mg / 100-Count Pack,00840158615233,9.0,25.99,False,True
+FRE,Original Nicotine Pouches,original-nicotine-pouches,Nicotine Pouches,2025-03-24T10:09:21-07:00,2025-03-25T12:00:29-07:00,6mg / 5-Can Roll,00840158615066,6.0,14.99,True,True
+FRE,Original Nicotine Pouches,original-nicotine-pouches,Nicotine Pouches,2025-03-24T10:09:21-07:00,2025-03-25T12:00:29-07:00,6mg / Single Tin,00840158615059,6.0,5.69,True,True
+FRE,Original Nicotine Pouches,original-nicotine-pouches,Nicotine Pouches,2025-03-24T10:09:21-07:00,2025-03-25T12:00:29-07:00,6mg / 100-Count Pack,00840158615202,6.0,25.99,True,True
+FRE,Original Nicotine Pouches,original-nicotine-pouches,Nicotine Pouches,2025-03-24T10:09:21-07:00,2025-03-25T12:00:29-07:00,3mg / 5-Can Roll,00840158615035,3.0,25.99,True,True
+FRE,Original Nicotine Pouches,original-nicotine-pouches,Nicotine Pouches,2025-03-24T10:09:21-07:00,2025-03-25T12:00:29-07:00,3mg / Single Tin,00840158615028,3.0,5.69,True,True
+FRE,Original Nicotine Pouches,original-nicotine-pouches,Nicotine Pouches,2025-03-24T10:09:21-07:00,2025-03-25T12:00:29-07:00,3mg / 100-Count Pack,00840158615172,3.0,25.99,True,True
+FRE,Mint Mixer Bundle - 3mg (10 Cans),mint-mixer-bundle-3mg-10-cans,Nicotine Pouches,2025-02-24T15:48:09-08:00,2025-02-24T15:53:47-08:00,Default Title,,3.0,48.99,True,True
+FRE,Mega Pack Bundle - 6MG,mega-pack-bundle-6mg,,2025-02-10T12:10:24-08:00,2025-02-10T12:14:02-08:00,Default Title,,6.0,69.99,True,False
+FRE,Mega Pack Bundle - 12MG,mega-pack-bundle-12mg,Nicotine Pouches,2025-02-10T11:39:50-08:00,2025-02-10T11:58:39-08:00,Default Title,,12.0,69.99,True,True
+FRE,Variety Bundle - 15mg (8 Cans),variety-bundle-15mg,Nicotine Pouches,2024-11-20T15:31:25-08:00,2024-11-20T15:33:44-08:00,Default Title,,15.0,39.99,True,True
+FRE,Variety Bundle - 12mg (8 Cans),variety-bundle-12mg,Nicotine Pouches,2024-11-20T15:27:17-08:00,2024-11-20T15:29:34-08:00,Default Title,,12.0,39.99,True,True
+FRE,Variety Bundle - 9mg (8 Cans),variety-bundle-9mg,Nicotine Pouches,2024-11-20T15:18:45-08:00,2024-11-20T15:25:14-08:00,Default Title,,9.0,39.99,True,True
+FRE,Sweet & Mint Bundle - 15mg (10 Cans),sweet-mint-bundle-15mg,,2024-11-14T13:14:21-08:00,2024-11-14T13:15:18-08:00,Default Title,,15.0,48.99,True,False
+FRE,Sweet & Mint Bundle - 12mg (10 Cans),sweet-mint-bundle-12mg,Nicotine Pouches,2024-11-14T13:12:16-08:00,2024-11-14T13:13:33-08:00,Default Title,,12.0,48.99,True,True
+FRE,Sweet & Mint Bundle - 9mg (10 Cans),sweet-mint-bundle-9mg,Nicotine Pouches,2024-11-14T13:10:18-08:00,2024-11-14T13:11:17-08:00,Default Title,,9.0,48.99,True,True
+FRE,Mint Mixer Bundle - 15mg (10 Cans),mint-mixer-bundle-15mg-1,Nicotine Pouches,2024-11-14T13:05:51-08:00,2024-11-14T13:06:45-08:00,Default Title,,15.0,48.99,True,True
+FRE,Mint Mixer Bundle - 12mg (10 Cans),mint-mixer-bundle-12mg-1,,2024-11-14T12:51:20-08:00,2024-11-14T12:52:33-08:00,Default Title,,12.0,48.99,True,False
+FRE,Mint Mixer Bundle - 9mg (10 Cans),mint-mixer-bundle,Nicotine Pouches,2024-11-14T10:46:26-08:00,2024-11-14T12:47:36-08:00,Default Title,,9.0,48.99,True,True
+FRE,Mint Nicotine Pouches,mint-nicotine-pouch,Nicotine Pouches,2024-03-27T13:17:10-07:00,2024-07-10T11:08:02-07:00,15mg / 5-Can Roll,00840158609720,15.0,25.99,True,True
+FRE,Mint Nicotine Pouches,mint-nicotine-pouch,Nicotine Pouches,2024-03-27T13:17:10-07:00,2024-07-10T11:08:02-07:00,15mg / Single Tin,00840158609713,15.0,5.69,True,True
+FRE,Mint Nicotine Pouches,mint-nicotine-pouch,Nicotine Pouches,2024-03-27T13:17:10-07:00,2024-07-10T11:08:02-07:00,15mg** / Single Tin,,15.0,5.69,False,True
+FRE,Mint Nicotine Pouches,mint-nicotine-pouch,Nicotine Pouches,2024-03-27T13:17:10-07:00,2024-07-10T11:08:02-07:00,12mg / 5-Can Roll,00840158608396,12.0,25.99,True,True
+FRE,Mint Nicotine Pouches,mint-nicotine-pouch,Nicotine Pouches,2024-03-27T13:17:10-07:00,2024-07-10T11:08:02-07:00,12mg / 100-Count Pack,00840158614816,12.0,25.99,True,True
+FRE,Mint Nicotine Pouches,mint-nicotine-pouch,Nicotine Pouches,2024-03-27T13:17:10-07:00,2024-07-10T11:08:02-07:00,12mg / Single Tin,00840158608389,12.0,5.69,True,True
+FRE,Mint Nicotine Pouches,mint-nicotine-pouch,Nicotine Pouches,2024-03-27T13:17:10-07:00,2024-07-10T11:08:02-07:00,12mg** / Single Tin,,12.0,5.69,False,True
+FRE,Mint Nicotine Pouches,mint-nicotine-pouch,Nicotine Pouches,2024-03-27T13:17:10-07:00,2024-07-10T11:08:02-07:00,9mg / 5-Can Roll,00840158608273,9.0,25.99,True,True
+FRE,Mint Nicotine Pouches,mint-nicotine-pouch,Nicotine Pouches,2024-03-27T13:17:10-07:00,2024-07-10T11:08:02-07:00,9mg / Single Tin,00840158608266,9.0,5.69,True,True
+FRE,Mint Nicotine Pouches,mint-nicotine-pouch,Nicotine Pouches,2024-03-27T13:17:10-07:00,2024-07-10T11:08:02-07:00,9mg** / Single Tin,,9.0,5.69,False,True
+FRE,Mint Nicotine Pouches,mint-nicotine-pouch,Nicotine Pouches,2024-03-27T13:17:10-07:00,2024-07-10T11:08:02-07:00,6mg / 5-Can Roll,00840158608631,6.0,25.99,True,True
+FRE,Mint Nicotine Pouches,mint-nicotine-pouch,Nicotine Pouches,2024-03-27T13:17:10-07:00,2024-07-10T11:08:02-07:00,6mg / 100-Count Pack,00840158614571,6.0,25.99,True,True
+FRE,Mint Nicotine Pouches,mint-nicotine-pouch,Nicotine Pouches,2024-03-27T13:17:10-07:00,2024-07-10T11:08:02-07:00,6mg / Single Tin,00840158608624,6.0,5.69,True,True
+FRE,Mint Nicotine Pouches,mint-nicotine-pouch,Nicotine Pouches,2024-03-27T13:17:10-07:00,2024-07-10T11:08:02-07:00,3mg / 5-Can Roll,00840158608518,3.0,25.99,True,True
+FRE,Mint Nicotine Pouches,mint-nicotine-pouch,Nicotine Pouches,2024-03-27T13:17:10-07:00,2024-07-10T11:08:02-07:00,3mg / Single Tin,00840158608501,3.0,5.69,True,True
+FRE,Mint Nicotine Pouches,mint-nicotine-pouch,Nicotine Pouches,2024-03-27T13:17:10-07:00,2024-07-10T11:08:02-07:00,15mg / 100-Count Pack,00840158614939,15.0,25.99,True,True
+FRE,Mint Nicotine Pouches,mint-nicotine-pouch,Nicotine Pouches,2024-03-27T13:17:10-07:00,2024-07-10T11:08:02-07:00,9mg / 100-Count Pack,00840158614694,9.0,25.99,True,True
+FRE,Mint Nicotine Pouches,mint-nicotine-pouch,Nicotine Pouches,2024-03-27T13:17:10-07:00,2024-07-10T11:08:02-07:00,3mg / 100-Count Pack,00840158614458,3.0,25.99,True,True
+FRE,Lush Nicotine Pouches,lush,Nicotine Pouches,2020-11-19T07:55:07-08:00,2024-02-20T07:51:38-08:00,15mg / 5-Can Roll,00840158609812,15.0,25.99,True,True
+FRE,Lush Nicotine Pouches,lush,Nicotine Pouches,2020-11-19T07:55:07-08:00,2024-02-20T07:51:38-08:00,15mg / Single Tin,00840158609805,15.0,5.69,True,True
+FRE,Lush Nicotine Pouches,lush,Nicotine Pouches,2020-11-19T07:55:07-08:00,2024-02-20T07:51:38-08:00,15mg / 100-Count Pack,00840158614908,15.0,25.99,True,True
+FRE,Lush Nicotine Pouches,lush,Nicotine Pouches,2020-11-19T07:55:07-08:00,2024-02-20T07:51:38-08:00,15mg** / Single Tin,,15.0,5.69,False,True
+FRE,Lush Nicotine Pouches,lush,Nicotine Pouches,2020-11-19T07:55:07-08:00,2024-02-20T07:51:38-08:00,15mg** / 100-Count Pack,,15.0,25.99,False,True
+FRE,Lush Nicotine Pouches,lush,Nicotine Pouches,2020-11-19T07:55:07-08:00,2024-02-20T07:51:38-08:00,12mg / 5-Can Roll,00840158609294,12.0,25.99,True,True
+FRE,Lush Nicotine Pouches,lush,Nicotine Pouches,2020-11-19T07:55:07-08:00,2024-02-20T07:51:38-08:00,12mg / Single Tin,00840158609287,12.0,5.69,True,True
+FRE,Lush Nicotine Pouches,lush,Nicotine Pouches,2020-11-19T07:55:07-08:00,2024-02-20T07:51:38-08:00,12mg / 100-Count Pack,00840158614786,12.0,25.99,True,True
+FRE,Lush Nicotine Pouches,lush,Nicotine Pouches,2020-11-19T07:55:07-08:00,2024-02-20T07:51:38-08:00,12mg** / Single Tin,,12.0,5.69,False,True
+FRE,Lush Nicotine Pouches,lush,Nicotine Pouches,2020-11-19T07:55:07-08:00,2024-02-20T07:51:38-08:00,12mg** / 100-Count Pack,,12.0,25.99,False,True
+FRE,Lush Nicotine Pouches,lush,Nicotine Pouches,2020-11-19T07:55:07-08:00,2024-02-20T07:51:38-08:00,9mg / 5-Can Roll,00840158609232,9.0,14.99,True,True
+FRE,Lush Nicotine Pouches,lush,Nicotine Pouches,2020-11-19T07:55:07-08:00,2024-02-20T07:51:38-08:00,9mg / Single Tin,00840158609225,9.0,5.69,True,True
+FRE,Lush Nicotine Pouches,lush,Nicotine Pouches,2020-11-19T07:55:07-08:00,2024-02-20T07:51:38-08:00,9mg / 100-Count Pack,00840158614663,9.0,25.99,True,True
+FRE,Lush Nicotine Pouches,lush,Nicotine Pouches,2020-11-19T07:55:07-08:00,2024-02-20T07:51:38-08:00,9mg** / Single Tin,,9.0,5.69,False,True
+FRE,Lush Nicotine Pouches,lush,Nicotine Pouches,2020-11-19T07:55:07-08:00,2024-02-20T07:51:38-08:00,9mg** / 100-Count Pack,,9.0,25.99,False,True
+FRE,Lush Nicotine Pouches,lush,Nicotine Pouches,2020-11-19T07:55:07-08:00,2024-02-20T07:51:38-08:00,6mg / 100-Count Pack,00840158614540,6.0,25.99,True,True
+FRE,Lush Nicotine Pouches,lush,Nicotine Pouches,2020-11-19T07:55:07-08:00,2024-02-20T07:51:38-08:00,3mg / 100-Count Pack,00840158614427,3.0,14.99,True,True
+FRE,Lush Nicotine Pouches,lush,Nicotine Pouches,2020-11-19T07:55:07-08:00,2024-02-20T07:51:38-08:00,6mg / Single Tin,00840158609102,6.0,5.69,True,True
+FRE,Lush Nicotine Pouches,lush,Nicotine Pouches,2020-11-19T07:55:07-08:00,2024-02-20T07:51:38-08:00,6mg / 5-Can Roll,00840158609119,6.0,25.99,True,True
+FRE,Lush Nicotine Pouches,lush,Nicotine Pouches,2020-11-19T07:55:07-08:00,2024-02-20T07:51:38-08:00,3mg / Single Tin,00840158609164,3.0,5.69,True,True
+FRE,Lush Nicotine Pouches,lush,Nicotine Pouches,2020-11-19T07:55:07-08:00,2024-02-20T07:51:38-08:00,3mg / 5-Can Roll,00840158609171,3.0,25.99,True,True
+FRE,Sweet Nicotine Pouches,sweet,Nicotine Pouches,2021-03-22T16:49:03-07:00,2024-02-20T07:51:19-08:00,15mg / 5-Can Roll,00840158609751,15.0,25.99,True,True
+FRE,Sweet Nicotine Pouches,sweet,Nicotine Pouches,2021-03-22T16:49:03-07:00,2024-02-20T07:51:19-08:00,15mg / Single Tin,00840158609744,15.0,5.69,True,True
+FRE,Sweet Nicotine Pouches,sweet,Nicotine Pouches,2021-03-22T16:49:03-07:00,2024-02-20T07:51:19-08:00,15mg / 100-Count Pack,00840158614960,15.0,25.99,True,True
+FRE,Sweet Nicotine Pouches,sweet,Nicotine Pouches,2021-03-22T16:49:03-07:00,2024-02-20T07:51:19-08:00,15mg** / Single Tin,,15.0,5.69,False,True
+FRE,Sweet Nicotine Pouches,sweet,Nicotine Pouches,2021-03-22T16:49:03-07:00,2024-02-20T07:51:19-08:00,12mg / 5-Can Roll,00840158608426,12.0,25.99,True,True
+FRE,Sweet Nicotine Pouches,sweet,Nicotine Pouches,2021-03-22T16:49:03-07:00,2024-02-20T07:51:19-08:00,12mg / Single Tin,00840158608419,12.0,5.69,True,True
+FRE,Sweet Nicotine Pouches,sweet,Nicotine Pouches,2021-03-22T16:49:03-07:00,2024-02-20T07:51:19-08:00,12mg / 100-Count Pack,00840158614847,12.0,25.99,True,True
+FRE,Sweet Nicotine Pouches,sweet,Nicotine Pouches,2021-03-22T16:49:03-07:00,2024-02-20T07:51:19-08:00,12mg** / Single Tin,,12.0,5.69,False,True
+FRE,Sweet Nicotine Pouches,sweet,Nicotine Pouches,2021-03-22T16:49:03-07:00,2024-02-20T07:51:19-08:00,9mg / 5-Can Roll,00840158608303,9.0,14.99,True,True
+FRE,Sweet Nicotine Pouches,sweet,Nicotine Pouches,2021-03-22T16:49:03-07:00,2024-02-20T07:51:19-08:00,9mg / Single Tin,00840158608297,9.0,5.69,True,True
+FRE,Sweet Nicotine Pouches,sweet,Nicotine Pouches,2021-03-22T16:49:03-07:00,2024-02-20T07:51:19-08:00,9mg / 100-Count Pack,00840158614724,9.0,25.99,True,True
+FRE,Sweet Nicotine Pouches,sweet,Nicotine Pouches,2021-03-22T16:49:03-07:00,2024-02-20T07:51:19-08:00,9mg** / Single Tin,,9.0,5.69,False,True
+FRE,Sweet Nicotine Pouches,sweet,Nicotine Pouches,2021-03-22T16:49:03-07:00,2024-02-20T07:51:19-08:00,6mg / 100-Count Pack,00840158614601,6.0,25.99,True,True
+FRE,Sweet Nicotine Pouches,sweet,Nicotine Pouches,2021-03-22T16:49:03-07:00,2024-02-20T07:51:19-08:00,3mg / 100-Count Pack,00840158614489,3.0,25.99,True,True
+FRE,Sweet Nicotine Pouches,sweet,Nicotine Pouches,2021-03-22T16:49:03-07:00,2024-02-20T07:51:19-08:00,6mg / 5-Can Roll,00840158608662,6.0,14.99,True,True
+FRE,Sweet Nicotine Pouches,sweet,Nicotine Pouches,2021-03-22T16:49:03-07:00,2024-02-20T07:51:19-08:00,6mg / Single Tin,00840158608655,6.0,5.69,True,True
+FRE,Sweet Nicotine Pouches,sweet,Nicotine Pouches,2021-03-22T16:49:03-07:00,2024-02-20T07:51:19-08:00,3mg / Single Tin,00840158608532,3.0,5.69,True,True
+FRE,Sweet Nicotine Pouches,sweet,Nicotine Pouches,2021-03-22T16:49:03-07:00,2024-02-20T07:51:19-08:00,3mg / 5-Can Roll,00840158608549,3.0,25.99,True,True
+FRE,Wintergreen Nicotine Pouches,wintergreen-nicotine-pouch,Nicotine Pouches,2021-03-22T16:54:28-07:00,2023-08-31T16:36:56-07:00,15mg / 5-Can Roll,00840158609782,15.0,25.99,True,True
+FRE,Wintergreen Nicotine Pouches,wintergreen-nicotine-pouch,Nicotine Pouches,2021-03-22T16:54:28-07:00,2023-08-31T16:36:56-07:00,15mg / Single Tin,00840158609775,15.0,5.69,True,True
+FRE,Wintergreen Nicotine Pouches,wintergreen-nicotine-pouch,Nicotine Pouches,2021-03-22T16:54:28-07:00,2023-08-31T16:36:56-07:00,15mg** / Single Tin,,15.0,5.69,False,True
+FRE,Wintergreen Nicotine Pouches,wintergreen-nicotine-pouch,Nicotine Pouches,2021-03-22T16:54:28-07:00,2023-08-31T16:36:56-07:00,12mg / 5-Can Roll,00840158608457,12.0,25.99,True,True
+FRE,Wintergreen Nicotine Pouches,wintergreen-nicotine-pouch,Nicotine Pouches,2021-03-22T16:54:28-07:00,2023-08-31T16:36:56-07:00,12mg / 100-Count Pack,00840158614878,12.0,25.99,True,True
+FRE,Wintergreen Nicotine Pouches,wintergreen-nicotine-pouch,Nicotine Pouches,2021-03-22T16:54:28-07:00,2023-08-31T16:36:56-07:00,12mg / Single Tin,00840158608440,12.0,5.69,True,True
+FRE,Wintergreen Nicotine Pouches,wintergreen-nicotine-pouch,Nicotine Pouches,2021-03-22T16:54:28-07:00,2023-08-31T16:36:56-07:00,12mg** / Single Tin,,12.0,5.69,False,True
+FRE,Wintergreen Nicotine Pouches,wintergreen-nicotine-pouch,Nicotine Pouches,2021-03-22T16:54:28-07:00,2023-08-31T16:36:56-07:00,9mg / 5-Can Roll,00840158608334,9.0,25.99,True,True
+FRE,Wintergreen Nicotine Pouches,wintergreen-nicotine-pouch,Nicotine Pouches,2021-03-22T16:54:28-07:00,2023-08-31T16:36:56-07:00,9mg / Single Tin,00840158608327,9.0,5.69,True,True
+FRE,Wintergreen Nicotine Pouches,wintergreen-nicotine-pouch,Nicotine Pouches,2021-03-22T16:54:28-07:00,2023-08-31T16:36:56-07:00,9mg** / Single Tin,,9.0,5.69,False,True
+FRE,Wintergreen Nicotine Pouches,wintergreen-nicotine-pouch,Nicotine Pouches,2021-03-22T16:54:28-07:00,2023-08-31T16:36:56-07:00,6mg / 5-Can Roll,00840158608693,6.0,25.99,True,True
+FRE,Wintergreen Nicotine Pouches,wintergreen-nicotine-pouch,Nicotine Pouches,2021-03-22T16:54:28-07:00,2023-08-31T16:36:56-07:00,6mg / 100-Count Pack,00840158614632,6.0,25.99,True,True
+FRE,Wintergreen Nicotine Pouches,wintergreen-nicotine-pouch,Nicotine Pouches,2021-03-22T16:54:28-07:00,2023-08-31T16:36:56-07:00,6mg / Single Tin,00840158608686,6.0,5.69,True,True
+FRE,Wintergreen Nicotine Pouches,wintergreen-nicotine-pouch,Nicotine Pouches,2021-03-22T16:54:28-07:00,2023-08-31T16:36:56-07:00,3mg / 5-Can Roll,00840158608570,3.0,25.99,True,True
+FRE,Wintergreen Nicotine Pouches,wintergreen-nicotine-pouch,Nicotine Pouches,2021-03-22T16:54:28-07:00,2023-08-31T16:36:56-07:00,3mg / Single Tin,00840158608563,3.0,5.69,True,True
+FRE,Wintergreen Nicotine Pouches,wintergreen-nicotine-pouch,Nicotine Pouches,2021-03-22T16:54:28-07:00,2023-08-31T16:36:56-07:00,15mg / 100-Count Pack,00840158614991,15.0,25.99,True,True
+FRE,Wintergreen Nicotine Pouches,wintergreen-nicotine-pouch,Nicotine Pouches,2021-03-22T16:54:28-07:00,2023-08-31T16:36:56-07:00,9mg / 100-Count Pack,00840158614755,9.0,25.99,True,True
+FRE,Wintergreen Nicotine Pouches,wintergreen-nicotine-pouch,Nicotine Pouches,2021-03-22T16:54:28-07:00,2023-08-31T16:36:56-07:00,3mg / 100-Count Pack,00840158614519,3.0,25.99,True,True
+ALP,Peppermint Nicotine Pouches,peppermint-nicotine-pouches,Nicotine Pouches,2025-12-05T16:02:12-08:00,2026-11-13T21:25:46-08:00,3mg / 5 Pack,61807,3.0,26.45,True,True
+ALP,Peppermint Nicotine Pouches,peppermint-nicotine-pouches,Nicotine Pouches,2025-12-05T16:02:12-08:00,2026-11-13T21:25:46-08:00,3mg / 20 Pack,ALP-PEPPERMINT-3MG-20PK,3.0,99.96,True,True
+ALP,Peppermint Nicotine Pouches,peppermint-nicotine-pouches,Nicotine Pouches,2025-12-05T16:02:12-08:00,2026-11-13T21:25:46-08:00,3mg / 50 Pack,ALP-PEPPERMINT-3MG-50PK,3.0,238.0,True,True
+ALP,Peppermint Nicotine Pouches,peppermint-nicotine-pouches,Nicotine Pouches,2025-12-05T16:02:12-08:00,2026-11-13T21:25:46-08:00,6mg / 5 Pack,61816,6.0,26.45,True,True
+ALP,Peppermint Nicotine Pouches,peppermint-nicotine-pouches,Nicotine Pouches,2025-12-05T16:02:12-08:00,2026-11-13T21:25:46-08:00,6mg / 20 Pack,ALP-PEPPERMINT-6MG-20PK,6.0,99.96,True,True
+ALP,Peppermint Nicotine Pouches,peppermint-nicotine-pouches,Nicotine Pouches,2025-12-05T16:02:12-08:00,2026-11-13T21:25:46-08:00,6mg / 50 Pack,ALP-PEPPERMINT-6MG-50PK,6.0,238.0,True,True
+ALP,Peppermint Nicotine Pouches,peppermint-nicotine-pouches,Nicotine Pouches,2025-12-05T16:02:12-08:00,2026-11-13T21:25:46-08:00,9mg / 5 Pack,61825,9.0,26.45,False,True
+ALP,Peppermint Nicotine Pouches,peppermint-nicotine-pouches,Nicotine Pouches,2025-12-05T16:02:12-08:00,2026-11-13T21:25:46-08:00,9mg / 20 Pack,ALP-PEPPERMINT-9MG-20PK,9.0,99.96,False,True
+ALP,Peppermint Nicotine Pouches,peppermint-nicotine-pouches,Nicotine Pouches,2025-12-05T16:02:12-08:00,2026-11-13T21:25:46-08:00,9mg / 50 Pack,ALP-PEPPERMINT-9MG-50PK,9.0,238.0,False,True
+ALP,Peppermint Nicotine Pouches,peppermint-nicotine-pouches,Nicotine Pouches,2025-12-05T16:02:12-08:00,2026-11-13T21:25:46-08:00,12mg / 5 Pack,61834,12.0,26.45,True,True
+ALP,Peppermint Nicotine Pouches,peppermint-nicotine-pouches,Nicotine Pouches,2025-12-05T16:02:12-08:00,2026-11-13T21:25:46-08:00,12mg / 20 Pack,ALP-PEPPERMINT-12MG-20PK,12.0,99.96,True,True
+ALP,Peppermint Nicotine Pouches,peppermint-nicotine-pouches,Nicotine Pouches,2025-12-05T16:02:12-08:00,2026-11-13T21:25:46-08:00,12mg / 50 Pack,ALP-PEPPERMINT-12MG-50PK,12.0,238.0,True,True
+ALP,Frontier Combo Pack,frontier-combo-pack,Nicotine Pouches,2026-08-11T10:00:56-07:00,2026-09-28T20:19:15-07:00,4mg / 15 Pack,ALP-FRCOMBOPACK-4MG,4.0,61.17,True,True
+ALP,Frontier Combo Pack,frontier-combo-pack,Nicotine Pouches,2026-08-11T10:00:56-07:00,2026-09-28T20:19:15-07:00,8mg / 15 Pack,ALP-FRCOMBOPACK-8MG,8.0,61.17,True,True
+ALP,Pumpkin Spice Caffeine Pouches,pumpkin-spice-caffeine-pouches,Caffeine Pouches,2026-09-08T11:36:55-07:00,2026-09-22T21:00:03-07:00,50mg / 5 Pack,61734,50.0,27.45,True,False
+ALP,Pumpkin Spice Caffeine Pouches,pumpkin-spice-caffeine-pouches,Caffeine Pouches,2026-09-08T11:36:55-07:00,2026-09-22T21:00:03-07:00,50mg / 20 Pack,CB-PMKSPC-50MG-20PK,50.0,104.28,True,False
+ALP,Frontier Cowboy Coffee Nicotine Pouches,frontier-cowboy-coffee-nicotine-pouches,Nicotine Pouches,2026-08-03T09:39:44-07:00,2026-08-17T21:00:04-07:00,4mg / 5 Pack,62037,4.0,23.99,True,True
+ALP,Frontier Cowboy Coffee Nicotine Pouches,frontier-cowboy-coffee-nicotine-pouches,Nicotine Pouches,2026-08-03T09:39:44-07:00,2026-08-17T21:00:04-07:00,4mg / 20 Pack,ALP-CWBYCOFE-4MG-20PK,4.0,91.16,True,True
+ALP,Frontier Cowboy Coffee Nicotine Pouches,frontier-cowboy-coffee-nicotine-pouches,Nicotine Pouches,2026-08-03T09:39:44-07:00,2026-08-17T21:00:04-07:00,8mg / 5 Pack,62046,8.0,23.99,True,True
+ALP,Frontier Cowboy Coffee Nicotine Pouches,frontier-cowboy-coffee-nicotine-pouches,Nicotine Pouches,2026-08-03T09:39:44-07:00,2026-08-17T21:00:04-07:00,8mg / 20 Pack,ALP-CWBYCOFE-8MG-20PK,8.0,91.16,True,True
+ALP,Frontier Sunset Mango Nicotine Pouches,frontier-sunset-mango-nicotine-pouches,Nicotine Pouches,2026-08-03T09:39:27-07:00,2026-08-17T21:00:03-07:00,4mg / 5 Pack,62034,4.0,23.99,True,True
+ALP,Frontier Sunset Mango Nicotine Pouches,frontier-sunset-mango-nicotine-pouches,Nicotine Pouches,2026-08-03T09:39:27-07:00,2026-08-17T21:00:03-07:00,4mg / 20 Pack,ALP-SNSTMNGO-4MG-20PK,4.0,91.16,True,True
+ALP,Frontier Sunset Mango Nicotine Pouches,frontier-sunset-mango-nicotine-pouches,Nicotine Pouches,2026-08-03T09:39:27-07:00,2026-08-17T21:00:03-07:00,8mg / 5 Pack,62043,8.0,23.99,True,True
+ALP,Frontier Sunset Mango Nicotine Pouches,frontier-sunset-mango-nicotine-pouches,Nicotine Pouches,2026-08-03T09:39:27-07:00,2026-08-17T21:00:03-07:00,8mg / 20 Pack,ALP-SNSTMNGO-8MG-20PK,8.0,91.16,True,True
+ALP,Frontier Campfire Cinnamon Nicotine Pouches,frontier-campfire-cinnamon-nicotine-pouches,Nicotine Pouches,2026-08-03T09:39:07-07:00,2026-08-17T21:00:02-07:00,4mg / 5 Pack,62031,4.0,23.99,True,True
+ALP,Frontier Campfire Cinnamon Nicotine Pouches,frontier-campfire-cinnamon-nicotine-pouches,Nicotine Pouches,2026-08-03T09:39:07-07:00,2026-08-17T21:00:02-07:00,4mg / 20 Pack,ALP-CMPFCNMN-4MG-20PK,4.0,91.16,True,True
+ALP,Frontier Campfire Cinnamon Nicotine Pouches,frontier-campfire-cinnamon-nicotine-pouches,Nicotine Pouches,2026-08-03T09:39:07-07:00,2026-08-17T21:00:02-07:00,8mg / 5 Pack,62040,8.0,23.99,True,True
+ALP,Frontier Campfire Cinnamon Nicotine Pouches,frontier-campfire-cinnamon-nicotine-pouches,Nicotine Pouches,2026-08-03T09:39:07-07:00,2026-08-17T21:00:02-07:00,8mg / 20 Pack,ALP-CMPFCNMN-8MG-20PK,8.0,91.16,True,True
+ALP,In Case of Emergency Kit,in-case-of-emergency-kit,,2025-06-04T10:41:46-07:00,2026-07-13T12:15:30-07:00,Default Title,,,249.99,False,False
+ALP,Return of the Mac Signed Jersey,return-of-the-mac-signed-jersey,Sportswear,2026-07-01T14:40:31-07:00,2026-07-13T12:12:38-07:00,S,63206,,399.99,True,False
+ALP,Return of the Mac Signed Jersey,return-of-the-mac-signed-jersey,Sportswear,2026-07-01T14:40:31-07:00,2026-07-13T12:12:38-07:00,M,63208,,399.99,True,False
+ALP,Return of the Mac Signed Jersey,return-of-the-mac-signed-jersey,Sportswear,2026-07-01T14:40:31-07:00,2026-07-13T12:12:38-07:00,L,63210,,399.99,False,False
+ALP,Return of the Mac Signed Jersey,return-of-the-mac-signed-jersey,Sportswear,2026-07-01T14:40:31-07:00,2026-07-13T12:12:38-07:00,XL,63212,,399.99,True,False
+ALP,Return of the Mac Signed Jersey,return-of-the-mac-signed-jersey,Sportswear,2026-07-01T14:40:31-07:00,2026-07-13T12:12:38-07:00,XXL,63214,,399.99,True,False
+ALP,ALP x TraxNYC Tin Diamond Pendant,alp-x-traxnyc-tin-diamonds-pendant,Jewelry,2026-07-01T15:43:54-07:00,2026-07-08T19:44:32-07:00,Default Title,,,3999.0,True,False
+ALP,ALP x TraxNYC Tin Enamel Pendant,alp-x-traxnyc-alp-tin-enamel-pendant-silver,Jewelry,2026-07-01T15:38:44-07:00,2026-07-08T19:44:31-07:00,Default Title,,,2499.0,True,False
+ALP,ALP x TraxNYC Ranger Diamond Pendant,alp-x-traxnyc-small-ranger-diamonds-pendant-silver,Jewelry,2026-07-01T15:36:51-07:00,2026-07-08T19:44:30-07:00,Default Title,,,3499.0,True,False
+ALP,ALP x TraxNYC Ranger Enamel Pendant,alp-x-trax-small-ranger-enamel-pendant-silver,Jewelry,2026-07-01T15:22:25-07:00,2026-07-08T19:44:29-07:00,Default Title,,,1299.0,True,False
+ALP,ALP Western Flag,alp-western-flag,Outdoor,2026-07-01T15:19:11-07:00,2026-07-08T19:44:28-07:00,Default Title,61797,,39.99,True,False
+ALP,ALP America's Lip Pillow Flag,alp-americas-lip-pillow-flag,Outdoor,2026-07-01T15:17:38-07:00,2026-07-08T19:44:27-07:00,Default Title,63216,,39.99,True,False
+ALP,ALP Ranger Flag,alp-ranger-flag,Outdoor,2026-07-01T15:10:00-07:00,2026-07-08T19:44:26-07:00,Default Title,61795,,39.99,True,False
+ALP,Metal Travel Tin Black,metal-travel-tin-black,Travel Tin,2025-05-02T09:57:13-07:00,2026-07-01T09:52:48-07:00,Default Title,61752,,29.99,True,False
+ALP,Metal Travel Tin Gunmetal,metal-travel-tin-gunmetal,Travel Tin,2025-02-04T16:09:37-08:00,2026-07-01T09:52:47-07:00,Default Title,61681,,29.99,True,False
+ALP,Metal Travel Tin Forest Green,metal-travel-tin-forest-green,Travel Tin,2024-12-13T10:20:35-08:00,2026-07-01T09:52:47-07:00,Default Title,61675,,29.99,True,False
+ALP,Metal Travel Tin Frost Gray,metal-travel-tin-silver,Travel Tin,2024-11-10T15:54:33-08:00,2026-07-01T09:52:46-07:00,Default Title,61674,,29.99,True,False
+ALP,Premium Travel Chassis Black,premium-travel-chassis-black,Travel Tin,2025-03-07T13:34:42-08:00,2026-06-25T13:01:07-07:00,Default Title,61684,,89.99,True,False
+ALP,Premium Travel Chassis Royal Blue,premium-travel-chassis-royal-blue,Travel Tin,2025-03-07T13:33:52-08:00,2026-06-25T13:01:05-07:00,Default Title,61685,,89.99,True,False
+ALP,Premium Travel Chassis Gray,premium-travel-chassis-gray,Travel Tin,2025-03-07T13:28:09-08:00,2026-06-25T13:01:04-07:00,Default Title,61687,,89.99,True,False
+ALP,Drifters Combo Pack,drifters-combo-pack,Nicotine Pouches,2026-04-29T17:05:24-07:00,2026-05-14T10:40:41-07:00,6mg / 25 Pack,ALP-DFCOMBOPACK-6MG,6.0,116.6,True,True
+ALP,Drifters Combo Pack,drifters-combo-pack,Nicotine Pouches,2026-04-29T17:05:24-07:00,2026-05-14T10:40:41-07:00,12mg / 25 Pack,ALP-DFCOMBOPACK-12MG,12.0,116.6,True,True
+ALP,30 Pack Nicotine Pouches Combo,30-pack-nicotine-pouches-combo,Nicotine Pouches,2026-05-04T14:00:54-07:00,2026-05-04T22:00:06-07:00,3mg / 30 Pack,ALP-COMBO30PK-3MG,3.0,134.88,True,True
+ALP,30 Pack Nicotine Pouches Combo,30-pack-nicotine-pouches-combo,Nicotine Pouches,2026-05-04T14:00:54-07:00,2026-05-04T22:00:06-07:00,6mg / 30 Pack,ALP-COMBO30PK-6MG,6.0,134.88,True,True
+ALP,30 Pack Nicotine Pouches Combo,30-pack-nicotine-pouches-combo,Nicotine Pouches,2026-05-04T14:00:54-07:00,2026-05-04T22:00:06-07:00,9mg / 30 Pack,ALP-COMBO30PK-9MG,9.0,134.88,True,True
+ALP,30 Pack Nicotine Pouches Combo,30-pack-nicotine-pouches-combo,Nicotine Pouches,2026-05-04T14:00:54-07:00,2026-05-04T22:00:06-07:00,12mg / 30 Pack,ALP-COMBO30PK-12MG,12.0,134.88,True,True
+ALP,ALP Grizzly Grip Can,alp-grizzly-grip-can,Drinkware,2026-04-10T13:02:29-07:00,2026-04-13T18:50:01-07:00,Stainless Steel,63184,,13.99,True,False
+ALP,ALP Grizzly 20oz Water Bottle,alp-grizzly-20oz-water-bottle,Drinkware,2026-04-10T13:01:39-07:00,2026-04-13T18:50:00-07:00,White,63176,,24.99,True,False
+ALP,ALP Grizzly 20oz Water Bottle,alp-grizzly-20oz-water-bottle,Drinkware,2026-04-10T13:01:39-07:00,2026-04-13T18:50:00-07:00,Lunar Green,63172,,24.99,True,False
+ALP,ALP Grizzly 20oz Water Bottle,alp-grizzly-20oz-water-bottle,Drinkware,2026-04-10T13:01:39-07:00,2026-04-13T18:50:00-07:00,Blackout,63174,,24.99,True,False
+ALP,ALP Grizzly Pint,alp-grizzly-pint,Drinkware,2026-04-10T13:00:18-07:00,2026-04-13T18:49:59-07:00,White,63170,,14.99,True,False
+ALP,ALP Grizzly Pint,alp-grizzly-pint,Drinkware,2026-04-10T13:00:18-07:00,2026-04-13T18:49:59-07:00,Lunar Green,63166,,14.99,True,False
+ALP,ALP Grizzly Pint,alp-grizzly-pint,Drinkware,2026-04-10T13:00:18-07:00,2026-04-13T18:49:59-07:00,Blackout,63168,,14.99,True,False
+ALP,ALP Grizzly Grip Cup 20,alp-grizzly-grip-cup-20,Drinkware,2026-04-10T12:58:52-07:00,2026-04-13T18:49:57-07:00,Blackout,63162,,26.99,True,False
+ALP,ALP Grizzly Grip Cup 20,alp-grizzly-grip-cup-20,Drinkware,2026-04-10T12:58:52-07:00,2026-04-13T18:49:57-07:00,Lunar Green,63160,,26.99,True,False
+ALP,ALP Grizzly Grip Cup 20,alp-grizzly-grip-cup-20,Drinkware,2026-04-10T12:58:52-07:00,2026-04-13T18:49:57-07:00,White,63164,,26.99,True,False
+ALP,ALP Grizzly Camp Cup,alp-grizzly-camp-cup,Drinkware,2026-04-09T13:37:43-07:00,2026-04-13T18:49:32-07:00,Lunar Green,63154,,24.99,True,False
+ALP,ALP Grizzly Camp Cup,alp-grizzly-camp-cup,Drinkware,2026-04-09T13:37:43-07:00,2026-04-13T18:49:32-07:00,Blackout,63156,,24.99,True,False
+ALP,ALP Grizzly Camp Cup,alp-grizzly-camp-cup,Drinkware,2026-04-09T13:37:43-07:00,2026-04-13T18:49:32-07:00,White,63158,,24.99,True,False
+ALP,ALP Grizzly Grip Pounder,alp-grizzly-grip-pounder,Drinkware,2026-04-10T13:04:53-07:00,2026-04-13T18:49:02-07:00,Stainless Steel,63186,,14.99,True,False
+ALP,ALP Grizzly Grip Cup 30,alp-grizzly-grip-cup-30,Drinkware,2026-04-10T13:06:45-07:00,2026-04-13T18:48:54-07:00,White,63182,,29.99,True,False
+ALP,ALP Grizzly Grip Cup 30,alp-grizzly-grip-cup-30,Drinkware,2026-04-10T13:06:45-07:00,2026-04-13T18:48:54-07:00,Lunar Green,63178,,29.99,True,False
+ALP,ALP Grizzly Grip Cup 30,alp-grizzly-grip-cup-30,Drinkware,2026-04-10T13:06:45-07:00,2026-04-13T18:48:54-07:00,Blackout,63180,,29.99,True,False
+ALP,ALP Grizzly Cooler 20,alp-grizzly-cooler-20,Hard Sided Cooler,2026-04-13T12:54:29-07:00,2026-04-13T18:48:44-07:00,White,4461414,,315.99,True,False
+ALP,ALP Grizzly Cooler 20,alp-grizzly-cooler-20,Hard Sided Cooler,2026-04-13T12:54:29-07:00,2026-04-13T18:48:44-07:00,Saltwater Blue,4461405,,315.99,True,False
+ALP,ALP Grizzly Cooler 20,alp-grizzly-cooler-20,Hard Sided Cooler,2026-04-13T12:54:29-07:00,2026-04-13T18:48:44-07:00,Black,4461413,,315.99,True,False
+ALP,ALP Grizzly Cooler 45,alp-grizzly-cooler-45,Hard Sided Cooler,2026-04-13T12:54:28-07:00,2026-04-13T18:48:28-07:00,Saltwater Blue,4461406,,372.99,True,False
+ALP,ALP Grizzly Cooler 45,alp-grizzly-cooler-45,Hard Sided Cooler,2026-04-13T12:54:28-07:00,2026-04-13T18:48:28-07:00,White,4461407,,372.99,True,False
+ALP,ALP Grizzly Cooler 45,alp-grizzly-cooler-45,Hard Sided Cooler,2026-04-13T12:54:28-07:00,2026-04-13T18:48:28-07:00,Black,4461415,,372.99,True,False
+ALP,ALP Grizzly Cooler 75,alp-grizzly-cooler-75,Hard Sided Cooler,2026-04-13T12:54:30-07:00,2026-04-13T18:48:10-07:00,Black - ALP Graphic,4461408,,487.99,True,False
+ALP,ALP Grizzly Cooler 75,alp-grizzly-cooler-75,Hard Sided Cooler,2026-04-13T12:54:30-07:00,2026-04-13T18:48:10-07:00,Black - Warning Graphic,4461409,,487.99,True,False
+ALP,ALP Grizzly Cooler 75,alp-grizzly-cooler-75,Hard Sided Cooler,2026-04-13T12:54:30-07:00,2026-04-13T18:48:10-07:00,White - ALP Graphic,4461412,,487.99,True,False
+ALP,ALP Grizzly Cooler 75,alp-grizzly-cooler-75,Hard Sided Cooler,2026-04-13T12:54:30-07:00,2026-04-13T18:48:10-07:00,White - Addicted Graphic,4461410,,487.99,True,False
+ALP,ALP Grizzly Cooler 75,alp-grizzly-cooler-75,Hard Sided Cooler,2026-04-13T12:54:30-07:00,2026-04-13T18:48:10-07:00,Saltwater Blue - Better Time Graphic,4461411,,487.99,True,False
+ALP,Drifters Island Peach Nicotine Pouches,drifters-island-peach-nicotine-pouches,Nicotine Pouches,2026-01-20T11:46:28-08:00,2026-04-06T21:30:09-07:00,6mg / 5 Pack,62013,6.0,27.45,True,True
+ALP,Drifters Island Peach Nicotine Pouches,drifters-island-peach-nicotine-pouches,Nicotine Pouches,2026-01-20T11:46:28-08:00,2026-04-06T21:30:09-07:00,6mg / 20 Pack,ALP-DFISLPCH-6MG-20PK,6.0,104.28,True,True
+ALP,Drifters Island Peach Nicotine Pouches,drifters-island-peach-nicotine-pouches,Nicotine Pouches,2026-01-20T11:46:28-08:00,2026-04-06T21:30:09-07:00,12mg / 5 Pack,62028,12.0,27.45,True,True
+ALP,Drifters Island Peach Nicotine Pouches,drifters-island-peach-nicotine-pouches,Nicotine Pouches,2026-01-20T11:46:28-08:00,2026-04-06T21:30:09-07:00,12mg / 20 Pack,ALP-DFISLPCH-12MG-20PK,12.0,104.28,True,True
+ALP,Drifters Blueberry Lemonade Ice Nicotine Pouches,drifters-blueberry-lemonade-ice-nicotine-pouches,Nicotine Pouches,2026-01-20T11:38:59-08:00,2026-04-06T21:30:08-07:00,6mg / 5 Pack,62001,6.0,27.45,True,True
+ALP,Drifters Blueberry Lemonade Ice Nicotine Pouches,drifters-blueberry-lemonade-ice-nicotine-pouches,Nicotine Pouches,2026-01-20T11:38:59-08:00,2026-04-06T21:30:08-07:00,6mg / 20 Pack,ALP-DFBBLMIC-6MG-20PK,6.0,104.28,True,True
+ALP,Drifters Blueberry Lemonade Ice Nicotine Pouches,drifters-blueberry-lemonade-ice-nicotine-pouches,Nicotine Pouches,2026-01-20T11:38:59-08:00,2026-04-06T21:30:08-07:00,12mg / 5 Pack,62016,12.0,27.45,True,True
+ALP,Drifters Blueberry Lemonade Ice Nicotine Pouches,drifters-blueberry-lemonade-ice-nicotine-pouches,Nicotine Pouches,2026-01-20T11:38:59-08:00,2026-04-06T21:30:08-07:00,12mg / 20 Pack,ALP-DFBBLMIC-12MG-20PK,12.0,104.28,True,True
+ALP,Drifters Mango Freeze Nicotine Pouches,drifters-mango-freeze-nicotine-pouches,Nicotine Pouches,2026-01-20T11:43:42-08:00,2026-04-06T21:30:07-07:00,6mg / 5 Pack,62007,6.0,27.45,True,True
+ALP,Drifters Mango Freeze Nicotine Pouches,drifters-mango-freeze-nicotine-pouches,Nicotine Pouches,2026-01-20T11:43:42-08:00,2026-04-06T21:30:07-07:00,6mg / 20 Pack,ALP-DFMNGFRZ-6MG-20PK,6.0,104.28,True,True
+ALP,Drifters Mango Freeze Nicotine Pouches,drifters-mango-freeze-nicotine-pouches,Nicotine Pouches,2026-01-20T11:43:42-08:00,2026-04-06T21:30:07-07:00,12mg / 5 Pack,62022,12.0,27.45,True,True
+ALP,Drifters Mango Freeze Nicotine Pouches,drifters-mango-freeze-nicotine-pouches,Nicotine Pouches,2026-01-20T11:43:42-08:00,2026-04-06T21:30:07-07:00,12mg / 20 Pack,ALP-DFMNGFRZ-12MG-20PK,12.0,104.28,True,True
+ALP,Drifters Lemon Raspberry Nicotine Pouches,drifters-lemon-raspberry-nicotine-pouches,Nicotine Pouches,2026-01-20T11:44:48-08:00,2026-04-06T21:30:06-07:00,6mg / 5 Pack,62010,6.0,27.45,True,True
+ALP,Drifters Lemon Raspberry Nicotine Pouches,drifters-lemon-raspberry-nicotine-pouches,Nicotine Pouches,2026-01-20T11:44:48-08:00,2026-04-06T21:30:06-07:00,6mg / 20 Pack,ALP-DFLMNRSB-6MG-20PK,6.0,104.28,True,True
+ALP,Drifters Lemon Raspberry Nicotine Pouches,drifters-lemon-raspberry-nicotine-pouches,Nicotine Pouches,2026-01-20T11:44:48-08:00,2026-04-06T21:30:06-07:00,12mg / 5 Pack,62025,12.0,27.45,True,True
+ALP,Drifters Lemon Raspberry Nicotine Pouches,drifters-lemon-raspberry-nicotine-pouches,Nicotine Pouches,2026-01-20T11:44:48-08:00,2026-04-06T21:30:06-07:00,12mg / 20 Pack,ALP-DFLMNRSB-12MG-20PK,12.0,104.28,True,True
+ALP,Drifters Watermelon Kiwi Ice Nicotine Pouches,drifters-watermelon-kiwi-ice-nicotine-pouches,Nicotine Pouches,2026-01-20T11:42:26-08:00,2026-04-06T21:30:05-07:00,6mg / 5 Pack,62004,6.0,27.45,True,True
+ALP,Drifters Watermelon Kiwi Ice Nicotine Pouches,drifters-watermelon-kiwi-ice-nicotine-pouches,Nicotine Pouches,2026-01-20T11:42:26-08:00,2026-04-06T21:30:05-07:00,6mg / 20 Pack,ALP-DFWMKWIC-6MG-20PK,6.0,104.28,True,True
+ALP,Drifters Watermelon Kiwi Ice Nicotine Pouches,drifters-watermelon-kiwi-ice-nicotine-pouches,Nicotine Pouches,2026-01-20T11:42:26-08:00,2026-04-06T21:30:05-07:00,12mg / 5 Pack,62019,12.0,27.45,True,True
+ALP,Drifters Watermelon Kiwi Ice Nicotine Pouches,drifters-watermelon-kiwi-ice-nicotine-pouches,Nicotine Pouches,2026-01-20T11:42:26-08:00,2026-04-06T21:30:05-07:00,12mg / 20 Pack,ALP-DFWMKWIC-12MG-20PK,12.0,104.28,True,True
+ALP,Combo Pack Caffeine Pouches,combo-pack-caffeine-pouches,Caffeine Pouches,2026-03-12T10:11:39-07:00,2026-03-12T21:00:00-07:00,50mg / 25 Pack,ALP-CAFECOMBOPK-50MG,50.0,116.65,True,False
+ALP,Limited Edition Slide Case Silver,limited-edition-slide-case-silver,Travel Tin,2026-02-13T10:38:20-08:00,2026-02-19T18:58:27-08:00,Default Title,63144,,249.99,False,False
+ALP,Limited Edition Slide Case Gold,limited-edition-slide-case-gold,Travel Tin,2026-02-13T10:38:10-08:00,2026-02-19T18:58:27-08:00,Default Title,63142,,499.99,False,False
+ALP,Premium Slide Case Black & Blue,premium-slide-case-black-and-blue,Travel Tin,2026-02-13T10:37:47-08:00,2026-02-19T18:58:26-08:00,Default Title,63140,,89.99,True,False
+ALP,Premium Slide Case Royal Blue,premium-slide-case-royal-blue,Travel Tin,2026-02-13T10:37:34-08:00,2026-02-19T18:58:25-08:00,Default Title,63138,,89.99,True,False
+ALP,Premium Slide Case Black,premium-slide-case-black,Travel Tin,2026-02-13T10:37:20-08:00,2026-02-19T18:58:24-08:00,Default Title,63136,,89.99,True,False
+ALP,Premium Slide Case Military Green,premium-slide-case-military-green,Travel Tin,2026-02-13T10:37:05-08:00,2026-02-19T18:58:23-08:00,Default Title,63134,,89.99,True,False
+ALP,General Store Mechanic's Shirt Blue Stripe,general-store-mechanic-shirt-blue-stripe,Apparel,2025-11-25T11:26:14-08:00,2026-02-02T16:53:42-08:00,S,63110,,64.99,True,False
+ALP,General Store Mechanic's Shirt Blue Stripe,general-store-mechanic-shirt-blue-stripe,Apparel,2025-11-25T11:26:14-08:00,2026-02-02T16:53:42-08:00,M,63112,,64.99,True,False
+ALP,General Store Mechanic's Shirt Blue Stripe,general-store-mechanic-shirt-blue-stripe,Apparel,2025-11-25T11:26:14-08:00,2026-02-02T16:53:42-08:00,L,63114,,64.99,True,False
+ALP,General Store Mechanic's Shirt Blue Stripe,general-store-mechanic-shirt-blue-stripe,Apparel,2025-11-25T11:26:14-08:00,2026-02-02T16:53:42-08:00,XL,63116,,64.99,True,False
+ALP,General Store Mechanic's Shirt Blue Stripe,general-store-mechanic-shirt-blue-stripe,Apparel,2025-11-25T11:26:14-08:00,2026-02-02T16:53:42-08:00,XXL,63118,,64.99,True,False
+ALP,General Store Bowler Shirt Cream,general-store-bowling-shirt-cream,Apparel,2025-11-25T11:24:44-08:00,2026-02-02T16:53:41-08:00,S,63100,,64.99,True,False
+ALP,General Store Bowler Shirt Cream,general-store-bowling-shirt-cream,Apparel,2025-11-25T11:24:44-08:00,2026-02-02T16:53:41-08:00,M,63102,,64.99,True,False
+ALP,General Store Bowler Shirt Cream,general-store-bowling-shirt-cream,Apparel,2025-11-25T11:24:44-08:00,2026-02-02T16:53:41-08:00,L,63104,,64.99,True,False
+ALP,General Store Bowler Shirt Cream,general-store-bowling-shirt-cream,Apparel,2025-11-25T11:24:44-08:00,2026-02-02T16:53:41-08:00,XL,63106,,64.99,True,False
+ALP,General Store Bowler Shirt Cream,general-store-bowling-shirt-cream,Apparel,2025-11-25T11:24:44-08:00,2026-02-02T16:53:41-08:00,XXL,63108,,64.99,True,False
+ALP,Workman's Flannel Black Plaid,workmans-flannel-black-plaid,Apparel,2025-11-25T11:21:22-08:00,2026-02-02T16:53:40-08:00,S,63080,,74.99,True,False
+ALP,Workman's Flannel Black Plaid,workmans-flannel-black-plaid,Apparel,2025-11-25T11:21:22-08:00,2026-02-02T16:53:40-08:00,M,63082,,74.99,True,False
+ALP,Workman's Flannel Black Plaid,workmans-flannel-black-plaid,Apparel,2025-11-25T11:21:22-08:00,2026-02-02T16:53:40-08:00,L,63084,,74.99,True,False
+ALP,Workman's Flannel Black Plaid,workmans-flannel-black-plaid,Apparel,2025-11-25T11:21:22-08:00,2026-02-02T16:53:40-08:00,XL,63086,,74.99,True,False
+ALP,Workman's Flannel Black Plaid,workmans-flannel-black-plaid,Apparel,2025-11-25T11:21:22-08:00,2026-02-02T16:53:40-08:00,XXL,63088,,74.99,True,False
+ALP,Angler's Vest Brown,anglers-vest-brown,Apparel,2025-11-25T11:19:42-08:00,2026-02-02T16:53:38-08:00,S,63070,,99.99,True,False
+ALP,Angler's Vest Brown,anglers-vest-brown,Apparel,2025-11-25T11:19:42-08:00,2026-02-02T16:53:38-08:00,M,63072,,99.99,True,False
+ALP,Angler's Vest Brown,anglers-vest-brown,Apparel,2025-11-25T11:19:42-08:00,2026-02-02T16:53:38-08:00,L,63074,,99.99,True,False
+ALP,Angler's Vest Brown,anglers-vest-brown,Apparel,2025-11-25T11:19:42-08:00,2026-02-02T16:53:38-08:00,XL,63076,,99.99,True,False
+ALP,Angler's Vest Brown,anglers-vest-brown,Apparel,2025-11-25T11:19:42-08:00,2026-02-02T16:53:38-08:00,XXL,63078,,99.99,True,False
+ALP,DEI Jacket Black,dei-jacket-black,Apparel,2025-11-25T11:17:40-08:00,2026-02-02T16:53:37-08:00,S,63060,,124.99,True,False
+ALP,DEI Jacket Black,dei-jacket-black,Apparel,2025-11-25T11:17:40-08:00,2026-02-02T16:53:37-08:00,M,63062,,124.99,True,False
+ALP,DEI Jacket Black,dei-jacket-black,Apparel,2025-11-25T11:17:40-08:00,2026-02-02T16:53:37-08:00,L,63064,,124.99,True,False
+ALP,DEI Jacket Black,dei-jacket-black,Apparel,2025-11-25T11:17:40-08:00,2026-02-02T16:53:37-08:00,XL,63066,,124.99,True,False
+ALP,DEI Jacket Black,dei-jacket-black,Apparel,2025-11-25T11:17:40-08:00,2026-02-02T16:53:37-08:00,XXL,63068,,124.99,True,False
+ALP,General Store Chore Coat Beige,chore-coat-beige,Apparel,2025-11-25T11:15:13-08:00,2026-02-02T16:53:36-08:00,S,63050,,149.99,True,False
+ALP,General Store Chore Coat Beige,chore-coat-beige,Apparel,2025-11-25T11:15:13-08:00,2026-02-02T16:53:36-08:00,M,63052,,149.99,True,False
+ALP,General Store Chore Coat Beige,chore-coat-beige,Apparel,2025-11-25T11:15:13-08:00,2026-02-02T16:53:36-08:00,L,63054,,149.99,True,False
+ALP,General Store Chore Coat Beige,chore-coat-beige,Apparel,2025-11-25T11:15:13-08:00,2026-02-02T16:53:36-08:00,XL,63056,,149.99,True,False
+ALP,General Store Chore Coat Beige,chore-coat-beige,Apparel,2025-11-25T11:15:13-08:00,2026-02-02T16:53:36-08:00,XXL,63058,,149.99,True,False
+ALP,Anti Woke Club Bandana Brown,anti-woke-club-bandana-brown,Apparel,2025-11-15T11:15:20-08:00,2026-02-02T16:53:35-08:00,Default Title,63132,,14.99,False,False
+ALP,A Better Time Bandana Cream,better-time-bandana-cream,Apparel,2025-11-12T21:45:45-08:00,2026-02-02T16:53:33-08:00,Default Title,63130,,14.99,False,False
+ALP,A Better Time Beanie Cream,a-better-time-beanie-cream,Apparel,2025-12-18T20:26:08-08:00,2025-12-19T00:02:18-08:00,Default Title,63090,,29.99,True,False
+ALP,A Better Time Beanie Blue,a-better-time-beanie-blue,Apparel,2025-12-18T20:26:28-08:00,2025-12-19T00:02:11-08:00,Default Title,63092,,29.99,True,False
+ALP,A Better Time Beanie Brown,a-better-time-beanie-brown,Apparel,2025-12-18T20:26:41-08:00,2025-12-19T00:01:46-08:00,Default Title,63094,,29.99,True,False
+ALP,A Better Time Beanie Black,a-better-time-beanie-black,Apparel,2025-12-18T20:26:55-08:00,2025-12-19T00:01:38-08:00,Default Title,63096,,29.99,True,False
+ALP,A Better Time Rope Hat Camo,a-better-time-rope-hat-camo,Apparel,2025-11-25T12:07:27-08:00,2025-12-18T20:17:21-08:00,Default Title,63128,,29.99,False,False
+ALP,A Better Time Rope Hat Black,a-better-time-rope-hat-black,Apparel,2025-11-25T12:07:01-08:00,2025-12-18T20:17:20-08:00,Default Title,63126,,29.99,False,False
+ALP,A Better Time Rope Hat White,a-better-time-rope-hat,Apparel,2025-11-25T11:29:32-08:00,2025-12-18T20:17:19-08:00,Default Title,63124,,29.99,False,False
+ALP,Bandit Hoodie Brown,bandit-hoodie-brown,Apparel,2025-11-25T11:12:23-08:00,2025-12-18T20:08:40-08:00,S,63040,,59.99,True,False
+ALP,Bandit Hoodie Brown,bandit-hoodie-brown,Apparel,2025-11-25T11:12:23-08:00,2025-12-18T20:08:40-08:00,M,63042,,59.99,True,False
+ALP,Bandit Hoodie Brown,bandit-hoodie-brown,Apparel,2025-11-25T11:12:23-08:00,2025-12-18T20:08:40-08:00,L,63044,,59.99,True,False
+ALP,Bandit Hoodie Brown,bandit-hoodie-brown,Apparel,2025-11-25T11:12:23-08:00,2025-12-18T20:08:40-08:00,XL,63046,,59.99,True,False
+ALP,Bandit Hoodie Brown,bandit-hoodie-brown,Apparel,2025-11-25T11:12:23-08:00,2025-12-18T20:08:40-08:00,XXL,63048,,59.99,True,False
+ALP,9MG Dinner Tee Ivory,9mg-dinner-tee-ivory,Apparel,2025-11-25T11:10:37-08:00,2025-12-18T19:57:40-08:00,S,63030,9.0,29.99,True,False
+ALP,9MG Dinner Tee Ivory,9mg-dinner-tee-ivory,Apparel,2025-11-25T11:10:37-08:00,2025-12-18T19:57:40-08:00,M,63032,9.0,29.99,False,False
+ALP,9MG Dinner Tee Ivory,9mg-dinner-tee-ivory,Apparel,2025-11-25T11:10:37-08:00,2025-12-18T19:57:40-08:00,L,63034,9.0,29.99,False,False
+ALP,9MG Dinner Tee Ivory,9mg-dinner-tee-ivory,Apparel,2025-11-25T11:10:37-08:00,2025-12-18T19:57:40-08:00,XL,63036,9.0,29.99,False,False
+ALP,9MG Dinner Tee Ivory,9mg-dinner-tee-ivory,Apparel,2025-11-25T11:10:37-08:00,2025-12-18T19:57:40-08:00,XXL,63038,9.0,29.99,False,False
+ALP,9MG Dinner Tee Sandstone,9mg-dinner-tee-sandstone,Apparel,2025-11-25T11:09:00-08:00,2025-12-18T19:57:39-08:00,S,63020,9.0,29.99,True,False
+ALP,9MG Dinner Tee Sandstone,9mg-dinner-tee-sandstone,Apparel,2025-11-25T11:09:00-08:00,2025-12-18T19:57:39-08:00,M,63022,9.0,29.99,False,False
+ALP,9MG Dinner Tee Sandstone,9mg-dinner-tee-sandstone,Apparel,2025-11-25T11:09:00-08:00,2025-12-18T19:57:39-08:00,L,63024,9.0,29.99,False,False
+ALP,9MG Dinner Tee Sandstone,9mg-dinner-tee-sandstone,Apparel,2025-11-25T11:09:00-08:00,2025-12-18T19:57:39-08:00,XL,63026,9.0,29.99,False,False
+ALP,9MG Dinner Tee Sandstone,9mg-dinner-tee-sandstone,Apparel,2025-11-25T11:09:00-08:00,2025-12-18T19:57:39-08:00,XXL,63028,9.0,29.99,False,False
+ALP,Bandit Tee Ivory,bandit-tee-ivory,Apparel,2025-11-25T11:07:17-08:00,2025-12-18T19:57:38-08:00,S,63010,,29.99,True,False
+ALP,Bandit Tee Ivory,bandit-tee-ivory,Apparel,2025-11-25T11:07:17-08:00,2025-12-18T19:57:38-08:00,M,63012,,29.99,False,False
+ALP,Bandit Tee Ivory,bandit-tee-ivory,Apparel,2025-11-25T11:07:17-08:00,2025-12-18T19:57:38-08:00,L,63014,,29.99,False,False
+ALP,Bandit Tee Ivory,bandit-tee-ivory,Apparel,2025-11-25T11:07:17-08:00,2025-12-18T19:57:38-08:00,XL,63016,,29.99,False,False
+ALP,Bandit Tee Ivory,bandit-tee-ivory,Apparel,2025-11-25T11:07:17-08:00,2025-12-18T19:57:38-08:00,XXL,63018,,29.99,False,False
+ALP,Bandit Tee Blue,bandit-tee-blue,Apparel,2025-11-25T11:00:39-08:00,2025-12-18T19:57:37-08:00,S,63000,,29.99,True,False
+ALP,Bandit Tee Blue,bandit-tee-blue,Apparel,2025-11-25T11:00:39-08:00,2025-12-18T19:57:37-08:00,M,63002,,29.99,False,False
+ALP,Bandit Tee Blue,bandit-tee-blue,Apparel,2025-11-25T11:00:39-08:00,2025-12-18T19:57:37-08:00,L,63004,,29.99,False,False
+ALP,Bandit Tee Blue,bandit-tee-blue,Apparel,2025-11-25T11:00:39-08:00,2025-12-18T19:57:37-08:00,XL,63006,,29.99,False,False
+ALP,Bandit Tee Blue,bandit-tee-blue,Apparel,2025-11-25T11:00:39-08:00,2025-12-18T19:57:37-08:00,XXL,63008,,29.99,True,False
+ALP,Classic Nicotine Pouches,classic-nicotine-pouches,Nicotine Pouches,2025-10-10T08:34:07-07:00,2025-12-08T21:22:27-08:00,3mg / 5 Pack,61689,3.0,26.45,True,True
+ALP,Classic Nicotine Pouches,classic-nicotine-pouches,Nicotine Pouches,2025-10-10T08:34:07-07:00,2025-12-08T21:22:27-08:00,3mg / 20 Pack,ALP-CLASSIC-3MG-20PK,3.0,99.96,True,True
+ALP,Classic Nicotine Pouches,classic-nicotine-pouches,Nicotine Pouches,2025-10-10T08:34:07-07:00,2025-12-08T21:22:27-08:00,3mg / 50 Pack,ALP-CLASSIC-3MG-50PK,3.0,238.0,True,True
+ALP,Classic Nicotine Pouches,classic-nicotine-pouches,Nicotine Pouches,2025-10-10T08:34:07-07:00,2025-12-08T21:22:27-08:00,6mg / 5 Pack,61692,6.0,26.45,True,True
+ALP,Classic Nicotine Pouches,classic-nicotine-pouches,Nicotine Pouches,2025-10-10T08:34:07-07:00,2025-12-08T21:22:27-08:00,6mg / 20 Pack,ALP-CLASSIC-6MG-20PK,6.0,99.96,True,True
+ALP,Classic Nicotine Pouches,classic-nicotine-pouches,Nicotine Pouches,2025-10-10T08:34:07-07:00,2025-12-08T21:22:27-08:00,6mg / 50 Pack,ALP-CLASSIC-6MG-50PK,6.0,238.0,True,True
+ALP,Classic Nicotine Pouches,classic-nicotine-pouches,Nicotine Pouches,2025-10-10T08:34:07-07:00,2025-12-08T21:22:27-08:00,9mg / 5 Pack,61695,9.0,26.45,True,True
+ALP,Classic Nicotine Pouches,classic-nicotine-pouches,Nicotine Pouches,2025-10-10T08:34:07-07:00,2025-12-08T21:22:27-08:00,9mg / 20 Pack,ALP-CLASSIC-9MG-20PK,9.0,99.96,True,True
+ALP,Classic Nicotine Pouches,classic-nicotine-pouches,Nicotine Pouches,2025-10-10T08:34:07-07:00,2025-12-08T21:22:27-08:00,9mg / 50 Pack,ALP-CLASSIC-9MG-50PK,9.0,238.0,True,True
+ALP,Classic Nicotine Pouches,classic-nicotine-pouches,Nicotine Pouches,2025-10-10T08:34:07-07:00,2025-12-08T21:22:27-08:00,12mg / 5 Pack,61852,12.0,26.45,True,True
+ALP,Classic Nicotine Pouches,classic-nicotine-pouches,Nicotine Pouches,2025-10-10T08:34:07-07:00,2025-12-08T21:22:27-08:00,12mg / 20 Pack,ALP-CLASSIC-12MG-20PK,12.0,99.96,True,True
+ALP,Classic Nicotine Pouches,classic-nicotine-pouches,Nicotine Pouches,2025-10-10T08:34:07-07:00,2025-12-08T21:22:27-08:00,12mg / 50 Pack,ALP-CLASSIC-12MG-50PK,12.0,238.0,True,True
+ALP,2 Tier Prepacked Display,2-tier-prepacked-display,POS,2025-06-26T14:00:53-07:00,2025-10-21T16:02:08-07:00,Default Title,61767,,159.99,True,False
+ALP,Indoor Infrared Sauna,indoor-infrared-sauna,Rewards Store,2025-10-14T22:50:09-07:00,2025-10-14T22:56:15-07:00,Default Title,ALP-RWRDSTORE-041,,2700.0,True,False
+ALP,Traditional Hessen Woodworker Axe,traditional-hessen-woodworker-axe,Rewards Store,2025-10-14T22:48:28-07:00,2025-10-14T22:56:14-07:00,Default Title,ALP-RWRDSTORE-040,,180.0,True,False
+ALP,King James Holy Bible,king-james-holy-bible,Rewards Store,2025-10-14T22:46:47-07:00,2025-10-14T22:56:14-07:00,Default Title,ALP-RWRDSTORE-039,,80.0,True,False
+ALP,Nautica Marine 250 Underwater Seascooter,nautica-marine-250-underwater-seascooter,Rewards Store,2025-10-14T22:44:51-07:00,2025-10-14T22:56:14-07:00,Default Title,ALP-RWRDSTORE-038,,535.0,True,False
+ALP,DJI Mini 3 Drone,dji-mini-3-drone,Rewards Store,2025-10-14T22:43:11-07:00,2025-10-14T22:56:13-07:00,Default Title,ALP-RWRDSTORE-037,,550.0,True,False
+ALP,Golf Rangefinder,golf-rangefinder,Rewards Store,2025-10-14T22:40:23-07:00,2025-10-14T22:56:13-07:00,Default Title,ALP-RWRDSTORE-036,,50.0,True,False
+ALP,Garmin Striker Vivid 7sv Fishfinder,garmin-striker-vivid-7sv-fishfinder,Rewards Store,2025-10-14T22:38:24-07:00,2025-10-14T22:56:13-07:00,Default Title,ALP-RWRDSTORE-035,,520.0,True,False
+ALP,Pelican Sentinel 100X ANGLER Fishing Kayak,pelican-sentinel-100x-angler-fishing-kayak,Rewards Store,2025-10-14T22:35:57-07:00,2025-10-14T22:56:12-07:00,Default Title,ALP-RWRDSTORE-034,,400.0,True,False
+ALP,Wicked Ridge Commander M1 Crossbow,wicked-ridge-commander-m1-crossbow,Rewards Store,2025-10-14T22:34:05-07:00,2025-10-14T22:56:12-07:00,Default Title,ALP-RWRDSTORE-033,,600.0,True,False
+ALP,Leather Vertical Shoulder Holster,leather-vertical-shoulder-holster,Rewards Store,2025-10-14T22:31:38-07:00,2025-10-14T22:56:12-07:00,Default Title,ALP-RWRDSTORE-032,,186.0,True,False
+ALP,ScorpionEXO Covert Motorcycle Helmet,scorpionexo-covert-motorcycle-helmet,Rewards Store,2025-10-14T22:29:35-07:00,2025-10-14T22:56:11-07:00,Default Title,ALP-RWRDSTORE-031,,340.0,True,False
+ALP,3D VR Night Vision Goggles,3d-vr-night-vision-goggles,Rewards Store,2025-10-14T22:27:34-07:00,2025-10-14T22:56:11-07:00,Default Title,ALP-RWRDSTORE-030,,270.0,True,False
+ALP,Damascus Hunting Knife,damascus-hunting-knife,Rewards Store,2025-10-14T22:25:07-07:00,2025-10-14T22:56:10-07:00,Default Title,ALP-RWRDSTORE-029,,80.0,True,False
+ALP,Gerber Gear StrongArm Hunting Knife,gerber-gear-strongarm-hunting-knife,Rewards Store,2025-10-14T22:22:37-07:00,2025-10-14T22:56:10-07:00,Default Title,ALP-RWRDSTORE-028,,100.0,True,False
+ALP,Tactical Molle Vest,tactical-molle-vest,Rewards Store,2025-10-14T22:20:21-07:00,2025-10-14T22:56:10-07:00,Default Title,ALP-RWRDSTORE-027,,120.0,True,False
+ALP,Milwaukee Brushless Drill Combo Kit,milwaukee-brushless-drill-combo-kit,Rewards Store,2025-10-14T22:14:58-07:00,2025-10-14T22:56:09-07:00,Default Title,ALP-RWRDSTORE-025,,210.0,True,False
+ALP,Kirkwood 84” Billiards Table - Rustic Blond Finish,kirkwood-84-billiards-table-rustic-blond-finish,Rewards Store,2025-10-12T16:16:11-07:00,2025-10-12T19:50:49-07:00,Default Title,ALP-RWRDSTORE-024,,750.0,True,False
+ALP,250cc Dirt Bike,250cc-dirt-bike,Rewards Store,2025-10-12T16:13:08-07:00,2025-10-12T19:50:49-07:00,Default Title,ALP-RWRDSTORE-023,,1450.0,True,False
+ALP,6-Piece Camping Cookware Mess Kit,6-piece-camping-cookware-mess-kit,Rewards Store,2025-10-12T16:11:26-07:00,2025-10-12T19:50:48-07:00,Default Title,ALP-RWRDSTORE-022,,28.0,True,False
+ALP,SUV Tailgate Camping Tent,suv-tailgate-camping-tent,Rewards Store,2025-10-12T15:54:47-07:00,2025-10-12T19:50:48-07:00,Default Title,ALP-RWRDSTORE-021,,150.0,True,False
+ALP,Belkin MagSafe Vent Mount Pro,belkin-magsafe-vent-mount-pro,Rewards Store,2025-10-12T15:52:02-07:00,2025-10-12T19:50:47-07:00,Default Title,ALP-RWRDSTORE-019,,32.0,True,False
+ALP,"60"" Adjustable Height Work Bench",60-adjustable-height-work-bench,Rewards Store,2025-10-12T15:50:41-07:00,2025-10-12T19:50:47-07:00,Default Title,ALP-RWRDSTORE-018,,310.0,True,False
+ALP,Royal Gourmet Charcoal Grill & Smoker,royal-gourmet-charcoal-grill-smoker,Rewards Store,2025-10-12T15:48:33-07:00,2025-10-12T19:50:47-07:00,Default Title,ALP-RWRDSTORE-017,,150.0,True,False
+ALP,Dartboard Cabinet Set,dartboard-cabinet-set,Rewards Store,2025-10-12T15:44:28-07:00,2025-10-12T19:50:46-07:00,Default Title,ALP-RWRDSTORE-016,,110.0,True,False
+ALP,35-Piece Griddle Accessories Kit,35-piece-griddle-accessories-kit,Rewards Store,2025-10-12T15:42:00-07:00,2025-10-12T19:50:46-07:00,Default Title,ALP-RWRDSTORE-015,,30.0,True,False
+ALP,HOTO 40-Piece Tool Kit,hoto-40-piece-tool-kit,Rewards Store,2025-10-12T15:12:51-07:00,2025-10-12T19:50:46-07:00,Default Title,ALP-RWRDSTORE-014,,80.0,True,False
+ALP,Black Cherry Caffeine Pouches,black-cherry-caffeine-pouches,Caffeine Pouches,2025-09-23T12:08:36-07:00,2025-10-06T20:52:47-07:00,50mg / 5 Pack,61904,50.0,27.45,True,False
+ALP,Black Cherry Caffeine Pouches,black-cherry-caffeine-pouches,Caffeine Pouches,2025-09-23T12:08:36-07:00,2025-10-06T20:52:47-07:00,50mg / 20 Pack,CB-BLKCHR-50MG-20PK,50.0,104.28,True,False
+ALP,Peppermint Caffeine Pouches,peppermint-caffeine-pouches,Caffeine Pouches,2025-09-23T12:09:25-07:00,2025-10-06T20:52:35-07:00,50mg / 5 Pack,61910,50.0,27.45,True,False
+ALP,Peppermint Caffeine Pouches,peppermint-caffeine-pouches,Caffeine Pouches,2025-09-23T12:09:25-07:00,2025-10-06T20:52:35-07:00,50mg / 20 Pack,CB-PEPMNT-50MG-20PK,50.0,104.28,True,False
+ALP,Wintergreen Caffeine Pouches,wintergreen-caffeine-pouches,Caffeine Pouches,2025-09-23T12:09:40-07:00,2025-10-06T20:52:10-07:00,50mg / 5 Pack,61907,50.0,27.45,True,False
+ALP,Wintergreen Caffeine Pouches,wintergreen-caffeine-pouches,Caffeine Pouches,2025-09-23T12:09:40-07:00,2025-10-06T20:52:10-07:00,50mg / 20 Pack,CB-WNTGRN-50MG-20PK,50.0,104.28,True,False
+ALP,Spicy Cinnamon Caffeine Pouches,spicy-cinnamon-caffeine-pouches,Caffeine Pouches,2025-09-23T12:09:55-07:00,2025-10-06T20:51:49-07:00,50mg / 5 Pack,61901,50.0,27.45,True,False
+ALP,Spicy Cinnamon Caffeine Pouches,spicy-cinnamon-caffeine-pouches,Caffeine Pouches,2025-09-23T12:09:55-07:00,2025-10-06T20:51:49-07:00,50mg / 20 Pack,CB-SPCCIN-50MG-20PK,50.0,104.28,True,False
+ALP,JBL Vibe Beam Wireless Earbuds,jbl-vibe-beam-wireless-earbuds,Rewards Store,2025-09-15T11:16:31-07:00,2025-09-20T12:34:35-07:00,Default Title,ALP-RWRDSTORE-013,,55.0,True,False
+ALP,JBL Flip 5 Portable Speaker,jbl-flip-5-portable-speaker,Rewards Store,2025-09-15T11:10:17-07:00,2025-09-20T12:34:35-07:00,Default Title,ALP-RWRDSTORE-008,,90.0,True,False
+ALP,Amazon Echo Dot,amazon-echo-dot,Rewards Store,2025-09-14T23:58:24-07:00,2025-09-20T12:34:34-07:00,Default Title,ALP-RWRDSTORE-007,,50.0,True,False
+ALP,Beats Studio Pro - Black,beats-studio-pro-black,Rewards Store,2025-09-14T23:53:46-07:00,2025-09-20T12:34:34-07:00,Default Title,ALP-RWRDSTORE-006,,200.0,True,False
+ALP,Apple AirPods Pro 3,apple-airpods-pro-3,Rewards Store,2025-09-14T23:20:11-07:00,2025-09-20T12:34:33-07:00,Default Title,ALP-RWRDSTORE-004,,250.0,True,False
+ALP,Apple AirTag,apple-airtag,Rewards Store,2025-09-14T23:10:08-07:00,2025-09-20T12:34:33-07:00,Default Title,ALP-RWRDSTORE-003,,25.0,True,False
+ALP,$100 Amazon eGift Card,100-amazon-egift-card,Rewards Store,2025-09-14T23:03:22-07:00,2025-09-20T12:34:32-07:00,Default Title,ALP-RWRDSTORE-002,,100.0,True,False
+ALP,$50 Amazon eGift Card,50-amazon-egift-card,Rewards Store,2025-09-14T22:35:17-07:00,2025-09-20T12:34:31-07:00,Default Title,ALP-RWRDSTORE-001,,50.0,True,False
+ALP,Spearmint Nicotine Pouches,spearmint-nicotine-pouches,Nicotine Pouches,2025-08-18T08:49:18-07:00,2025-09-09T00:11:42-07:00,3mg / 5 Pack,61804,3.0,26.45,True,True
+ALP,Spearmint Nicotine Pouches,spearmint-nicotine-pouches,Nicotine Pouches,2025-08-18T08:49:18-07:00,2025-09-09T00:11:42-07:00,3mg / 20 Pack,ALP-SPEARMINT-3MG-20PK,3.0,99.96,True,True
+ALP,Spearmint Nicotine Pouches,spearmint-nicotine-pouches,Nicotine Pouches,2025-08-18T08:49:18-07:00,2025-09-09T00:11:42-07:00,3mg / 50 Pack,ALP-SPEARMINT-3MG-50PK,3.0,238.0,True,True
+ALP,Spearmint Nicotine Pouches,spearmint-nicotine-pouches,Nicotine Pouches,2025-08-18T08:49:18-07:00,2025-09-09T00:11:42-07:00,6mg / 5 Pack,61813,6.0,26.45,True,True
+ALP,Spearmint Nicotine Pouches,spearmint-nicotine-pouches,Nicotine Pouches,2025-08-18T08:49:18-07:00,2025-09-09T00:11:42-07:00,6mg / 20 Pack,ALP-SPEARMINT-6MG-20PK,6.0,99.96,True,True
+ALP,Spearmint Nicotine Pouches,spearmint-nicotine-pouches,Nicotine Pouches,2025-08-18T08:49:18-07:00,2025-09-09T00:11:42-07:00,6mg / 50 Pack,ALP-SPEARMINT-6MG-50PK,6.0,238.0,True,True
+ALP,Spearmint Nicotine Pouches,spearmint-nicotine-pouches,Nicotine Pouches,2025-08-18T08:49:18-07:00,2025-09-09T00:11:42-07:00,9mg / 5 Pack,61822,9.0,26.45,True,True
+ALP,Spearmint Nicotine Pouches,spearmint-nicotine-pouches,Nicotine Pouches,2025-08-18T08:49:18-07:00,2025-09-09T00:11:42-07:00,9mg / 20 Pack,ALP-SPEARMINT-9MG-20PK,9.0,99.96,True,True
+ALP,Spearmint Nicotine Pouches,spearmint-nicotine-pouches,Nicotine Pouches,2025-08-18T08:49:18-07:00,2025-09-09T00:11:42-07:00,9mg / 50 Pack,ALP-SPEARMINT-9MG-50PK,9.0,238.0,True,True
+ALP,Spearmint Nicotine Pouches,spearmint-nicotine-pouches,Nicotine Pouches,2025-08-18T08:49:18-07:00,2025-09-09T00:11:42-07:00,12mg / 5 Pack,61831,12.0,26.45,True,True
+ALP,Spearmint Nicotine Pouches,spearmint-nicotine-pouches,Nicotine Pouches,2025-08-18T08:49:18-07:00,2025-09-09T00:11:42-07:00,12mg / 20 Pack,ALP-SPEARMINT-12MG-20PK,12.0,99.96,True,True
+ALP,Spearmint Nicotine Pouches,spearmint-nicotine-pouches,Nicotine Pouches,2025-08-18T08:49:18-07:00,2025-09-09T00:11:42-07:00,12mg / 50 Pack,ALP-SPEARMINT-12MG-50PK,12.0,238.0,True,True
+ALP,Limited Edition Premium Travel Chassis Cream,premium-travel-chassis-cream,Travel Tin,2025-03-07T13:32:52-08:00,2025-08-22T12:24:55-07:00,Default Title,61686,,89.99,False,False
+ALP,50 Cal Wintergreen 9mg Ammo Can,50-cal-wintergreen-9mg-ammo-can,,2025-07-22T13:59:59-07:00,2025-08-18T20:56:58-07:00,Default Title,61762,9.0,249.99,False,True
+ALP,Leather Holster Canyon,leather-holster-canyon,Holster,2025-07-08T10:52:57-07:00,2025-07-21T21:46:56-07:00,Default Title,61759,,34.99,True,False
+ALP,Leather Holster Dune,leather-holster-dune,Holster,2025-07-08T10:51:57-07:00,2025-07-21T21:46:55-07:00,Default Title,61758,,34.99,True,False
+ALP,Leather Holster Woodland,leather-holster-woodland,Holster,2025-07-08T10:51:19-07:00,2025-07-21T21:46:55-07:00,Default Title,61760,,34.99,True,False
+ALP,Leather Holster Graphite,leather-holster-graphite,Holster,2025-07-08T10:50:24-07:00,2025-07-21T21:46:54-07:00,Default Title,61757,,34.99,True,False
+ALP,Tactical Holster Moss Green,tactical-holster-moss-green,Holster,2025-07-03T10:09:45-07:00,2025-07-21T21:46:53-07:00,Default Title,61753,,34.99,True,False
+ALP,Tactical Holster Desert Storm,tactical-holster-desert-storm,Holster,2025-07-03T10:09:04-07:00,2025-07-21T21:46:53-07:00,Default Title,61750,,34.99,True,False
+ALP,Tactical Holster Midnight Black,tactical-holster-midnight-black,Holster,2025-07-03T10:08:10-07:00,2025-07-21T21:46:52-07:00,Default Title,61699,,34.99,True,False
+ALP,Tactical Holster Hazard Yellow,tactical-holster-hazard-yellow,Holster,2025-07-03T10:05:40-07:00,2025-07-21T21:46:51-07:00,Default Title,61698,,34.99,True,False
+ALP,Limited Edition Silver Tin 1/100,limited-silver-tin,Travel Tin,2024-11-13T22:18:46-08:00,2025-06-17T18:04:21-07:00,Default Title,61676,,499.99,False,False
+ALP,Limited Edition Gold Tin 1/100,limited-gold-tin,Travel Tin,2024-11-13T21:56:32-08:00,2025-06-17T18:03:59-07:00,Default Title,61677,,999.99,False,False
+ALP,Tropical Fruit Nicotine Pouches,tropical-fruit-nicotine-pouches,Nicotine Pouches,2024-10-23T18:17:30-07:00,2025-06-10T08:05:29-07:00,3mg / 5 Pack,61610,3.0,26.45,True,True
+ALP,Tropical Fruit Nicotine Pouches,tropical-fruit-nicotine-pouches,Nicotine Pouches,2024-10-23T18:17:30-07:00,2025-06-10T08:05:29-07:00,3mg / 20 Pack,ALP-TROPFRUIT-3MG-20PK,3.0,99.96,True,True
+ALP,Tropical Fruit Nicotine Pouches,tropical-fruit-nicotine-pouches,Nicotine Pouches,2024-10-23T18:17:30-07:00,2025-06-10T08:05:29-07:00,3mg / 50 Pack,ALP-TROPFRUIT-3MG-50PK,3.0,238.0,True,True
+ALP,Tropical Fruit Nicotine Pouches,tropical-fruit-nicotine-pouches,Nicotine Pouches,2024-10-23T18:17:30-07:00,2025-06-10T08:05:29-07:00,6mg / 5 Pack,61625,6.0,26.45,True,True
+ALP,Tropical Fruit Nicotine Pouches,tropical-fruit-nicotine-pouches,Nicotine Pouches,2024-10-23T18:17:30-07:00,2025-06-10T08:05:29-07:00,6mg / 20 Pack,ALP-TROPFRUIT-6MG-20PK,6.0,99.96,True,True
+ALP,Tropical Fruit Nicotine Pouches,tropical-fruit-nicotine-pouches,Nicotine Pouches,2024-10-23T18:17:30-07:00,2025-06-10T08:05:29-07:00,6mg / 50 Pack,ALP-TROPFRUIT-6MG-50PK,6.0,238.0,True,True
+ALP,Tropical Fruit Nicotine Pouches,tropical-fruit-nicotine-pouches,Nicotine Pouches,2024-10-23T18:17:30-07:00,2025-06-10T08:05:29-07:00,9mg / 5 Pack,61640,9.0,26.45,True,True
+ALP,Tropical Fruit Nicotine Pouches,tropical-fruit-nicotine-pouches,Nicotine Pouches,2024-10-23T18:17:30-07:00,2025-06-10T08:05:29-07:00,9mg / 20 Pack,ALP-TROPFRUIT-9MG-20PK,9.0,99.96,True,True
+ALP,Tropical Fruit Nicotine Pouches,tropical-fruit-nicotine-pouches,Nicotine Pouches,2024-10-23T18:17:30-07:00,2025-06-10T08:05:29-07:00,9mg / 50 Pack,ALP-TROPFRUIT-9MG-50PK,9.0,238.0,True,True
+ALP,Tropical Fruit Nicotine Pouches,tropical-fruit-nicotine-pouches,Nicotine Pouches,2024-10-23T18:17:30-07:00,2025-06-10T08:05:29-07:00,12mg / 5 Pack,61846,12.0,26.45,True,True
+ALP,Tropical Fruit Nicotine Pouches,tropical-fruit-nicotine-pouches,Nicotine Pouches,2024-10-23T18:17:30-07:00,2025-06-10T08:05:29-07:00,12mg / 20 Pack,ALP-TROPFRUIT-12MG-20PK,12.0,99.96,True,True
+ALP,Tropical Fruit Nicotine Pouches,tropical-fruit-nicotine-pouches,Nicotine Pouches,2024-10-23T18:17:30-07:00,2025-06-10T08:05:29-07:00,12mg / 50 Pack,ALP-TROPFRUIT-12MG-50PK,12.0,238.0,True,True
+ALP,Refreshing Chill Nicotine Pouches,refreshing-chill-nicotine-pouches,Nicotine Pouches,2024-10-23T18:07:49-07:00,2025-06-10T08:05:28-07:00,3mg / 5 Pack,61613,3.0,26.45,True,True
+ALP,Refreshing Chill Nicotine Pouches,refreshing-chill-nicotine-pouches,Nicotine Pouches,2024-10-23T18:07:49-07:00,2025-06-10T08:05:28-07:00,3mg / 20 Pack,ALP-RFRSHCHLL-3MG-20PK,3.0,99.96,True,True
+ALP,Refreshing Chill Nicotine Pouches,refreshing-chill-nicotine-pouches,Nicotine Pouches,2024-10-23T18:07:49-07:00,2025-06-10T08:05:28-07:00,3mg / 50 Pack,ALP-RFRSHCHLL-3MG-50PK,3.0,238.0,True,True
+ALP,Refreshing Chill Nicotine Pouches,refreshing-chill-nicotine-pouches,Nicotine Pouches,2024-10-23T18:07:49-07:00,2025-06-10T08:05:28-07:00,6mg / 5 Pack,61628,6.0,26.45,True,True
+ALP,Refreshing Chill Nicotine Pouches,refreshing-chill-nicotine-pouches,Nicotine Pouches,2024-10-23T18:07:49-07:00,2025-06-10T08:05:28-07:00,6mg / 20 Pack,ALP-RFRSHCHLL-6MG-20PK,6.0,99.96,True,True
+ALP,Refreshing Chill Nicotine Pouches,refreshing-chill-nicotine-pouches,Nicotine Pouches,2024-10-23T18:07:49-07:00,2025-06-10T08:05:28-07:00,6mg / 50 Pack,ALP-RFRSHCHLL-6MG-50PK,6.0,238.0,True,True
+ALP,Refreshing Chill Nicotine Pouches,refreshing-chill-nicotine-pouches,Nicotine Pouches,2024-10-23T18:07:49-07:00,2025-06-10T08:05:28-07:00,9mg / 5 Pack,61643,9.0,26.45,True,True
+ALP,Refreshing Chill Nicotine Pouches,refreshing-chill-nicotine-pouches,Nicotine Pouches,2024-10-23T18:07:49-07:00,2025-06-10T08:05:28-07:00,9mg / 20 Pack,ALP-RFRSHCHLL-9MG-20PK,9.0,99.96,True,True
+ALP,Refreshing Chill Nicotine Pouches,refreshing-chill-nicotine-pouches,Nicotine Pouches,2024-10-23T18:07:49-07:00,2025-06-10T08:05:28-07:00,9mg / 50 Pack,ALP-RFRSHCHLL-9MG-50PK,9.0,238.0,True,True
+ALP,Refreshing Chill Nicotine Pouches,refreshing-chill-nicotine-pouches,Nicotine Pouches,2024-10-23T18:07:49-07:00,2025-06-10T08:05:28-07:00,12mg / 5 Pack,61849,12.0,26.45,True,True
+ALP,Refreshing Chill Nicotine Pouches,refreshing-chill-nicotine-pouches,Nicotine Pouches,2024-10-23T18:07:49-07:00,2025-06-10T08:05:28-07:00,12mg / 20 Pack,ALP-RFRSHCHLL-12MG-20PK,12.0,99.96,True,True
+ALP,Refreshing Chill Nicotine Pouches,refreshing-chill-nicotine-pouches,Nicotine Pouches,2024-10-23T18:07:49-07:00,2025-06-10T08:05:28-07:00,12mg / 50 Pack,ALP-RFRSHCHLL-12MG-50PK,12.0,238.0,True,True
+ALP,Mountain Wintergreen Nicotine Pouches,mountain-wintergreen-nicotine-pouches,Nicotine Pouches,2024-10-23T17:45:13-07:00,2025-06-10T08:05:27-07:00,3mg / 5 Pack,61607,3.0,26.45,True,True
+ALP,Mountain Wintergreen Nicotine Pouches,mountain-wintergreen-nicotine-pouches,Nicotine Pouches,2024-10-23T17:45:13-07:00,2025-06-10T08:05:27-07:00,3mg / 20 Pack,ALP-MTNWNTRGN-3MG-20PK,3.0,99.96,True,True
+ALP,Mountain Wintergreen Nicotine Pouches,mountain-wintergreen-nicotine-pouches,Nicotine Pouches,2024-10-23T17:45:13-07:00,2025-06-10T08:05:27-07:00,3mg / 50 Pack,ALP-MTNWNTRGN-3MG-50PK,3.0,238.0,True,True
+ALP,Mountain Wintergreen Nicotine Pouches,mountain-wintergreen-nicotine-pouches,Nicotine Pouches,2024-10-23T17:45:13-07:00,2025-06-10T08:05:27-07:00,6mg / 5 Pack,61622,6.0,26.45,True,True
+ALP,Mountain Wintergreen Nicotine Pouches,mountain-wintergreen-nicotine-pouches,Nicotine Pouches,2024-10-23T17:45:13-07:00,2025-06-10T08:05:27-07:00,6mg / 20 Pack,ALP-MTNWNTRGN-6MG-20PK,6.0,99.96,True,True
+ALP,Mountain Wintergreen Nicotine Pouches,mountain-wintergreen-nicotine-pouches,Nicotine Pouches,2024-10-23T17:45:13-07:00,2025-06-10T08:05:27-07:00,6mg / 50 Pack,ALP-MTNWNTRGN-6MG-50PK,6.0,238.0,True,True
+ALP,Mountain Wintergreen Nicotine Pouches,mountain-wintergreen-nicotine-pouches,Nicotine Pouches,2024-10-23T17:45:13-07:00,2025-06-10T08:05:27-07:00,9mg / 5 Pack,61637,9.0,26.45,True,True
+ALP,Mountain Wintergreen Nicotine Pouches,mountain-wintergreen-nicotine-pouches,Nicotine Pouches,2024-10-23T17:45:13-07:00,2025-06-10T08:05:27-07:00,9mg / 20 Pack,ALP-MTNWNTRGN-9MG-20PK,9.0,99.96,True,True
+ALP,Mountain Wintergreen Nicotine Pouches,mountain-wintergreen-nicotine-pouches,Nicotine Pouches,2024-10-23T17:45:13-07:00,2025-06-10T08:05:27-07:00,9mg / 50 Pack,ALP-MTNWNTRGN-9MG-50PK,9.0,238.0,True,True
+ALP,Mountain Wintergreen Nicotine Pouches,mountain-wintergreen-nicotine-pouches,Nicotine Pouches,2024-10-23T17:45:13-07:00,2025-06-10T08:05:27-07:00,12mg / 5 Pack,61843,12.0,26.45,True,True
+ALP,Mountain Wintergreen Nicotine Pouches,mountain-wintergreen-nicotine-pouches,Nicotine Pouches,2024-10-23T17:45:13-07:00,2025-06-10T08:05:27-07:00,12mg / 20 Pack,ALP-MTNWNTRGN-12MG-20PK,12.0,99.96,True,True
+ALP,Mountain Wintergreen Nicotine Pouches,mountain-wintergreen-nicotine-pouches,Nicotine Pouches,2024-10-23T17:45:13-07:00,2025-06-10T08:05:27-07:00,12mg / 50 Pack,ALP-MTNWNTRGN-12MG-50PK,12.0,238.0,True,True
+ALP,Chilled Mint Nicotine Pouches,chilled-mint-nicotine-pouches,Nicotine Pouches,2024-10-06T00:44:49-07:00,2025-06-10T08:05:26-07:00,3mg / 5 Pack,61601,3.0,26.45,True,True
+ALP,Chilled Mint Nicotine Pouches,chilled-mint-nicotine-pouches,Nicotine Pouches,2024-10-06T00:44:49-07:00,2025-06-10T08:05:26-07:00,3mg / 20 Pack,ALP-CHLLDMINT-3MG-20PK,3.0,99.96,True,True
+ALP,Chilled Mint Nicotine Pouches,chilled-mint-nicotine-pouches,Nicotine Pouches,2024-10-06T00:44:49-07:00,2025-06-10T08:05:26-07:00,3mg / 50 Pack,ALP-CHLLDMINT-3MG-50PK,3.0,238.0,True,True
+ALP,Chilled Mint Nicotine Pouches,chilled-mint-nicotine-pouches,Nicotine Pouches,2024-10-06T00:44:49-07:00,2025-06-10T08:05:26-07:00,6mg / 5 Pack,61616,6.0,26.45,True,True
+ALP,Chilled Mint Nicotine Pouches,chilled-mint-nicotine-pouches,Nicotine Pouches,2024-10-06T00:44:49-07:00,2025-06-10T08:05:26-07:00,6mg / 20 Pack,ALP-CHLLDMINT-6MG-20PK,6.0,99.96,True,True
+ALP,Chilled Mint Nicotine Pouches,chilled-mint-nicotine-pouches,Nicotine Pouches,2024-10-06T00:44:49-07:00,2025-06-10T08:05:26-07:00,6mg / 50 Pack,ALP-CHLLDMINT-6MG-50PK,6.0,238.0,True,True
+ALP,Chilled Mint Nicotine Pouches,chilled-mint-nicotine-pouches,Nicotine Pouches,2024-10-06T00:44:49-07:00,2025-06-10T08:05:26-07:00,9mg / 5 Pack,61631,9.0,26.45,True,True
+ALP,Chilled Mint Nicotine Pouches,chilled-mint-nicotine-pouches,Nicotine Pouches,2024-10-06T00:44:49-07:00,2025-06-10T08:05:26-07:00,9mg / 20 Pack,ALP-CHLLDMINT-9MG-20PK,9.0,99.96,True,True
+ALP,Chilled Mint Nicotine Pouches,chilled-mint-nicotine-pouches,Nicotine Pouches,2024-10-06T00:44:49-07:00,2025-06-10T08:05:26-07:00,9mg / 50 Pack,ALP-CHLLDMINT-9MG-50PK,9.0,238.0,True,True
+ALP,Chilled Mint Nicotine Pouches,chilled-mint-nicotine-pouches,Nicotine Pouches,2024-10-06T00:44:49-07:00,2025-06-10T08:05:26-07:00,12mg / 5 Pack,61837,12.0,26.45,True,True
+ALP,Chilled Mint Nicotine Pouches,chilled-mint-nicotine-pouches,Nicotine Pouches,2024-10-06T00:44:49-07:00,2025-06-10T08:05:26-07:00,12mg / 20 Pack,ALP-CHLLDMINT-12MG-20PK,12.0,99.96,True,True
+ALP,Chilled Mint Nicotine Pouches,chilled-mint-nicotine-pouches,Nicotine Pouches,2024-10-06T00:44:49-07:00,2025-06-10T08:05:26-07:00,12mg / 50 Pack,ALP-CHLLDMINT-12MG-50PK,12.0,238.0,True,True
+ALP,Coffee Break Caffeine Pouches,coffee-break-caffeine-pouches,Caffeine Pouches,2025-05-07T13:31:50-07:00,2025-06-10T07:24:09-07:00,50mg / 5 Pack,61731,50.0,27.45,True,False
+ALP,Coffee Break Caffeine Pouches,coffee-break-caffeine-pouches,Caffeine Pouches,2025-05-07T13:31:50-07:00,2025-06-10T07:24:09-07:00,50mg / 20 Pack,CB-COFBRK-50MG-20PK,50.0,104.28,True,False
+ALP,For Lips Not Libs Trucker Hat,for-lips-not-libs-trucker-hat,Apparel,2025-05-22T10:12:37-07:00,2025-05-22T15:09:01-07:00,Default Title,61764,,29.99,True,False
+ALP,Sweet Nectar Nicotine Pouches,sweet-nectar-nicotine-pouches,Nicotine Pouches,2024-10-23T18:14:18-07:00,2025-05-20T22:11:51-07:00,3mg / 5 Pack,61604,3.0,26.45,True,True
+ALP,Sweet Nectar Nicotine Pouches,sweet-nectar-nicotine-pouches,Nicotine Pouches,2024-10-23T18:14:18-07:00,2025-05-20T22:11:51-07:00,3mg / 20 Pack,ALP-SWEETNCTR-3MG-20PK,3.0,99.96,True,True
+ALP,Sweet Nectar Nicotine Pouches,sweet-nectar-nicotine-pouches,Nicotine Pouches,2024-10-23T18:14:18-07:00,2025-05-20T22:11:51-07:00,3mg / 50 Pack,ALP-SWEETNCTR-3MG-50PK,3.0,238.0,True,True
+ALP,Sweet Nectar Nicotine Pouches,sweet-nectar-nicotine-pouches,Nicotine Pouches,2024-10-23T18:14:18-07:00,2025-05-20T22:11:51-07:00,6mg / 5 Pack,61619,6.0,26.45,True,True
+ALP,Sweet Nectar Nicotine Pouches,sweet-nectar-nicotine-pouches,Nicotine Pouches,2024-10-23T18:14:18-07:00,2025-05-20T22:11:51-07:00,6mg / 20 Pack,ALP-SWEETNCTR-6MG-20PK,6.0,99.96,True,True
+ALP,Sweet Nectar Nicotine Pouches,sweet-nectar-nicotine-pouches,Nicotine Pouches,2024-10-23T18:14:18-07:00,2025-05-20T22:11:51-07:00,6mg / 50 Pack,ALP-SWEETNCTR-6MG-50PK,6.0,238.0,True,True
+ALP,Sweet Nectar Nicotine Pouches,sweet-nectar-nicotine-pouches,Nicotine Pouches,2024-10-23T18:14:18-07:00,2025-05-20T22:11:51-07:00,9mg / 5 Pack,61634,9.0,26.45,True,True
+ALP,Sweet Nectar Nicotine Pouches,sweet-nectar-nicotine-pouches,Nicotine Pouches,2024-10-23T18:14:18-07:00,2025-05-20T22:11:51-07:00,9mg / 20 Pack,ALP-SWEETNCTR-9MG-20PK,9.0,99.96,True,True
+ALP,Sweet Nectar Nicotine Pouches,sweet-nectar-nicotine-pouches,Nicotine Pouches,2024-10-23T18:14:18-07:00,2025-05-20T22:11:51-07:00,9mg / 50 Pack,ALP-SWEETNCTR-9MG-50PK,9.0,238.0,True,True
+ALP,Sweet Nectar Nicotine Pouches,sweet-nectar-nicotine-pouches,Nicotine Pouches,2024-10-23T18:14:18-07:00,2025-05-20T22:11:51-07:00,12mg / 5 Pack,61840,12.0,26.45,True,True
+ALP,Sweet Nectar Nicotine Pouches,sweet-nectar-nicotine-pouches,Nicotine Pouches,2024-10-23T18:14:18-07:00,2025-05-20T22:11:51-07:00,12mg / 20 Pack,ALP-SWEETNCTR-12MG-20PK,12.0,99.96,True,True
+ALP,Sweet Nectar Nicotine Pouches,sweet-nectar-nicotine-pouches,Nicotine Pouches,2024-10-23T18:14:18-07:00,2025-05-20T22:11:51-07:00,12mg / 50 Pack,ALP-SWEETNCTR-12MG-50PK,12.0,238.0,True,True
+ALP,Tip,tip,,2025-04-09T11:25:12-07:00,2025-04-09T11:25:12-07:00,Default Title,,,0.0,True,False
+ALP,Premium Travel Chassis Military Green,premium-travel-chassis-military-green,Travel Tin,2025-03-07T13:35:26-08:00,2025-03-13T07:34:27-07:00,Default Title,61683,,89.99,True,False
+ALP,Ranger Hat Cream & Navy,ranger-hat-cream-navy,Apparel,2024-11-10T15:51:57-08:00,2024-11-10T22:52:45-08:00,Default Title,61672,,29.99,False,False
+ALP,Better Time Hat,better-time-hat-cream-navy,Apparel,2024-11-10T15:53:17-08:00,2024-11-10T22:48:31-08:00,Default Title,61673,,29.99,False,False
+ALP,Ranger Hat Navy,ranger-hat-navy,Apparel,2024-11-10T15:50:38-08:00,2024-11-10T22:27:49-08:00,Default Title,61671,,29.99,False,False
+ALP,Arched Logo Hat,arched-logo-hat-navy,Apparel,2024-11-10T15:48:37-08:00,2024-11-10T21:38:44-08:00,Default Title,61670,,29.99,False,False
+ALP,Classic Hoodie Blue,classic-hoodie-blue,Apparel,2024-11-10T13:05:53-08:00,2024-11-10T13:10:30-08:00,S,61665,,64.99,True,False
+ALP,Classic Hoodie Blue,classic-hoodie-blue,Apparel,2024-11-10T13:05:53-08:00,2024-11-10T13:10:30-08:00,M,61666,,64.99,True,False
+ALP,Classic Hoodie Blue,classic-hoodie-blue,Apparel,2024-11-10T13:05:53-08:00,2024-11-10T13:10:30-08:00,L,61667,,64.99,True,False
+ALP,Classic Hoodie Blue,classic-hoodie-blue,Apparel,2024-11-10T13:05:53-08:00,2024-11-10T13:10:30-08:00,XL,61668,,64.99,True,False
+ALP,Classic Hoodie Blue,classic-hoodie-blue,Apparel,2024-11-10T13:05:53-08:00,2024-11-10T13:10:30-08:00,XXL,61669,,64.99,True,False
+ALP,Tea Bag Tee,tea-bag-tee-cream,Apparel,2024-11-10T09:03:14-08:00,2024-11-10T09:18:39-08:00,S,61655,,29.99,True,False
+ALP,Tea Bag Tee,tea-bag-tee-cream,Apparel,2024-11-10T09:03:14-08:00,2024-11-10T09:18:39-08:00,M,61656,,29.99,True,False
+ALP,Tea Bag Tee,tea-bag-tee-cream,Apparel,2024-11-10T09:03:14-08:00,2024-11-10T09:18:39-08:00,L,61657,,29.99,True,False
+ALP,Tea Bag Tee,tea-bag-tee-cream,Apparel,2024-11-10T09:03:14-08:00,2024-11-10T09:18:39-08:00,XL,61658,,29.99,True,False
+ALP,Tea Bag Tee,tea-bag-tee-cream,Apparel,2024-11-10T09:03:14-08:00,2024-11-10T09:18:39-08:00,XXL,61659,,29.99,True,False
+ALP,Better Time Tee,better-time-tee-cream,Apparel,2024-11-10T07:39:05-08:00,2024-11-10T09:18:32-08:00,S,61645,,29.99,True,False
+ALP,Better Time Tee,better-time-tee-cream,Apparel,2024-11-10T07:39:05-08:00,2024-11-10T09:18:32-08:00,M,61646,,29.99,True,False
+ALP,Better Time Tee,better-time-tee-cream,Apparel,2024-11-10T07:39:05-08:00,2024-11-10T09:18:32-08:00,L,61647,,29.99,True,False
+ALP,Better Time Tee,better-time-tee-cream,Apparel,2024-11-10T07:39:05-08:00,2024-11-10T09:18:32-08:00,XL,61648,,29.99,True,False
+ALP,Better Time Tee,better-time-tee-cream,Apparel,2024-11-10T07:39:05-08:00,2024-11-10T09:18:32-08:00,XXL,61649,,29.99,True,False
+ALP,Classic Tee Cream,classic-tee-cream,Apparel,2024-11-10T08:40:19-08:00,2024-11-10T09:18:18-08:00,S,61650,,29.99,True,False
+ALP,Classic Tee Cream,classic-tee-cream,Apparel,2024-11-10T08:40:19-08:00,2024-11-10T09:18:18-08:00,M,61651,,29.99,True,False
+ALP,Classic Tee Cream,classic-tee-cream,Apparel,2024-11-10T08:40:19-08:00,2024-11-10T09:18:18-08:00,L,61652,,29.99,True,False
+ALP,Classic Tee Cream,classic-tee-cream,Apparel,2024-11-10T08:40:19-08:00,2024-11-10T09:18:18-08:00,XL,61653,,29.99,True,False
+ALP,Classic Tee Cream,classic-tee-cream,Apparel,2024-11-10T08:40:19-08:00,2024-11-10T09:18:18-08:00,XXL,61654,,29.99,True,False
+ALP,Classic Tee Blue,classic-tee-blue,Apparel,2024-11-10T08:42:53-08:00,2024-11-10T09:18:05-08:00,S,61660,,29.99,True,False
+ALP,Classic Tee Blue,classic-tee-blue,Apparel,2024-11-10T08:42:53-08:00,2024-11-10T09:18:05-08:00,M,61661,,29.99,True,False
+ALP,Classic Tee Blue,classic-tee-blue,Apparel,2024-11-10T08:42:53-08:00,2024-11-10T09:18:05-08:00,L,61662,,29.99,True,False
+ALP,Classic Tee Blue,classic-tee-blue,Apparel,2024-11-10T08:42:53-08:00,2024-11-10T09:18:05-08:00,XL,61663,,29.99,False,False
+ALP,Classic Tee Blue,classic-tee-blue,Apparel,2024-11-10T08:42:53-08:00,2024-11-10T09:18:05-08:00,XXL,61664,,29.99,True,False

@@ -1,0 +1,47 @@
+name: scrape
+on:
+  schedule:
+    - cron: "0 12 * * 1"     # weekly, Monday 12:00 UTC
+    - cron: "0 12 1,15 * *"  # biweekly (1st and 15th)
+    - cron: "0 12 8 * *"     # monthly (8th, after Census releases)
+  workflow_dispatch:
+    inputs:
+      which:
+        description: "Set to run"
+        type: choice
+        options: [all, weekly, biweekly, monthly]
+        default: all
+concurrency: scrape   # never two runs pushing data at once
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    permissions: { contents: write }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - name: pick schedule
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "WHICH=${{ inputs.which }}" >> $GITHUB_ENV
+          else
+            case "${{ github.event.schedule }}" in
+              "0 12 * * 1") echo "WHICH=weekly" >> $GITHUB_ENV ;;
+              "0 12 1,15 * *") echo "WHICH=biweekly" >> $GITHUB_ENV ;;
+              *) echo "WHICH=monthly" >> $GITHUB_ENV ;;
+            esac
+          fi
+      - run: python run_all.py $WHICH
+        env:
+          # trends: Google rate-limits Actions IPs, run it locally. reddit: no keys yet.
+          SKIP_MODULES: scrapers.trends,scrapers.reddit_mentions
+          CENSUS_API_KEY: ${{ secrets.CENSUS_API_KEY }}
+          STOCKIST_TAG: ${{ secrets.STOCKIST_TAG }}
+      - name: commit data
+        if: always()
+        run: |
+          git config user.name "scraper-bot"; git config user.email "bot@users.noreply.github.com"
+          git add data && git commit -m "data $(date -u +%F) ($WHICH)" || echo "nothing new"
+          git push
