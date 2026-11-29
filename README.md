@@ -15,7 +15,7 @@ cp .env.example .env                                     # add your keys
 |---|---|---|
 | `census_imports` | monthly | **free Census key (required; keyless calls are now rejected)**; keep `data/reported_modern_oral.csv` updated |
 | `fre_locator` | biweekly | nothing (decodes local.frepouch.com's zoom-5 map tiles; ~30 requests) |
-| `alp_locator` | biweekly | `STOCKIST_TAG` in `.env` / Actions secret (alppouch.com serves a bot challenge, so the tag must be copied from DevTools) |
+| `alp_locator` | biweekly | `STOCKIST_TAG` in `.env` / Actions secret (Stockist search API, tag map_pqkj57y3; quadtree of ~1,900 searches, about 1 hour) |
 | `locator_diff fre` / `alp` | biweekly | runs automatically on the two newest snapshots in `data/locator/<brand>/` |
 | `haypp_reviews` | monthly | nothing (Nicokick via Yotpo v1 API with true per-strength attribution; Northerner HTML) |
 | `wayback fre` / `alp` | once | presets for the locator endpoints; web.archive.org must be reachable |
@@ -39,7 +39,7 @@ Not scripted on purpose:
 
 ## Status (2026-11-28)
 Working: shopify_feed, review_counts, fda_authorizations, census_imports, fre_locator, per_variant_reviews (FRE),
-jobs, haypp_reviews, trends (local only). Blocked: alp_locator and ALP reviews (alppouch.com bot challenge),
+jobs, haypp_reviews, trends (local only). Blocked: ALP reviews (alppouch.com bot challenge; Loox endpoint needed),
 wayback (archive.org unreachable from the cloud environment used for testing), sentiment/reddit (not set up).
 `common.get` raises `BlockedError` if a site serves a bot-challenge page. Back off; don't bypass.
 Haypp sites show a client-side soft age gate; scrapers only read what the server returns to all visitors.

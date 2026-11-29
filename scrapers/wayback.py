@@ -7,7 +7,7 @@ data/wayback/locator_history.csv.
 
 Presets (Task 1 endpoints):
   fre  local.frepouch.com/assets/maps/layers/original/5/   (zoom-5 vector tiles, prefix match)
-  alp  stockist.co/api/v1/<STOCKIST_TAG>/locations/all      (needs STOCKIST_TAG in .env)
+  alp  stockist.co/api/v1/map_pqkj57y3/                     (prefix; any archived Stockist responses)
 
 Run:  python -m scrapers.wayback fre
       python -m scrapers.wayback alp
@@ -19,7 +19,7 @@ from .common import get, DATA
 
 CDX = "https://web.archive.org/cdx/search/cdx"
 PRESETS = {"fre": ("local.frepouch.com/assets/maps/layers/original/5/", True),
-           "alp": ("stockist.co/api/v1/{tag}/locations/all", False)}
+           "alp": ("stockist.co/api/v1/{tag}/", True)}
 
 def slug(u):
     return re.sub(r"[^A-Za-z0-9]+", "_", u.split("://")[-1])[-120:]
@@ -52,17 +52,19 @@ def parse_fre(month_dir):
 
 def parse_alp(month_dir):
     import json
+    rows = []   # archived search responses each hold <=100 nearest stores; union them per month
     for f in month_dir.glob("*.json"):
-        js = json.loads(f.read_text())
-        return pd.DataFrame(js if isinstance(js, list) else js.get("locations", []))
-    return pd.DataFrame()
+        try: js = json.loads(f.read_text())
+        except ValueError: continue
+        rows += js if isinstance(js, list) else js.get("locations", [])
+    return pd.DataFrame(rows).drop_duplicates("id") if rows else pd.DataFrame()
 
 def main():
     label = sys.argv[1]
     if label in PRESETS and len(sys.argv) == 2:
         url, prefix = PRESETS[label]
         if "{tag}" in url:
-            tag = os.getenv("STOCKIST_TAG") or sys.exit("Set STOCKIST_TAG in .env for the ALP preset.")
+            tag = os.getenv("STOCKIST_TAG") or "map_pqkj57y3"
             url = url.format(tag=tag)
     else:
         url, prefix = sys.argv[2], "--prefix" in sys.argv
