@@ -54,3 +54,7 @@ The Cadence column in the table above is a suggested rhythm for manual runs, not
 ## Ground rules
 Check each site's terms and robots.txt, keep the polite delays in `common.py`, never log in or bypass
 age gates, and don't store reviewer personal data.
+
+## Packaging (alt data package)
+
+`python -m scrapers.package_alt_data` writes `outputs/<date>/` (gitignored): a zip of everything in `data/` with a README manifest, `TPB_Alt_Data_Synthesis_<date>.xlsx`, `TPB_Alt_Data_Comparison_<date>.xlsx` (vs the most recent earlier package and the Nov 6, 2026 baseline in `reference/alt_data`) and `metrics.json` for the next run. Formulas are recalculated with LibreOffice (`tools/xlsx_recalc`); pass `--no-recalc` to skip that.

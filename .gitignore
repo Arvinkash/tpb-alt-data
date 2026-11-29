@@ -5,3 +5,4 @@ __pycache__/
 data/per_variant/cache/
 reference/
 data/saturation/_geo/
+outputs/
