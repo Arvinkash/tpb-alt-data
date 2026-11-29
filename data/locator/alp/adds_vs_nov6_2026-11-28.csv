@@ -1,0 +1,1469 @@
+key,name,state,city,street,lat,lon,chain
+loc_zzrpgzrw,The Hot Box,FL,Miami,10415 nw 41st,25.81171576,-80.36661026,THE HOT BOX
+loc_exn9km7v,Global Mart Seacrest,FL,Delray Beach,2200 Seacrest Boulevard,26.48594300,-80.07155100,GLOBAL MART SEACREST
+loc_jyxemy2e,Jr Step In Food Mart,FL,North Palm Beach,800 Northlake Blvd,26.80750000,-80.06939600,JR STEP IN FOOD MART
+loc_696qer55,Bens Market #17,WA,Blaine,1300 Boblett St,48.99148803,-122.73401201,BENS MARKET
+loc_576vej7n,Soper C Store LLC,WA,Marysville,8805 Soper Hill Rd,48.02191100,-122.11206600,SOPER C
+loc_qzwryg9y,Cigar Land,WA,Everett,7601 evergreen way,47.92979785,-122.22045200,CIGAR LAND
+loc_69gnzkx5,Roy's Variety,ME,St. Agatha,276 Main St,47.24378900,-68.32889600,ROY'S VARIETY
+loc_zzrpgjyw,Romeo's 1 Stop,ME,Frenchville,355 Us Rt 1,47.28144400,-68.39821200,ROMEO'S 1 STOP
+loc_57jwx2pn,Dodo's Market,ME,Caribou,539 Access Hwy,46.88538768,-67.95006111,DODO'S MARKET
+loc_exn8xj9v,Maine Smoke Shop - Houlton Me,ME,Houlton,139 North St,46.13506947,-67.83935137,MAINE SMOKE SHOP - HOULTON ME
+loc_xpzqexw6,Maine Smoke Shop,ME,Dover Foxcroft,2 E Main St,45.18360789,-69.22772420,MAINE SMOKE SHOP
+loc_956r8xky,Maine Smoke Shop,ME,Old Town,498 Stillwater Ave,44.92725736,-68.66616113,MAINE SMOKE SHOP
+loc_qzgmvpjy,Maine Smoke Shop,ME,Brewer,407 Wilson St,44.78444734,-68.75241113,MAINE SMOKE SHOP
+loc_8yze8r26,Maine Smoke Shop,ME,Ellsworth,42 Downeast Hwy,44.53081730,-68.40229112,MAINE SMOKE SHOP
+loc_zzrpgj6w,Maine Smoke Shop,ME,Newport,66 Main Street,44.83707000,-69.28470000,MAINE SMOKE SHOP
+loc_zzrpgjvw,Maine Smoke Shop,ME,Skowhegan,102 Water St,44.76576733,-69.71812114,MAINE SMOKE SHOP
+loc_57jwx28n,Maine Smoke Shop,ME,Waterville,126 College Ave,44.56719730,-69.62382114,MAINE SMOKE SHOP
+loc_k6nmx2qq,Sweet Dreams,ME,Smithfield,164 Village Rd,44.64283000,-69.82160400,SWEET DREAMS
+loc_g28wjyr7,John's Market Inc,ME,Waterville,139 1st Rangeway,44.55159600,-69.65236800,JOHN'S MARKET INC
+loc_wykv289x,Maine Smoke Shop,ME,Farmington,218 Wilton Rd,44.65498732,-70.15044115,MAINE SMOKE SHOP
+loc_m7nxk9qv,Farmington Smoke And Vape - Me,ME,Farmington,232 Wilton Rd,44.65423732,-70.14994115,FARMINGTON SMOKE AND VAPE - ME
+loc_exzy2v7v,Maine Smoke Shop,ME,Rockland,193 Park St,44.10193723,-69.12064113,MAINE SMOKE SHOP
+loc_57jwx2wn,Maine Smoke Shop,ME,Augusta,52 Western Ave,44.31130726,-69.78573114,MAINE SMOKE SHOP
+loc_57jwx2nn,Nouria,ME,Farmingdale,554 Maine Avenue,44.25828725,-69.77538114,NOURIA
+loc_g28wjym7,Maine Smoke Shop,ME,Farmingdale,519 Maine Ave,44.25659725,-69.77318114,MAINE SMOKE SHOP
+loc_n98m6vr5,Maine Smoke Shop,ME,Mexico,137 Main St,44.55628730,-70.54021116,MAINE SMOKE SHOP
+loc_m7nxk9xv,Mills Market,ME,Andover,28 S Main St,44.63457731,-70.75075116,MILLS MARKET
+loc_n98m6vq5,Nouria 1092 - Leeds Me,ME,Leeds,118 Us Rte 202,44.22266100,-70.08894200,NOURIA 1092 - LEEDS ME
+loc_956r8xqy,Roopers,ME,Lewiston,686 Main St,44.12106723,-70.20348115,ROOPERS
+loc_k6nmpwpq,Mikes Gas,VT,West Burke,3799 Us Route 5,44.63792500,-71.97828100,MIKES GAS
+loc_exn8xppv,Route 37 Country Store,NY,Westville,4390 State Route 37,44.91454200,-74.36440200,ROUTE 37 COUNTRY STORE
+loc_wykvjqjx,Nan's Mobil,VT,Fairfax,1301 Main Street,44.67478732,-73.01944120,NAN'S MOBIL
+loc_956r7k7y,Craftsbury Country,VT,Craftsbury,25 S Craftsbury Rd,44.63581731,-72.37272119,CRAFTSBURY COUNTRY
+loc_8yze6k66,Sammys Quick Stop,VT,Winooski,264 Malletts Bay Ave,44.49720729,-73.19514120,SAMMYS QUICK STOP
+loc_xpzq5ye6,Nj Beverages LLC,VT,Burlington,500 Riverside Ave,44.48940976,-73.20396716,NJ BEVERAGES LLC
+loc_m7nxe2kv,Catamount Tobacco & Convenience,VT,Burlington,75 Church St,44.47590067,-73.21261064,CATAMOUNT TOBACCO & CONVENIENCE
+loc_vmz92v2m,Dudleys,VT,East Montpelier,2915 Us Route 2,44.31113200,-72.69933400,DUDLEYS
+loc_956r7yzy,Top Of The Hill Store Nh,NH,Whitefield,395 Dalton Rd,44.40568796,-71.72234071,TOP OF THE HILL
+loc_57jwxgwn,Chippewa Point,MI,Spruce,6575 Us 23,44.84555300,-83.40664000,CHIPPEWA POINT
+loc_pqkm9w5k,Petoskey Ez,MI,Petosky,1320 N Us-31,45.38903054,-84.91066320,PETOSKEY EZ
+loc_57jwx66n,Circle K #6100,MN,Duluth,1530 Woodland Ave Ste B,46.82081300,-92.07468100,CIRCLE K
+loc_69gnz625,LAAR Tobacco Vapor,MN,Cloquet,1206 Mn-33 N,46.76611300,-92.45077600,LAAR TOBACCO VAPOR
+loc_k6789r8q,Cigs 4 Less,MN,Duluth,4602 Grand Avenue,46.74526200,-92.15918500,CIGS 4 LESS
+loc_956r8vqy,Circle K #6293,MN,Duluth,5430 Grand Avenue,46.74082500,-92.16560100,CIRCLE K
+loc_xpkrpvr6,Pluto's Smoke Shop,ND,Grand Forks,1440 S Washington St,47.90765785,-97.04519159,PLUTO'S SMOKE SHOP
+loc_2m6zmyz9,Pony Express Shell - Bismark,ND,Bismarck,1020 S Washington St,46.79392800,-100.79505800,PONY EXPRESS SHELL - BISMARK
+loc_jyevj52e,Nodak True Value ,ND,Linton,8030 Hwy 83,46.25886268,-100.23188472,NODAK TRUE VALUE
+loc_wy5xypxx,Vape Smoking Shop,MT,Columbia Falls,1502 9th St W,48.37077800,-114.20262700,VAPE SMOKING SHOP
+loc_ex8yr9wv,Town Pump,MT,Eureka,PO Box 1108 10 Dewey Ave & Hwy 93,48.87853200,-115.05224600,TOWN PUMP
+loc_8y9p5m86,R & P Glenn LLC Site -76,WA,Chelan,302 E Woodin Ave,47.83947784,-120.01429197,R & P GLENN LLC SITE
+loc_8yze8r76,Maine Smoke Shop,ME,Topsham,20 Topsham Fair Mall Rd,43.93840720,-69.97628115,MAINE SMOKE SHOP
+loc_qzgmvp8y,Boot Leggers Beverage,ME,Lisbon,210 Lisbon St,44.03409721,-70.10588115,BOOT LEGGERS BEVERAGE
+loc_k6nmx2mq,Nouria,ME,Auburn,484 Center Street,44.11857723,-70.22550115,NOURIA
+loc_k6nmx2gq,Norway Smoke Shop,ME,Norway,61 Main St,44.20178724,-70.53042116,NORWAY SMOKE SHOP
+loc_57jwx26n,Roopers,ME,Lewiston,1420 Lisbon St,44.07459722,-70.17916115,ROOPERS
+loc_jyxemnee,Maine Smoke Shop - Auburn,ME,Auburn,410 Center St,44.11711723,-70.22532115,MAINE SMOKE SHOP - AUBURN
+loc_jyxeqz7e,Monroe Country Store,NH,Monroe,51 Main St,44.26134725,-72.05530118,MONROE COUNTRY STORE
+loc_zzrpk79w,Discount Two Plus Deli,NH,Albany,1294 White Mountain Hwy,44.01349900,-71.11283700,DISCOUNT TWO PLUS DELI
+loc_vmz9njvm,Nouria,ME,Oxford,1332 Main Street,44.18088724,-70.51660116,NOURIA
+loc_7gj2krxq,Roopers Beverage-Oxford,ME,Oxford,980 Main St,44.16174724,-70.49780116,ROOPERS BEVERAGE-OXFORD
+loc_k6nmx29q,Nouria,ME,Fryeburg,501 Main Street,44.01312200,-70.98543300,NOURIA
+loc_exzy2vev,Nouria,ME,Bridgton,443 Portland Road,44.02480721,-70.69146116,NOURIA
+loc_exzy2vrv,Nouria 1106 - Windham Me,ME,Windham,201 Tandberg Trl,43.83891775,-70.41608878,NOURIA 1106 - WINDHAM ME
+loc_7gj2zvmq,Skelleys In Wolfeboro,NH,Wolfeboro Falls,35 Center St,43.59733662,-71.19983596,SKELLEYS IN WOLFEBORO
+loc_xpkrpvw6,Case N Keg Laconia,NH,Laconia,855 Union Avenue,43.54861100,-71.46205700,CASE N KEG LACONIA
+loc_n98mgxm5,Georges Supervalue Market,NH,Enfield,66 Main St,43.64158400,-72.14759700,GEORGES SUPERVALUE MARKET
+loc_g28wkvj7,Champlain Beverage,VT,Brandon,1620 Us Route 7,43.86767200,-73.10768800,CHAMPLAIN BEVERAGE
+loc_zzrpkwkw,Corner Stop Mini Mart,VT,South Royalton,2336 Route 14,43.82380718,-72.51850119,CORNER STOP MINI MART
+loc_57jwgrpn,G&S 4989 LLC D26,NY,Syracuse,4989 Bear Road,43.13757707,-76.17107125,G&S 4989 LLC D
+loc_95vpgzmy,Os Cloud Inc,NY,Lockport,1195 Lincoln Avenue,43.15389707,-78.66444129,OS CLOUD INC
+loc_pqpxwvjk,Sandhu Fuel,NY,Niagara Falls,8721 Niagara Falls Boulevard,43.09140706,-78.96310129,SANDHU FUEL
+loc_pqkmzj7k,Lockport Smoke Shop,NY,Lockport,5770B S Transit Rd,43.14458500,-78.69702192,LOCKPORT SMOKE SHOP
+loc_zzrpknew,Art Of Glass Smoke Shop,NY,Amherst,3154 Niagara Falls Blvd,43.04007705,-78.82486129,ART OF GLASS SMOKE SHOP
+loc_k6nmpjyq,F & M Convenience Store Inc,NY,Tonawanda,1946 Colvin Blvd,42.99044038,-78.85288808,F & M CONVENIENCE
+loc_yzkezr5v,The 989 Smoke Shop,MI,Prescott,2129 Greenwood Rd,44.18334100,-84.04028100,THE 989 SMOKE SHOP
+loc_vmz9n7nm,Louie's Fm - St. Helen,MI,St Helen,1025 N St Helen Rd,44.34923615,-84.41035796,LOUIE'S FM - ST. HELEN
+loc_yz2yxggv,Circle K,WI,Ledgeview,1536 Silverstone Trail,44.42716700,-88.05575400,CIRCLE K
+loc_exn8xvpv,Pine city Tobacco,MN,Pine City,1300 Northridge Ct NW,45.84689200,-92.97140500,PINE CITY TOBACCO
+loc_qzwrygey,Smokeclaire Somerset (A&C Tradin,WI,Somerset,820 Rivard St,45.12387600,-92.65585100,SMOKECLAIRE SOMERSET (A&C TRADIN
+loc_qzwrzpjy,Forest Lake Tobacco,MN,Forest Lake,221 12th Street Southwest,45.27702300,-92.99696800,FOREST LAKE TOBACCO
+loc_95vn5xqy,East Gate Tobacco LLC,MN,Oakdale,6970 33rd St N,44.99646737,-92.96478152,EAST GATE TOBACCO LLC
+loc_zzrpg6qw,Circle K,MN,St. Cloud,730 S. Highway 10,45.58148591,-94.14701737,CIRCLE K
+loc_xpzqe696,Circle K,MN,St. Cloud,328 5th Avenue,45.55737830,-94.15470189,CIRCLE K
+loc_vmgemj7m,Long Lake Orono Smoke Shop,MN,Long Lake,On Duty 2 LLC 1865 W Wayzata Blvd,44.98597547,-93.57109942,LONG LAKE ORO
+loc_rknv2yvq,Rochester Smoke Shop,MN,Rochester,3456 55th Street Northwest,44.07733600,-92.51573800,ROCHESTER SMOKE SHOP
+loc_7g7qemvq,Tobacco Cigar Factory,MN,Rochester,4530 Maine Avenue Southeast,43.95583300,-92.45945800,TOBACCO CIGAR FACTORY
+loc_rknrkwzq,Main Street Tobacco And Vape Out,MN,Faribault,417 1st Ave NW,44.29531700,-93.26959800,MAIN STREET TOBACCO AND VAPE OUT
+loc_m7nxexjv,Smokes N' Things,SD,BlackHawk,5610 Peaceful Pines RD. STE #3,44.15510600,-103.31215200,SMOKES N' THINGS
+loc_8y9py2z6,Townpump 9,MT,Bozeman,8439 Huffine Ln Ste 1,45.67234400,-111.13438900,TOWNPUMP
+loc_yznw7kvv,Westside Wine & Spirits,WY,Wilson,4015 N Lake Creek Dr,43.53182636,-110.84240385,WESTSIDE WINE & SPIRITS
+loc_k6emr8nq,Town Pump,MT,Missoula,318 S Orange St,46.86866700,-114.00327700,TOWN PUMP
+loc_xpkr2zr6,Eagle Market #1 Palouse,WA,Spokane,3920 E 57th Ave,47.60157799,-117.35119227,EAGLE MARKET
+loc_wykv2kgx,Atlas Market,ID,Coeur D’Alene,3310 N Atlas Rd,47.70130100,-116.82717200,ATLAS MARKET
+loc_yzke82mv,Weile One Stop,WA,Spokane,45 E Weile Ave,47.72265782,-117.40848192,WEILE ONE STOP
+loc_zzrpge8w,FastEddys,ID,Meridian,3240 West Chinden Blvd,43.66358715,-116.43435191,FASTEDDYS
+loc_xpzq5ex6,Cottage Market,WA,Prosser,1825 Wine Country Road,46.21107100,-119.76000800,COTTAGE MARKET
+loc_zzrpkm9w,Space Age Fuel #15 (Corp),OR,Hermiston,77522 S Hwy 207,45.78759800,-119.32285500,SPACE AGE FUEL
+loc_qzwrzq9y,Ace Market 24/7 Bend,OR,Bend,449 SE 3rd St,44.04597216,-121.30219874,ACE MARKET 24/7 BEND
+loc_8yze6w26,Space Age - Sandy,OR,Sandy,15585 SE Orient Dr,45.40946064,-122.30149483,SPACE AGE - SANDY
+loc_pqkmz5gk,Space Age Fuel #14,OR,Clackamas,13488 SE Hwy 212,45.41005600,-122.52505500,SPACE AGE FUEL
+loc_exzy5gjv,Space Age Fuel #2 (Corp),OR,Gresham,16431 SE Foster Rd,45.47403745,-122.49386201,SPACE AGE FUEL
+loc_k6nmp5mq,Tobacco Town #3,OR,Portland,16640 SE Mcloughlin Blvd,45.40339744,-122.62173201,TOBACCO TOWN
+loc_zzrpkv2w,Space Age Fuel #202,WA,Castlerock,9515 Old Pacific Hwy N,46.32159300,-122.91202500,SPACE AGE FUEL
+loc_n98mg5v5,Space Age Fuel #22 (Corp),OR,Lincoln City,565 SW Hwy 101,44.96205931,-124.01611116,SPACE AGE FUEL
+loc_k6nmpqmq,Space Age Fuel #201,WA,Battleground,1108 SW 40th St.,45.75222000,-122.54837200,SPACE AGE FUEL
+loc_exzy5rjv,SMOKE CIGAR & BEER Skyway Smoke,WA,Tacoma,4704 S Oakes St Ste 109,47.21468900,-122.47368500,SMOKE CIGAR & BEER SKYWAY SMOKE
+loc_vmvrwxjm,Keizer Liquor Store,OR,Keizer,5021 River Rd N,44.99789809,-123.02849648,KEIZER LIQUOR STORE
+loc_697mk6q5,Keizer Liquor Store,OR,Keizer,5021 River Rd N,44.99789809,-123.02849648,KEIZER LIQUOR STORE
+loc_2m5qp7e9,Space Age Fuel #28,OR,Salem,1570 Whitaker Dr. SE,44.91093790,-122.95837348,SPACE AGE FUEL
+loc_2m8jp8y9,Stayton Liquor,OR,Stayton,2520 Martin Drive,44.81338386,-122.79275989,STAYTON LIQUOR
+loc_k622557q,Circle K 4703978,,,Not Found,43.72233972,-121.95752720,CIRCLE K
+loc_xpzqex76,Nouria,ME,Scarborough,284 Payne Road,43.60406714,-70.36661115,NOURIA
+loc_n98m6v75,Corsettis,ME,Westbrook,125 Bridgton Rd,43.70700716,-70.32720115,CORSETTIS
+loc_57jwx2mn,Maine Smoke Shop,ME,Scarborough,618 Us Route 1,43.56989600,-70.38779000,MAINE SMOKE SHOP
+loc_2m5qg829,Westbrook Market,ME,Westbrook,28 Stroudwater St,43.67641716,-70.35898115,WESTBROOK MARKET
+loc_n98m6vw5,Nouria,ME,Saco,28 Elm Street,43.49978400,-70.44931600,NOURIA
+loc_n98m6vn5,Biddeford Smoke Shop,ME,Biddeford,299 Main St Ste 103,43.49435764,-70.45895689,BIDDEFORD SMOKE SHOP
+loc_jyxeqzve,Tobacco Depot,NH,Seabrook,167 Lafayette Rd,42.87928100,-70.86926400,TOBACCO DEPOT
+loc_7gj2krjq,Convenience 365 Market,MA,Charlestown,277 Medford St,42.38090924,-71.06164397,CONVENIENCE 365 MARKET
+loc_exzy5qmv,Ez Mart,NH,Seabrook,779 Lafayette Rd,42.89819900,-70.87114200,EZ MART
+loc_g28wkpn7,Shell,NH,Portsmouth,786 Us Highway 1 Byp,43.07595900,-70.77596700,SHELL
+loc_2m5qpnq9,Nouria,NH,Exeter,158 Epping Road,42.99466400,-70.97232300,NOURIA
+loc_wykv28px,Nouria 1260 - Buxton Me,ME,Buxton,766 Narragansett Trl,43.63277715,-70.50476116,NOURIA 1260 - BUXTON ME
+loc_vmz9njgm,Nouria,ME,Gorham,688 Gray Road,43.72822000,-70.42557300,NOURIA
+loc_pqkm9yek,Nouria 1259 - Buxton Me,ME,Buxton,222 Narragansett Trl,43.60454714,-70.53778116,NOURIA 1259 - BUXTON ME
+loc_g28wjyz7,Nouria,ME,Sanford,1829 Main Street,43.40197711,-70.71023116,NOURIA
+loc_exzy2vmv,Nouria,ME,Sanford,1439 Main Street,43.41014711,-70.74157116,NOURIA
+loc_jyxemnve,Nouria,ME,Sanford,432 Alfred Road,43.44022900,-70.73199000,NOURIA
+loc_2m5qgwp9,Henny Penny,CT,Pawcatuck,466 Liberty St,41.40507800,-71.85071900,HENNY PENNY
+loc_k6nmx8gq,Sunoco,CT,Mystic,48 Stonington Rd,41.34485800,-71.95269900,SUNOCO
+loc_956r8pqy,Henny Penny,CT,Mystic,2 Roosevelt Ave,41.35092677,-71.96316118,HENNY PENNY
+loc_g28wjp27,Quinebaug Smoke Shop,CT,Thompson,759 Quinebaug Dr,42.02506900,-71.95125500,QUINEBAUG SMOKE SHOP
+loc_69gnzv85,131 Convenience & Beer,CT,North Grosvenordale,615 Quinebaug Rd,42.01968795,-71.94140047,131 CONVENIENCE & BEER
+loc_pqkm97jk,Woodstock Vally Country,CT,Woodstock Valley,1484 Route 171,41.94868600,-72.05950400,WOODSTOCK VALLY COUNTRY
+loc_rkezqvmq,Riverside food mart,CT,North Grosvenordale,859 Riverside Dr,41.98211800,-71.89754100,RIVERSIDE FOOD MART
+loc_pqkm97qk,Cd Cigar,CT,Thompson,1394C Thompson Rd,42.02191900,-71.84421600,CD CIGAR
+loc_g28wjqy7,Chuckys Food Store,CT,Dayville,599 Hartford Pike,41.84327686,-71.88107118,CHUCKYS FOOD STORE
+loc_k6nmxkkq,Eagle Mart / Sunoco,CT,Stafford Springs,2 Spring St,41.95327100,-72.30472900,EAGLE MART / SUNOCO
+loc_yz2yj59v,Cigars Tobacco & Vape,CT,North Windham,351 Boston Post Rd,41.73997700,-72.17941400,CIGARS TOBACCO & VAPE
+loc_g28wjpp7,Henny Penny Pmg,CT,Somers,595 Main St,41.98567300,-72.44734500,HENNY PENNY PMG
+loc_yz2yj57v,Cornerstore Of Coventry,CT,Coventry,1428 South St,41.75997402,-72.31726831,CORNER
+loc_8yze8qr6,Ali Food Mart/ Roadrunners,CT,Ellington,83 West Rd,41.87775686,-72.46320119,ALI FOOD MART/ ROADRUNNERS
+loc_jyxemnxe,Ludlow Smoke Shop,MA,Ludlow,246 East St,42.15846907,-72.47591187,LUDLOW SMOKE SHOP
+loc_2m5qgw69,Henny Penny,CT,Jewett City,114 River Rd,41.58728352,-71.99150064,HENNY PENNY
+loc_g28wjqw7,Vp Mart,CT,Enfield,91 Raffia Rd,41.96509372,-72.56586157,VP MART
+loc_exzy29yv,Smoke mart,CT,Enfield,165 Elm St Ste B,42.00022900,-72.57205900,SMOKE MART
+loc_m7nxk6vv,S&M Mart,CT,Manchester,484 Middle Tpke E,41.78460685,-72.50069119,S&M MART
+loc_2m5qpnv9,Nouria,NH,Kingston,126 Route 125,42.89583261,-71.07531682,NOURIA
+loc_pqkmz7gk,Nouria,NH,Raymond,51 Old Manchester Road,43.02705200,-71.19826500,NOURIA
+loc_69gnmj75,Nouria,NH,Plaistow,119 Plaistow Road,42.84252100,-71.10696400,NOURIA
+loc_956r7yry,Smoke Signals,NH,Dover,291 Central Ave,43.19378875,-70.87434032,SMOKE SIGNALS
+loc_rkez7xwq,Nouria,NH,Dover,1 Long Hill Road,43.23217900,-70.89788700,NOURIA
+loc_pqkmz72k,Smoke N Barley (Salem),NH,Salem,301 Main St,42.78861100,-71.20146500,SMOKE N BARLEY (SALEM)
+loc_8yze6g76,Nouria 1250 - Windham Nh,NH,Windham,19 Rockingham Rd,42.81431100,-71.24979000,NOURIA 1250 - WINDHAM NH
+loc_vmz925jm,Nouria,NH,Auburn,903 Londonderry Turnpike,42.94827900,-71.35024900,NOURIA
+loc_yz2yxw9v,Nouria,NH,Salem,135 South Broadway,42.77111300,-71.22159900,NOURIA
+loc_m7nxegwv,Nouria,NH,Londonderry,174 Rockingham Road,42.91647434,-71.36838205,NOURIA
+loc_wykvjgzx,Smoker Choice Salem - Nh,NH,Salem,314 S Broadway Unit A,42.75544300,-71.20995300,SMOKER CHOICE SALEM - NH
+loc_n98mgxw5,Super Smoke Shop,NH,Salem,375 S Broadway Unit 1-2,42.75140200,-71.20497600,SUPER SMOKE SHOP
+loc_m7nxeg2v,Nouria,NH,Rochester,130 Washington Street,43.29137300,-70.99998700,NOURIA
+loc_2m5qpnj9,The City,NH,Salem,450 S Broadway,42.74650800,-71.20294000,THE CITY
+loc_wykvjg9x,Nouria,NH,Manchester,887 Hanover Street,42.98745704,-71.42814117,NOURIA
+loc_956r7yey,A-1 Market,NH,Hooksett,1115 Hooksett Rd,43.03027775,-71.43685012,A-1 MARKET
+loc_pqkmz7wk,Nouria,NH,Manchester,1932 South Willow Street,42.94836704,-71.43286117,NOURIA
+loc_k6nmx2yq,Lakeside Market,ME,East Waterboro,411 Sokokis Trl,43.59014341,-70.71004331,LAKESIDE MARKET
+loc_57jwgz5n,Nouria,NH,Rochester,95 Farmington Road,43.33375710,-71.00715116,NOURIA
+loc_956r7yxy,Alton Village Store,NH,Alton,154 Main St,43.45794200,-71.22198500,ALTON VILLAGE STORE
+loc_vmz925ym,Nouria,NH,Hooksett,1560 Hooksett Road,43.07768706,-71.45914117,NOURIA
+loc_2m5qpny9,R&P Conveinence,NH,Manchester,64 Merrimack St,42.98948704,-71.46121117,R&P CONVEINENCE
+loc_n98mgxv5,Claremont Mobil,NH,Claremont,237 Main St,43.37702600,-72.35050800,CLAREMONT MOBIL
+loc_7gj2zveq,Merrimack Gulf,NH,Merrimack,1 Continental Blvd,42.83841702,-71.49653117,MERRIMACK GULF
+loc_g28wkpw7,The Country Mile,NH,Greenville,758 Fitchburg Rd,42.74073700,-71.79586118,THE COUNTRY MILE
+loc_57jwgz6n,Nouria,NH,Nashua,190 Amherst Street,42.77505822,-71.48938162,NOURIA
+loc_7gj2zv9q,First Chance Mobil,NH,Pelham,10 Bridge St,42.69946800,-71.31334600,FIRST CHANCE MOBIL
+loc_xpzq5g66,R&B superette,NH,Pelham,59 bridge street,42.70756500,-71.31750600,R&B SUPERETTE
+loc_yz2yxw6v,World Famous State L,NH,Pelham,24 Bridge St,42.73293700,-71.32347117,WORLD FAMOUS STATE L
+loc_zzrpk76w,Ray's Stateline market,NH,Pelham,8 Mammoth road,42.69889400,-71.35023600,RAY'S STATELINE MARKET
+loc_57jwgznn,Borderline Tobacco,NH,Nashua,295 Daniel Webster Hwy,42.70530528,-71.44140676,BORDERLINE TOBACCO
+loc_2m5qpn69,Kp's Smoke And Tobacco Outlet,NH,Nashua,293 Daniel Webster Hwy,42.70536608,-71.44141109,KP'S SMOKE AND TOBACCO OUTLET
+loc_xpzq5gk6,Nouria,NH,Nashua,7 Harris Road,42.73174334,-71.47124716,NOURIA
+loc_wykvjg8x,Tobacco Haven,NH,Brookline,44 Route 13,42.71412700,-71.66438117,TOBACCO HAVEN
+loc_zzrpk78w,Nouria,NH,Nashua,301 Main Street,42.75286003,-71.46176917,NOURIA
+loc_k6nmpk9q,Racing Mart Fuels,NH,Nashua,27 Canal St,42.76423701,-71.46217117,RACING MART FUELS
+loc_g28wkpv7,West Of The Border,NH,Rindge,1044 Nh Route 119,42.75483700,-72.00410118,WEST OF THE BORDER
+loc_jyxeqzpe,North Of The Border,NH,Rindge,4 Us Route 202,42.76015368,-72.01857232,NORTH OF THE BORDER
+loc_2m5qpne9,Hometown Irving,NH,Rindge,462 Rt. 202,42.76199701,-72.03919118,HOMETOWN IRVING
+loc_57jwgrwn,Smoke N Chill,NY,South Glens Falls,297 Saratoga Ave Ste A,43.28501400,-73.64102300,SMOKE N CHILL
+loc_jyxeqgee,212 Smoke Shop,NY,South Glens Falls,137 Saratoga Ave Ste 1,43.28719500,-73.63946400,212 SMOKE SHOP
+loc_zz8ez8mw,Xtramart #7046,NY,Albany,247 New Scotland Ave,42.65331699,-73.78569121,XTRAMART
+loc_jyxemzze,Smokers Dream World Simsbury,CT,Simsbury,1530 Hopmeadow St,41.90905687,-72.78761119,SMOKERS DREAM WORLD SIMSBURY
+loc_69gnzvn5,Fife's Conv,CT,Falls Village,172 Route 7 N,41.96224700,-73.33477100,FIFE'S CONV
+loc_qzgm6kjy,Bhola Beverage/Beer Iih25,NY,Saugerties,3160 Route 9W,42.05869300,-73.95300100,BHOLA BEVERAGE/BEER IIH
+loc_exzy29ev,Citgo,CT,Groton,182 Fort Hill Rd,41.34742677,-72.02177118,CITGO
+loc_wykv2m9x,Henny Penny,CT,Groton,106 Fort Hill Rd,41.34661677,-72.02836118,HENNY PENNY
+loc_n98m6ky5,Henny Penny,CT,Groton,1270 Gold Star Hwy,41.38326678,-72.02713118,HENNY PENNY
+loc_jyxemk8e,Corys Petroleum,CT,Groton,208 Route 12,41.36821678,-72.06957118,CORYS PETROLEUM
+loc_pqkm9xwk,Henny Penny,CT,Groton,294 Route 12,41.37055678,-72.07056118,HENNY PENNY
+loc_yz2yj5qv,Henny Penny,CT,Groton,639 Route 12,41.37906678,-72.07617118,HENNY PENNY
+loc_yz2yjw8v,Best Way,CT,Waterford,6 Boston Post Rd,41.34367737,-72.11311815,BEST WAY
+loc_n98m6ke5,CITGO Adam’s market,CT,New London,447 Williams St,41.36743678,-72.10205118,CITGO ADAM’S MARKET
+loc_wykv2gnx,Henny Penny,CT,Waterford,45 Great Neck Rd,41.33292677,-72.13633118,HENNY PENNY
+loc_qzgmv9jy,Henny Penny,CT,Gales Ferry,1673 Hwy 12,41.43008800,-72.08259500,HENNY PENNY
+loc_jyxemkqe,Morans Service Center,CT,Preston,212 Route 2A,41.48629500,-72.05656400,MORANS SERVICE CENTER
+loc_n98m6xz5,Henny Penny,CT,Waterford,969 Hartford Tpke,41.38593600,-72.15615400,HENNY PENNY
+loc_pqkm978k,Henny Penny,CT,Waterford,446 Boston Post Rd,41.35808678,-72.17371118,HENNY PENNY
+loc_m7nxk6pv,Citgo,CT,Norwich,406 W Main St,41.52023680,-72.09268118,CITGO
+loc_zzrpg7zw,Henny Penny,CT,Uncasville,2212 St Hwy 32,41.48571701,-72.10028357,HENNY PENNY
+loc_wykv2mex,Henny Penny,CT,Niantic,168 W Main St,41.31840677,-72.22699118,HENNY PENNY
+loc_pqkm9x9k,Country Marketplace,CT,Oakdale,1226 Old Colch Rd & Black Ash,41.45945370,-72.16423440,COUNTRY MARKETPLACE
+loc_wykv2ggx,Henny Penny,CT,Salem,2 New London Rd,41.47321400,-72.26055700,HENNY PENNY
+loc_zzrpgxgw,A Plus Express,CT,Old Saybrook,583 Boston Post Rd,41.29777534,-72.37689250,A PLUS EXPRESS
+loc_2m5qgwg9,Henny Penny,CT,Old Saybrook,1090 Boston Post Rd,41.28770676,-72.39042119,HENNY PENNY
+loc_7gj2kvjq,High Mart,CT,Westbrook,198 Essex Rd,41.28875670,-72.44694435,HIGH MART
+loc_m7nxk6mv,Quick Food Mart / Gulf Station,CT,Milford,305 New Haven Ave,41.22274675,-73.04358120,QUICK FOOD MART / GULF STATION
+loc_57jwx9kn,One Stop Mart,CT,Milford,298 Boston Post Rd,41.22362500,-73.07271900,ONE STOP MART
+loc_vmz9nrkm,Haque LLC,CT,Bridgeport,1598 Capitol Ave,41.18900675,-73.21737120,HAQUE LLC
+loc_yz2yjwwv,Formerly Stratford Alltown Mobil,CT,Stratford,7294 Main St,41.25285800,-73.10137800,FORMERLY STRATFORD ALLTOWN MOBIL
+loc_7gj2kqnq,Swift Mart Black Rock,CT,Fairfield,2405 Black Rock Turnpike,41.18358675,-73.25600120,SWIFT MART BLACK ROCK
+loc_7gj2kq7q,Mobil,CT,Haddam,1598 Saybrook Rd,41.44825679,-72.47549119,MOBIL
+loc_exzy29jv,Henny Penny Pmg,CT,Colchester,723 Middletown Rd,41.54533681,-72.41161119,HENNY PENNY PMG
+loc_jyxemkje,Middletown Grocery,CT,Middletown,28 Broad St,41.55719681,-72.64973119,MIDDLETOWN GROCERY
+loc_qzgmv96y,Mercury Fuel,CT,Portland,181 Main St,41.57190681,-72.64107119,MERCURY FUEL
+loc_vmz9nrpm,Colchester Valeo,CT,Colchester,339 Old Hartford Rd,41.58079000,-72.35026000,COLCHESTER VALEO
+loc_zzrpgxew,Country Farms,CT,Amston,277 Church St,41.64257688,-72.35594678,COUNTRY FARMS
+loc_wykv2m5x,Country Farms,CT,Hebron,41 Main St,41.65996683,-72.36245119,COUNTRY FARMS
+loc_vmge528m,Smokers Dream World Meriden,CT,Meriden,1371 E Main St,41.52532680,-72.75695119,SMOKERS DREAM WORLD MERIDEN
+loc_xpzqe856,The Road Runners,CT,Rocky hill,2204 Silas Deane highway,41.66852683,-72.64138119,THE ROAD RUNNERS
+loc_yzkewx6v,Berlin Pitstop LLC,CT,Berlin,458 Berlin Tpke,41.63769682,-72.73619119,BERLIN PITSTOP LLC
+loc_7gj2kqwq,154 west Clinton llc,CT,Clinton,154 W Main St,41.27678676,-72.54319119,154 WEST CLINTON LLC
+loc_n98m6kp5,Shell Food Mart,CT,Clinton,196 E Main St,41.27605523,-72.54578486,SHELL FOOD MART
+loc_57jwx96n,Mobil Mart,CT,Madison,1334 Boston Post Rd,41.27411676,-72.55262119,MOBIL MART
+loc_qzgmv98y,Henny Penny,CT,Madison,646 Boston Post Rd,41.27931642,-72.59753248,HENNY PENNY
+loc_7gj2kv5q,Shree Ji Corner Store,CT,Wallingford,325 Church St & Hwy 68,41.49149329,-72.82049600,SHREE JI CORNER STORE
+loc_wykv2g7x,Global,CT,Wallingford,119 N Turnpike Rd,41.47579680,-72.83018119,GLOBAL
+loc_n98m6xj5,Henny Penny,CT,Wallingford,77 N Turnpike Rd,41.47355680,-72.83130119,HENNY PENNY
+loc_jyxemzke,Henny Penny,CT,Southington,273 Meriden Waterbury Tpke,41.55790681,-72.85322119,HENNY PENNY
+loc_pqkm9x6k,Smokers Dream World,CT,Manchester,435 Main St,41.77784684,-72.52092119,SMOKERS DREAM WORLD
+loc_yz2yj5kv,Nouria,CT,Hartford,140 Weston Street,41.79011685,-72.66072119,NOURIA
+loc_8yze8gm6,Shell,CT,West Hartford,905 Farmington Ave,41.76287684,-72.73760119,SHELL
+loc_n98m6k55,Daily Mart,CT,Burlington,1660 Stafford Ave,41.72114673,-72.91368664,DAILY MART
+loc_m7nxkggv,Exxon,CT,Southington,682 Queen St,41.63531682,-72.87398119,EXXON
+loc_57jwxz9n,Queens Street Sunoco,CT,Southington,474 Queen St,41.62876820,-72.87411940,QUEENS STREET SUNOCO
+loc_2m5qgnw9,BP,CT,Southington,398 Main St,41.59432681,-72.88129119,BP
+loc_yz2yjw2v,Nouria,CT,Wolcott,1520 Wolcott Road,41.62983000,-72.96132800,NOURIA
+loc_qzgmvxgy,Henny Penny Pmg #64,CT,Winsted,33 New Hartford Rd,41.91385687,-73.05293120,HENNY PENNY PMG
+loc_n98m6x95,Applehouse Quikmart / Sunoco,CT,Torrington,1758 E Main St,41.82074685,-73.08146120,APPLEHOUSE QUIKMART / SUNOCO
+loc_k6nmx89q,Daily Mart,CT,Harwinton,157 Litchfield Rd,41.76909875,-73.07386865,DAILY MART
+loc_57jwxzrn,Winzz Gas & Goods,CT,Waterbury,3484 E Main Street,41.54315681,-72.97373120,WINZZ GAS & GOODS
+loc_pqkm9xnk,Cheshire gulf,CT,Cheshire,197 main st,41.50424238,-72.90408243,CHESHIRE GULF
+loc_exzy2qwv,Adams Fuel LLC,CT,Waterbury,999 Chase Pkwy,41.54237681,-73.07833120,ADAMS FUEL LLC
+loc_69gnzjr5,Watertown Gas LLC,CT,Watertown,24 Fern Hill Rd,41.62235682,-73.10771120,WATERTOWN GAS LLC
+loc_exzy29gv,Stop & Go Convenience,CT,Branford,312 Harbor St,41.27126031,-72.81957593,STOP & GO CONVENIENCE
+loc_7gj2kqmq,The Gas & Go,CT,New Haven,439 Main St,41.28217984,-72.87733548,THE GAS & GO
+loc_yz2yj5pv,Krauszers Food Store,CT,New Haven,640 Foxon Rd,41.32197183,-72.84879570,KRAUSZERS FOOD STORE
+loc_jyxemk7e,Bargain Enterprise Inc,CT,Hamden,2785 State St,41.35642561,-72.89043885,BARGAIN ENTERPRISE INC
+loc_rkezqvjq,Power Gas,CT,New Haven,1 Whalley Ave,41.31319677,-72.93294119,POWER GAS
+loc_exzy29rv,A Plus Mini Market,CT,North Haven,95 Washington Ave,41.39431678,-72.85781119,A PLUS MINI MARKET
+loc_qzgmv95y,Citgo,CT,New Haven,801 Whalley Ave,41.32531439,-72.95740496,CITGO
+loc_g28wjqm7,Gulf,CT,Hamden,2420 Dixwell Ave,41.37549949,-72.91604562,GULF
+loc_jyxemkre,Road Runner North Haven,CT,North Haven,1915 Hartford Turnpike,41.41689679,-72.86149119,ROAD RUNNER NORTH HAVEN
+loc_qzgmv9wy,Krauser's,CT,Hamden,3300 Whitney Ave,41.41440679,-72.90312119,KRAUSER'S
+loc_57jwx92n,Buck Stop,CT,Derby,208 New Haven Ave,41.30797677,-73.06871120,BUCK STOP
+loc_k6nmx8eq,Fuel First,CT,Ansonia,575 Main St,41.33524677,-73.07587120,FUEL FIRST
+loc_2m5qgnn9,Henny Penny,CT,Seymour,2 New Haven Rd,41.39740678,-73.07001120,HENNY PENNY
+loc_69gnzvz5,Doublr R Mobil,CT,Oxford,1 Oxford Rd,41.39952678,-73.08887120,DOUBLR R MOBIL
+loc_vmz9nrjm,Reliable Garage,CT,Derby,360 Seymour Ave,41.33771677,-73.09044120,RELIABLE GARAGE
+loc_vmz9n5rm,Wooster St Mkt,CT,Shelton,70 Wooster St,41.31914500,-73.09970800,WOOSTER ST MKT
+loc_pqprqxxk,Bridgeport Ave Citgo,CT,Shelton,265 Bridgeport Ave,41.30402677,-73.10121120,BRIDGEPORT AVE CITGO
+loc_jyxemkpe,Mercury Mart,CT,New Milford,222 Danbury Rd,41.54532681,-73.42139120,MERCURY MART
+loc_2m5qgw89,Vapor And Smoke Shop,CT,Danbury,128 Federal Rd,41.42838679,-73.41768120,VAPOR AND SMOKE SHOP
+loc_vmz9nr8m,Hess,CT,New Milford,20 Danbury Rd,41.57271681,-73.41560120,HESS
+loc_pqkm9xyk,Smart Foods of Danbury,CT,Danbury,464 North Main Street,41.40486978,-73.46386834,SMART FOODS OF DANBURY
+loc_yz2yj5rv,Smart Foods,CT,Danbury,419 Main Street,41.40253900,-73.45931100,SMART FOODS
+loc_n98m6kv5,Stogeys Tobacco,CT,Danbury,71 Newtown Rd Ste 2,41.40848200,-73.41505700,STOGEYS TOBACCO
+loc_57jwx9yn,Resistance Vapor & Smoke,CT,Danbury,12 Mill Plain Rd,41.38723678,-73.49423120,RESISTANCE VAPOR & SMOKE
+loc_69gnzvq5,Henny Penny Pmg,CT,Bethel,82 Stony Hill Rd,41.41417679,-73.37740120,HENNY PENNY PMG
+loc_xpzqe8y6,Mobil / Newtown Mobil,CT,Newtown,62 Church Hill Rd,41.41721000,-73.29533900,MOBIL / NEWTOWN MOBIL
+loc_pqkm97kk,Daily Express Mart,CT,Woodbury,167 Main St S,41.54537681,-73.20819120,DAILY EXPRESS MART
+loc_xpzqe866,Henny Penny,CT,Monroe,241 Roosevelt Dr,41.38831678,-73.18634120,HENNY PENNY
+loc_57jwgrnn,Hopewell Discount D26,NY,Wappingers Falls,846 Route 376,41.60600682,-73.82389121,HOPEWELL DISCOUNT D
+loc_g28wk957,Hainesxroad Service,NY,Bedford Hills,9 Haines Rd,41.23827659,-73.70160907,HAINESXROAD SERVICE
+loc_7gj2kqxq,The Road Runners / Mobil,CT,Naugatuck,469 Rubber Ave,41.49016680,-73.07005120,THE ROAD RUNNERS / MOBIL
+loc_m7nxejqv,Jessica 2558 Inc / Valero Food Mart,NY,Wappingers Falls,2558 South Ave,41.59218681,-73.91928121,JESSICA 2558 INC / VALERO FOOD MART
+loc_57jwx9qn,Shell,CT,Bridgeport,4402 Main St,41.21980675,-73.21601120,SHELL
+loc_exzy2qxv,Citgo Kascak,CT,Trumbull,648 White Plains Rd,41.23990403,-73.18722636,CITGO KASCAK
+loc_zzrpg7nw,Sunoco,CT,Westport,240 Riverside Ave,41.13229258,-73.36786029,SUNOCO
+loc_xpzqeg26,Bridge Garage,CT,Westport,558 Riverside Ave & Bridge Sq,41.12157700,-73.37050800,BRIDGE GARAGE
+loc_zzrpgx5w,A Z Variety,CT,Norwalk,607 Main Ave,41.15707674,-73.42288120,A Z VARIETY
+loc_57jwx9mn,Shell,CT,Norwalk,391 Westport Ave,41.12637674,-73.39064120,SHELL
+loc_7gj2kqkq,Norwalk Smoke Shop,CT,Norwalk,365 Westport Ave,41.12619900,-73.39214900,NORWALK SMOKE SHOP
+loc_exzy29mv,Jet Smoke Shop,CT,Norwalk,99 New Canaan Ave Ste 7,41.12711200,-73.43352400,JET SMOKE SHOP
+loc_k6nmx8rq,Amoco Food Shop,CT,Norwalk,104 Connecticut Ave,41.10625400,-73.42651900,AMOCO FOOD SHOP
+loc_69gnzv55,Caroulo Brothers Gulf,CT,Norwalk,180 Connecticut Ave,41.10416500,-73.43253400,CAROULO BROTHERS GULF
+loc_8yze8qn6,Tri S Service/ Mobil,CT,Darien,211 Post Rd,41.08907673,-73.45849120,TRI S SERVICE/ MOBIL
+loc_zzrpgxvw,New Canaan Gulf,CT,New Canaan,36 South Ave,41.14565674,-73.49267120,NEW CANAAN GULF
+loc_vmz9n5mm,Stamford Vapor & Smoke Shop,CT,Stamford,221 Hope St,41.06833545,-73.52658564,STAMFORD VAPOR & SMOKE SHOP
+loc_69gnzjv5,Giovanna's Deli,CT,Stamford,1492 High Ridge Rd,41.12191674,-73.54471120,GIOVANNA'S DELI
+loc_k6nmxk8q,Bedford Convenience Store,CT,Stamford,249 Bedford St,41.05747692,-73.53783566,BEDFORD CONVENIENCE STORE
+loc_69gnzjj5,B R Bros LLC,CT,Stamford,97 Atlantic St,41.05393673,-73.53968120,B R BROS LLC
+loc_qzgmvxzy,West Broad Stamford LLC,CT,Stamford,59 W Broad St,41.05596673,-73.54708120,WEST BROAD STAMFORD LLC
+loc_7gj2kvgq,J&S Deli Grocery,CT,Stamford,738 Pacific St,41.04226161,-73.53805812,J&S DELI GROCERY
+loc_7gj2kvvq,Shippen Candies Inc/News,CT,Stamford,30 Station Pl,41.04630200,-73.54185700,SHIPPEN CANDIES INC/NEWS
+loc_wykv2m2x,Greenwich Bp Gas Station,CT,Old Greenwich,1324 E Putnam Ave,41.04300672,-73.57420121,GREENWICH BP GAS STATION
+loc_2m5qgwv9,Shell,CT,Greenwich,83 E Putnam Ave,41.03360672,-73.62463121,SHELL
+loc_8yze8q26,401 Putnam Shell,CT,Greenwich,401 West Putnam Avenue,41.02180200,-73.63986300,401 PUTNAM SHELL
+loc_g28wkgn7,Eastview Ser St Inc*G22,NY,White Plains,1160 Knollwood Road,41.07198673,-73.80010121,EASTVIEW SER ST INC*G
+loc_vmz92mwm,BP,NJ,Mahwah,275 State Rt 17,41.09104800,-74.15369300,BP
+loc_n9q29rx5,Mineola Cigar & Vape,NY,Mineola,124 E Jericho Tpke,40.75297668,-73.63056121,MINEOLA CIGAR & VAPE
+loc_n9q29qw5,Hardy's Quick Mart,NY,Glenhead,244 Glen Cove Avenue,40.84516700,-73.63488900,HARDY'S QUICK MART
+loc_zzrpkqqw,NYC Convenience - Exchange,NY,New York,40 Exchange Place,40.70582800,-74.01013100,NYC CONVENIENCE - EXCHANGE
+loc_qzw9nqky,NYC Convenience Fulton,NY,New York,118 Fulton Street,40.70995667,-74.00741121,NYC CONVENIENCE FULTON
+loc_yzk5qgvv,Nassau St Convenience,NY,New York,88 Nassau Street,40.71000667,-74.00776121,NASSAU ST CONVENIENCE
+loc_zzrpk7gw,Country Farms,NJ,Bradley Beach,125 Main St,40.19933700,-74.01949100,COUNTRY FARMS
+loc_qzgm6zky,Brighton Exxon,NJ,Neptune,1 Brighton Ave,40.20496728,-74.05086441,BRIGHTON EXXON
+loc_m72wg7zv,EXXON,NJ,RED BANK," 220 NEWMAN SPRINGS RD E. RED BANK, NJ 07701.",40.33761445,-74.07444562,EXXON
+loc_qzgm6zry,Country Farm,NJ,Sea Girt,1320 Sea Girt Ave,40.13514977,-74.06119366,COUNTRY FARM
+loc_rkez7xqq,Quick Pik,NJ,Brielle,611 Higgins Ave,40.10811023,-74.05932880,QUICK PIK
+loc_7gj2zgjq,Country Farms,NJ,Point Pleasant Beach,500 Washington Ave & Hwy 35,40.09176067,-74.04962738,COUNTRY FARMS
+loc_wykvjgex,Wall Exxon,NJ,Allenwood,2276 Hwy 34 N,40.14253500,-74.09233200,WALL EXXON
+loc_vmz92mzm,Point Mart,NJ,Pt Pleasant,2801 Route 88,40.08104300,-74.07968500,POINT MART
+loc_8yze6ym6,Country Farm Food N Snoke Shop,NJ,Point Pleasant Beach,3122 Route 88,40.07971801,-74.08563589,COUNTRY FARM FOOD N SNOKE SHOP
+loc_qzgm6z9y,Country Farms,NJ,Farmingdale,84 Main St,40.19428400,-74.16597500,COUNTRY FARMS
+loc_69gnmjz5,Princeton Deli & Convenience Store,NJ,Brick,300 Princeton Ave,40.05858000,-74.10658300,PRINCETON DELI & CONVENIENCE STORE
+loc_m7nxe7gv,Sam’s 2,NJ,Keansburg,595 Palmer Ave,40.42978432,-74.13263221,SAM’S
+loc_57jwg7zn,Sam’s 2,NJ,Keansburg,595 Palmer Ave,40.42968262,-74.13281719,SAM’S
+loc_vmz92mrm,Metro Foods,NJ,Freehold,2 Thoreau Dr,40.25470800,-74.24626500,METRO FOODS
+loc_pqkmzq7k,Shell,NJ,Hazlet,1355 State Route 36,40.43008100,-74.18849700,SHELL
+loc_wykvjyrx,Exxon,NJ,Toms River,1900 Hooper Ave,40.01634000,-74.14536700,EXXON
+loc_xp6w6pn6,6-12 CONVEIENCE ,NJ,MARLBORO,1 S. MAIN STREET,40.31434000,-74.24818202,6-12 CONVEIENCE
+loc_m7nxe77v,BP,NJ,Matawan,149 Lower Main St,40.42261973,-74.22069616,BP
+loc_2m5qpm79,Hometown Food Mart,NJ,Toms River,600 Fischer Blvd & Windsor Ave,39.95794400,-74.12535300,HOMETOWN FOOD MART
+loc_57jwge5n,Apple Food&Groceryinc*C26,NY,Endwell,522 Hooper Road,42.11808690,-76.01813125,APPLE FOOD&GROCERYINC*C
+loc_7g7ygmkq,Convenient Food Mart,PA,Nicholson,3615 State Route 374,41.65275300,-75.65720800,CONVENIENT FOOD MART
+loc_rknrkqkq,Aadhya Smoke Shop LLC Starlight,PA,Starlight,6186 Hancock Hwy,41.94838150,-75.29546701,AADHYA SMOKE SHOP LLC STARLIGHT
+loc_yzkezgnv,Forest City Smoke Shop,PA,Forest City,607 Main Street,41.65041200,-75.46608100,FOREST CITY SMOKE SHOP
+loc_m7nxe8ev,Ithaca Tob & Vape LLC B26,NY,Ithaca,224 S Fulton Street,42.43720718,-76.50904834,ITHACA TOB & VAPE LLC B
+loc_exzy5w7v,M&H Syracuse,NY,Syracuse,2101 W Genesee Street,43.04827269,-76.19685409,M&H SYRACUSE
+loc_xpzq59g6,KRISH FOOD MART.f,NY,Livingston Manor,5 Main St,41.90269687,-74.82451123,KRISH FOOD MART.F
+loc_8yze6my6,Citgo - Shree Hari Corp,NY,Montour Falls,127 Catherine St,42.34580300,-76.84421600,CITGO - SHREE HARI CORP
+loc_696q96y5,Sunoco,NY,Alden,13320 Broadway,42.90058703,-78.49171129,SUNOCO
+loc_xpkrpkv6,Canisteo Country Store In,NY,Canisteo,33 W Main St,42.27250693,-77.60720127,CANISTEO COUNTRY
+loc_jyxeqyke,Family Food Market,NJ,Hackettstown,2015 Route 57,40.82868663,-74.83183930,FAMILY FOOD MARKET
+loc_k6nmpkxq,Galaxy Smoke Shop 2 A22,NJ,Branchville,238 Us Highway 206,41.14221845,-74.74947853,GALAXY SMOKE SHOP 2 A
+loc_rknrkqeq,Laxmi 515 LLC,PA,Wind Gap,812 Male Rd,40.84006500,-75.30038100,LAXMI 515 LLC
+loc_n98mgxg5,Exxon On The Run,NJ,Chester,495 Main St,40.78919600,-74.68199200,EXXON ON THE RUN
+loc_yz2yx7qv,Tobacco Road/Vidhi Cg*K25,PA,Matamoras,111 Hulst Drive Ste,41.35376634,-74.72288865,TOBACCO ROAD/VIDHI CG*K
+loc_qzgm6ywy,Odells Market Inc* B26,NY,Cuddebackvil,1015 Route 209,41.46113614,-74.59487701,ODELLS MARKET INC* B
+loc_vmgem65m,Welcome Food Mart,NY,Middletown,844 Nys Rt 211,41.46660747,-74.34993999,WELCOME FOOD MART
+loc_zzrpkzmw,Cool Pods And More B25,NJ,Vernon,317 State Rt 94,41.19912433,-74.48466114,COOL PODS AND MORE B
+loc_wykvjygx,Hewitt Exxon Tiger Mart,NJ,Hewitt,1 Lakeside Rd,41.15373291,-74.35149853,HEWITT EXXON TIGER MART
+loc_k6nmp68q,Exxon Tiger Mart,NJ,Hewitt,1 Lakeside Rd,41.15372500,-74.35149700,EXXON TIGER MART
+loc_956r75jy,Lukoil,NJ,Wanaque,672 Ringwood Ave,41.04667900,-74.29025700,LUKOIL
+loc_xpzq5p96,Valero Food Mart,NJ,Oakland,78 Ramapo Valley Rd,41.01534200,-74.26009300,VALERO FOOD MART
+loc_qzgm6z7y,Lukoil,NJ,Wyckoff,671 Wyckoff Ave & Main,41.01295600,-74.17241000,LUKOIL
+loc_k6nmp6vq,Lukoil,NJ,Wyckoff,671 Wyckoff Ave & Main,41.01295600,-74.17241000,LUKOIL
+loc_8yr9kw56,Empire Smoke Shop,PA,Wilkes Barre,491 Johnson St,41.22324600,-75.88037502,EMPIRE SMOKE SHOP
+loc_yz2yxzvv,Exxon,NJ,New Brunswick,1200 Somerset St,40.47459600,-74.48895100,EXXON
+loc_k6nmp6zq,Knights,NJ,New Brunswick,202 Easton Ave,40.50040000,-74.45591200,KNIGHTS
+loc_wykvjy7x,Krauszers,NJ,New Brunswick,70 Guilden St,40.49930900,-74.45540600,KRAUSZERS
+loc_n98mg9j5,North Brunswick Deli & Grocery,NJ,North Brunswick,1674 Us-130,40.44455500,-74.46972900,NORTH BRUNSWICK DELI & GROCERY
+loc_xpzq5gj6,Krauszers,NJ,Belle Mead,2162 Us Highway 206,40.44887426,-74.66218781,KRAUSZERS
+loc_k6nmp66q,Milk N Stuff,NJ,Monroe Township,400 Spotswood Englishtown Rd,40.36996233,-74.38889379,MILK N STUFF
+loc_k6gyg6vq,EXXON TIGER MART,NJ,OLD BRIDGE,1400 US HIGHWAY 9,40.43512436,-74.30200808,EXXON TIGER MART
+loc_956r756y,Princeton Convience Port Imperal,NJ,Princeton,148 Nassau St,40.35032600,-74.65780100,PRINCETON CONVIENCE PORT IMPERAL
+loc_qzwrz8my,General Vape,NY,Staten Island,95 Page Ave,40.52204664,-74.23463122,GENERAL VAPE
+loc_n9q29rm5,Hylan Deli,NY,Staten Island,6778 Hylan Blvd,40.50766637,-74.22951216,HYLAN DELI
+loc_69gnm9v5,BP to go,NJ,Hightstown,315 Mercer St,40.26591500,-74.52963200,BP TO GO
+loc_2m5qpm59,Pine Creek Liquors,NJ,Ringoes,394 Nj 31,40.39472700,-74.84269000,PINE CREEK LIQUORS
+loc_qzgm6zzy,Shree Om Inc/Lindas E24,NJ,Lincoln Park,248 Main Street,40.92279800,-74.30762800,SHREE OM INC/LINDAS E
+loc_rkez7keq,Jay Jay Distribtrs Incb20,NJ,Saddle Brook,280 N Midland Ave Bldg D,40.90810400,-74.10681200,JAY JAY DISTRIBTRS INCB
+loc_2m5qpmn9,Jackson Convenience Store,NJ,Jackson,10 S New Prospect Rd,40.13961800,-74.26633800,JACKSON CONVENIENCE STORE
+loc_n98mg955,Exxon Shop,NJ,Toms River,199 Route 70,40.03854100,-74.24169200,EXXON SHOP
+loc_7gj2zgpq,Singin Oil,NJ,Toms River,1215 Route 166,39.98337867,-74.20993929,SINGIN OIL
+loc_g28wk257,Quick Pick,NJ,Tom’s River,1159 Washington Street,39.95357900,-74.16449200,QUICK PICK
+loc_vmz92mmm,Corner Express Mart,NJ,Lawrence Township,5 Lawrenceville Penning Rd,40.24581968,-74.74289116,CORNER EXPRESS MART
+loc_xpygmkr6,A PLUS MINI MARKET ,PA,LEVITTOWN,8596 NEW FALLS RD,40.17164853,-74.83391687,A PLUS MINI MARKET
+loc_57jwg7jn,Hartford Market,NJ,Riverside,88 Hartford Rd,40.01153599,-74.93443902,HARTFORD MARKET
+loc_yzkezgrv,Doylestown Food Mart In Corner F,PA,Doylestown,539 N Main St,40.32150661,-75.13030123,DOYLESTOWN FOOD MART IN CORNER F
+loc_n98mg9z5,Country Farm,NJ,Maple Shade,2911 Route 73,39.94918400,-74.98695000,COUNTRY FARM
+loc_95vpgzjy,West Point Deli Plus,PA,Lansdale,794 Sumneytown Pike,40.22160190,-75.30285392,WEST POINT DELI PLUS
+loc_vmgem8jm,United Downingtown,PA,Downingtown,299 W Uwchlan Ave,40.02975500,-75.68409700,UNITED DOWNINGTOWN
+loc_yzkezg9v,Shiva 705 LLC Quick Chek,PA,Millville,673 N State St,41.12658200,-76.53371000,SHIVA 705 LLC QUICK CHEK
+loc_m7vz7rkv,Short Stop #78,PA,Orangeville,3 Fowlersville Rd,41.04046900,-76.42187300,SHORT STOP
+loc_576v7x9n,Onvo Trvl Plz 43- Highrid,PA,Pottsville,1297 Keystone Blvd,40.73240222,-76.29620215,ONVO TRVL PLZ 43- HIGHRID
+loc_yzkezj8v,Smoke's Square,PA,State College,1306 S Atherton St,40.78405900,-77.84416600,SMOKE'S SQUARE
+loc_2m5qp9g9,King Tobacco & Vape,PA,State College,295 Northland Ctr,40.80369600,-77.88829000,KING TOBACCO & VAPE
+loc_7g7ygk5q,Mclanahan's - Allen St,PA,State College,116 S Allen St,40.79388668,-77.86115128,MCLANAHAN'S - ALLEN ST
+loc_yzkezg6v,Tobacco Hut-Lancaster 1,PA,Lancaster,1400 Manheim Pike,40.06950800,-76.33186600,TOBACCO HUT-LANCASTER
+loc_95vpgz2y,Red Devil Vapors,PA,Carlisle,680 North Hanover Street,40.21002659,-77.18391126,RED DEVIL VAPORS
+loc_8y9qjx56,The General Store,NY,Falconer,2501 South Work Street,42.10894680,-79.17980322,THE GENERAL STORE
+loc_zz8xy5nw,Cloud 9,NY,Buffalo,1567 Hertel Avenue,42.94757704,-78.85006129,CLOUD
+loc_xpk8vj26,7 Stars Smoke & Mart,NY,Buffalo,801 Millersport Highway,42.97589704,-78.80209129,7 STARS SMOKE & MART
+loc_exzy56ev,Smoke World,NY,Cheektowaga,1050 Harlem Road,42.87191702,-78.78755129,SMOKE WORLD
+loc_yzkezk6v,"Ignite convenience store, llc",NY,Depew,6257 Transit Rd,42.92563500,-78.69657300,"IGNITE CONVENIENCE STORE, LLC"
+loc_rknv2ygq,Empire Smoke Shop,NY,Elma,5710 Seneca Street,42.82671702,-78.69632129,EMPIRE SMOKE SHOP
+loc_956r8gqy,Sunrise,MI,Smiths Creek,2885 Wadhams Rd,42.98961222,-82.53771610,SUNRISE
+loc_rknv2y9q,N & T Convenience,PA,Punxsutawney,109 Indiana Street,40.94094700,-78.97365700,N & T CONVENIENCE
+loc_n9q297p5,Betty Lou's Ii,PA,Commodore,13587 Rte 286 & Hwy E,40.70936582,-78.95133467,BETTY LOU'S II
+loc_956r7xwy,Cloud King,PA,Clarion,752 Main st,41.21249700,-79.38040000,CLOUD KING
+loc_69gnmym5,Smoke For Less,PA,Clarion,226 S 5th Ave,41.21994576,-79.38443767,SMOKE FOR LESS
+loc_wykvjwgx,Corner Convenience,PA,Elderton,11134 Route 422,40.68834300,-79.33762700,CORNER CONVENIENCE
+loc_g2eqmr57,One Stop - Gallitzin,PA,Gallitzin,700 Main Street,40.48129300,-78.55200700,ONE STOP - GALLITZIN
+loc_vmgem8zm,Roberts Beverages Inc,PA,Altoona,1800 Pleasant Valley Blvd,40.50111300,-78.39132500,ROBERTS BEVERAGES INC
+loc_7g7qempq,Whitestown Market,PA,Butler,390 Whitestown Road,40.85951392,-79.93898287,WHITESTOWN MARKET
+loc_696v25p5,Mega Truck Stop,PA,Portersville,2019 New Castle Road,40.96720425,-80.15961427,MEGA TRUCK STOP
+loc_vmgr78pm,Choice Latrobe,PA,Latrobe,58 Ligonier Street,40.32032000,-79.38938400,CHOICE LATROBE
+loc_m7v6qr5v,Choice Express Greensburg,PA,Greensburg,555 East Pittsburgh Street,40.30329900,-79.53250200,CHOICE EXPRESS GREENSBURG
+loc_yz2yx72v,Five Point Gas & Go,PA,Greensburg,7198 William Penn Hwy,40.40308423,-79.52276393,FIVE POINT GAS & GO
+loc_exzy5j6v,Choice Cigarette,PA,Export,5690 William Penn Hwy,40.41275214,-79.63124958,CHOICE CIGARETTE
+loc_wy5m9ewx,Sunoco,PA,Murrysville,4180 William Penn Hwy,40.42773800,-79.68668400,SUNOCO
+loc_rknv2y5q,Shah Sunoco,PA,Irwin,12970 Us-30,40.33970600,-79.75419400,SHAH SUNOCO
+loc_95qjv67y,Panza Supply,PA,Cheswick,553 Guys Run Rd,40.54969043,-79.85860723,PANZA SUPPLY
+loc_576v785n,Sunoco,PA,Mcmurray,120 E Mcmurray Rd,40.32724005,-80.06615949,SUNOCO
+loc_wykvjxpx,Country Fair,OH,Youngstown,1143 N Canfield Niles Rd,41.09015196,-80.76291026,COUNTRY FAIR
+loc_8yze6pn6,Country Fair,OH,Warren,3342 Mahoning Ave NW,41.26553600,-80.83628700,COUNTRY FAIR
+loc_g2ex2vm7,Magic City Vapes (Hubbard),OH,Hubbard,1492 W Liberty St,41.16279702,-80.63303096,MAGIC CITY VAPES (HUBBARD)
+loc_xpkrpyp6,Flash Vapes University,OH,Cleveland,2263 Warrensville Center Rd,41.49795825,-81.53612219,FLASH VAPES UNIVERSITY
+loc_696q9xe5,Smokology Solon LLC,OH,Solon,33650 Aurora Rd,41.38464600,-81.43949400,SMOKOLOGY SOLON LLC
+loc_zz8xy5qw,BP Foodmart-Doylestown,OH,Doylestown,18575 Edwards Road,40.96015483,-81.65759547,BP FOODMART-DOYLESTOWN
+loc_n9rgvqp5,Tower II,WV,Chester,17 Tower Lane,40.59477200,-80.52498800,TOWER II
+loc_8yv6r9w6,Route 30 Café,WV,Chester,2363 Lincoln Highway,40.59839000,-80.53053000,ROUTE 30 CAFÉ
+loc_2mkp8699,Three Springs Drive Thru,WV,Weirton,231 Three Springs Dr,40.40182500,-80.54925700,THREE SPRINGS DRIVE THRU
+loc_rk67wn5q,Chester Plaza,WV,Chester,12635 Ohio River Blvd,40.60994600,-80.57261900,CHESTER PLAZA
+loc_wy6j85wx,Chester Drive Thru,WV,Chester,808 Carolina Avenue,40.61657600,-80.55644900,CHESTER DRIVE THRU
+loc_xp65xkm6,Weirton,WV,Weirton,4052 Washington Street,40.39228000,-80.59441800,WEIRTON
+loc_57kg26yn,Follansbee,WV,Follansbee,1518 Main Street,40.33888900,-80.59682100,FOLLANSBEE
+loc_zz6kj8mw,Dallas Pike,WV,Valley Grove,35 W. Alexander RD. Suite A/B,40.06803200,-80.56964600,DALLAS PIKE
+loc_exp5vnjv,River Road,WV,Wheeling,265 North River Road,40.09087500,-80.71731000,RIVER ROAD
+loc_m7me9v5v,Wheeling Plaza,WV,Wheeling,1000 National Road,40.07795657,-80.68888132,WHEELING PLAZA
+loc_7g9zr7wq,Wheeling Drive Thru,WV,Wheeling,880 National Road,40.07678657,-80.69395132,WHEELING DRIVE THRU
+loc_zz6kj89w,Wheeling Island I,WV,Wheeling,19 Wabash Street,40.07184900,-80.73673200,WHEELING ISLAND I
+loc_95q7xvjy,Elm Grove,WV,Wheeling,2109 National Road,40.04708000,-80.66148600,ELM GROVE
+loc_k6gp27vq,Corporate,WV,Wheeling,98 East Cove Avenue,40.03764300,-80.66577000,CORPORATE
+loc_m7me9vyv,Bethlehem I,WV,Wheeling,1070 E. Bethlehem Blvd.,40.04059400,-80.68199100,BETHLEHEM I
+loc_pq6zypnk,Benwood,WV,Benwood,43 Marshall Street,40.03152700,-80.72783500,BENWOOD
+loc_vm62jgpm,Bellaire,OH,Bellaire,2300 Belmont Street,40.00811800,-80.74493700,BELLAIRE
+loc_yz6xrk7v,Glendale,WV,Glendale,13 Wheeling Avenue,39.95634700,-80.75457300,GLENDALE
+loc_g2nkye67,Walmart Drive,WV,Moundsville,1 Walmart Drive,39.92961900,-80.74971600,WALMART
+loc_xp65xkn6,Moundsville Rax,WV,Moundsville,225 Lafayette Ave.,39.92397100,-80.74999200,MOUNDSVILLE RAX
+loc_k6gp275q,Moundsville,WV,Moundsville,1505 Lafayette Avenue,39.90964200,-80.75079300,MOUNDSVILLE
+loc_jyjqn59e,New Martinsville Rax,WV,New Martinsville,436 3rd Street,39.67895000,-80.85755300,NEW MARTINSVILLE RAX
+loc_697mk6y5,New Martinsville Plaza,WV,New Martinsville,New Martinsville Plaza 4-B,39.67499500,-80.85642000,NEW MARTINSVILLE PLAZA
+loc_yzkez76v,Royal Liquor Ii,MI,Jackson,1515 West Morrell Street,42.23977100,-84.43287700,ROYAL LIQUOR II
+loc_vmz9ngqm,Buscemis Party Shoppe,MI,Washington,58880 Van Dyke Rd,42.72695093,-83.03591701,BUSCEMIS PARTY SHOPPE
+loc_rkezq2gq,Dragon Smoke Shop,MI,Orion,2645 S Lapeer Rd,42.74075800,-83.24524200,DRAGON SMOKE SHOP
+loc_rknrkwxq,Amoco I-75 Zilwaukee Inc,MI,Saginaw,370 N Adams St,43.48193024,-83.92077238,AMOCO I-75 ZILWAUKEE INC
+loc_xpk8v7j6,Fumo Smoke Shop,MI,Davison,628 North State Road,43.03644200,-83.51786500,FUMO SMOKE SHOP
+loc_g2ex26w7,Wash World (EXXON),MI,Flint,2109 W. Hill Rd.,42.94404574,-83.71604277,WASH WORLD (EXXON)
+loc_5769nmgn,Up N Smoke,MI,St Clair Shores,28703 Harper Avenue,42.50461147,-82.89822269,UP N SMOKE
+loc_wy5m9z2x,Mobil,MI,Mt Clemens,116 South Main Street,42.59389698,-82.87996136,MOBIL
+loc_g2eqmzk7,Citgo,MI,St Clair Shores,22600 Harper Avenue,42.46223516,-82.90936136,CITGO
+loc_2m6wyj29,M&K Smoke Shop,MI,Clinton Township,20575 15 Mile Road,42.55454240,-82.91149371,M&K SMOKE SHOP
+loc_rkezq86q,Brothers Smoke Shop,MI,Macomb,23111 21 Mile Rd,42.64482000,-82.87393000,BROTHERS SMOKE SHOP
+loc_exn9kmrv,Select Smoke Shop,MI,Clinton Township,40160 Hayes Road,42.59125724,-82.97169716,SELECT SMOKE SHOP
+loc_xpkrpxz6,10 Mile Smoke Shop,MI,Warren,11504 E 10 Mile Rd,42.47769300,-83.00794500,10 MILE SMOKE SHOP
+loc_n98m6qx5,Pic Pac,MI,Trenton,27000 Fort St,42.11144800,-83.21639500,PIC PAC
+loc_exn9km2v,Sunoco,MI,Novi,43601 Grand River Avenue,42.48097696,-83.47766137,SUNOCO
+loc_jy5k7rke,Wixom Development,MI,Wixom,31331 Old Wixom Road,42.52379697,-83.53912137,WIXOM DEVELOPMENT
+loc_5769nm8n,Mobil - Union Lake and Commerce,MI,Commerce Township,3004 Union Lake Road,42.59235209,-83.44605900,MOBIL - UNION LAKE AND COMMERCE
+loc_g2eqmzr7,B&K Oil Commerce,MI,Commerce Township,2500 Union Lake Road,42.59884494,-83.44637071,B&K OIL COMMERCE
+loc_qzw9nq9y,Clutch Smoke Shop,MI,Village of Clarkston,6325 Sashabaw Road,42.72676615,-83.37938738,CLUTCH SMOKE SHOP
+loc_m7vz79zv,Marathon Billy & Bob's Country,MI,Waterford,5100 Dixie Hwy,42.69452700,-83.38948800,MARATHON BILLY & BOB'S COUNTRY
+loc_vmz9n7em,Spark Convienence Store Marathon Gas,MI,Pontiac,1500 S. Opdyke Rd.,42.61937698,-83.24909136,SPARK CONVIENENCE
+loc_696v2xm5,BP 16mile & Big Beaver,MI,Troy,2989 Crooks Road,42.56137697,-83.16810136,BP 16MILE & BIG BEAVER
+loc_8y9qj766,Kakoz LLC,MI,Troy,1489 East Maple Road,42.54922697,-83.12262136,KAKOZ LLC
+loc_7g7qemqq,Maple Gas Mart,MI,Troy,1490 East Maple Road,42.54861697,-83.12220136,MAPLE GAS MART
+loc_rknv2j7q,Kakoz 4 LLC,MI,Troy,1980 East Maple Road,42.54894697,-83.10813136,KAKOZ 4 LLC
+loc_pqpxwvxk,Crave Smoke Shop Vape & Glass,MI,Warren,31167 Mound Road,42.52247100,-83.04814200,CRAVE SMOKE SHOP VAPE & GLASS
+loc_jyxem8pe,Marathon Gas Stephenson Fuel & Food,MI,Madison Heights,31015 Stephenson Hwy,42.52005697,-83.11997136,MARATHON GAS STEPHENSON FUEL & FOOD
+loc_exzy2e7v,Marathon Gas,MI,Madison Heights,29011 Stephenson Hwy,42.50458696,-83.11857136,MARATHON GAS
+loc_pqpxw2zk,Sunoco,MI,Royal Oak,1808 Crooks Road,42.50452696,-83.15078136,SUNOCO
+loc_jy5k7vqe,Crave Smoke Shop Vape & Glass,MI,Southfield,28803 Evergreen Road,42.50096975,-83.24210506,CRAVE SMOKE SHOP VAPE & GLASS
+loc_696v2xz5,11 Washington Gas Inc,MI,Royal Oak,110 North Washington Avenue,42.49008696,-83.14628136,11 WASHINGTON GAS INC
+loc_95vpg97y,Crosswinds Fine Foods,MI,Royal Oak,901 East 11 Mile Road,42.49041696,-83.13369136,CROSSWINDS FINE FOODS
+loc_7gj2k2mq,Tyrone Party Store Marathon Gas,MI,Fenton,9485 Center Rd,42.73706092,-83.76766429,TYRONE PARTY
+loc_57jwxpvn,Smokers Depot ( Hartland),MI,Howell,10051 E Highland Rd,42.63491500,-83.75526100,SMOKERS DEPOT ( HARTLAND)
+loc_zz8xyvgw,Madco Truck Plaza,MI,Romulus,27416 Ecorse Road,42.25398692,-83.30938136,MADCO TRUCK PLAZA
+loc_yzk5q9xv,Shell,MI,Royal Oak,735 South Main Street,42.48382696,-83.14378136,SHELL
+loc_vmgr7x2m,Mobil,MI,Royal Oak,1624 East 11 Mile Road,42.49008696,-83.12480136,MOBIL
+loc_exn9km5v,BP - 9 & Telegraph,MI,Southfield,22590 Telegraph Rd,42.45715600,-83.27792000,BP - 9 & TELEGRAPH
+loc_956r8rny,Mobil,MI,Canton,44350 Warren Rd,42.33689700,-83.47705700,MOBIL
+loc_n9qkyw65,New Boston Fuel Stop,MI,New Boston,37330 Huron River Drive,42.16264927,-83.40202215,NEW BOSTON FUEL STOP
+loc_vmgemp7m,Nuvu Fuels,MI,Greenville,6360 S. Greenville Rd,43.20148708,-85.25353140,NUVU FUELS
+loc_576v72en,Admiral Petroleum,MI,St. Johns,601 E State St,43.00165705,-84.55061139,ADMIRAL PETROLEUM
+loc_wykv292x,Shell Country Corner / Canadian Lakes Gas,MI,Stanwood,8410 100th Avenue,43.58917714,-85.28403140,SHELL COUNTRY CORNER / CANADIAN LAKES GAS
+loc_wykv29nx,Norton Shores,MI,Norton Shores,3416 Henry St/ Norton,43.19056708,-86.26305141,NORTON SHORES
+loc_m7nxkvzv,West Olive Ez Mart,MI,West Olive,11240 W Olive Rd,42.98402100,-86.19037900,WEST OLIVE EZ MART
+loc_exn8xj6v,Bc W.S. Store,MI,Battle Creek,73 Calhoun St.,42.32426600,-85.17903700,BC W.S. STORE
+loc_k6ve8v7q,QC Vape & Tobacco ,IN,Elkhart,2725 Emerson Dr Suite B,41.72305772,-85.98179998,QC VAPE & TOBACCO
+loc_95vn5k6y,Marathon,OH,Columbus,5323 Westerville Rd,40.08107800,-82.92883700,MARATHON
+loc_576v75rn,Exotic Puff N Stuff LLC,OH,Columbus,1496 Bethel Rd,40.06387689,-83.05905407,EXOTIC PUFF N STUFF LLC
+loc_m7nxenmv,Hillard Smoke Shop,OH,Hilliard,6520 Hayden Run Rd,40.05994137,-83.17636957,HILLARD SMOKE SHOP
+loc_rkezqreq,Viking Express,IN,Huntington,2090 N Jefferson St,40.89482300,-85.50781600,VIKING EXPRESS
+loc_exzy28kv,Smoke Time,IN,South Bend,3624 Mckinley Ave,41.68011400,-86.19707700,SMOKE TIME
+loc_wy5xyknx,Village Pantry,IN,Muncie,5302 N Wheeling Ave,40.23739300,-85.41266200,VILLAGE PANTRY
+loc_696q9r65,Vs40 Inc,IN,Elwood,405 N Anderson St,40.28006100,-85.84152100,VS40 INC
+loc_n9q298k5,Dixon Pantry,IN,Kokomo,2102 S Dixon Rd,40.46125663,-86.16441141,DIXON PANTRY
+loc_wykv2kex,St Charles Bp,IL,Saint Charles,1745 E Main St,41.91883819,-88.29053078,ST CHARLES BP
+loc_576vej5n,Discount Cigarette Store,WI,Racine,3402 Douglas Ave,42.76112701,-87.80209144,DISCOUNT CIGARETTE STORE
+loc_k67eznmq,Jhh 5 Brothers LLC,WI,Cudahy,5801 S Pennsylvania Ave,42.93866704,-87.88067144,JHH 5 BROTHERS LLC
+loc_8yze68z6,Amstar LLC,WI,Whitefish Bay,303 E Hampton Rd,43.10370621,-87.90614403,AMSTAR LLC
+loc_7g7ygjwq,Shop & Save,IN,Whiting,2047-51 Calumet Ave,41.67651041,-87.50845011,SHOP & SAVE
+loc_exn86zmv,Madtown Smokeshop 3,WI,Sun Prairie,1010 W Main St,43.18155700,-89.22957300,MADTOWN SMOKESHOP
+loc_57vqzzjn,Breeze Market,IL,Dekalb,920 w Lincoln Hwy,41.93075872,-88.77028021,BREEZE MARKET
+loc_7g7yg67q,Demotte Puff House Eft,IN,Demotte,417 N Halleck St,41.19931675,-87.19826143,DEMOTTE PUFF HOUSE EFT
+loc_pqprqjvk,Hebron Puff House Eft,IN,Hebron,818 County Square Plz,41.32215220,-87.16130977,HEBRON PUFF HOUSE EFT
+loc_m7vz7n5v,Indy Smoke Time #1Wl,IN,West Lafayette,2827 Us Hwy 52 W,40.45598855,-86.93053346,INDY SMOKE TIME
+loc_8yze8zz6,Tobacco City,IL,Alsip,3281 W 115th St,41.68414111,-87.70253244,TOBACCO CITY
+loc_vmgemqem,Expo Wholesale Inc,IL,Orland Park,12330 W 143rd St,41.62972000,-87.91980000,EXPO WHOLESALE INC
+loc_g2ex2g67,Apex Mart,IL,Shelbyville,1950 State Highway 16,39.40562500,-88.77098200,APEX MART
+loc_rknrk29q,Roll N' Smoke Omaha #1,NE,Omaha,401 N 114th St,41.26194500,-96.09058800,ROLL N' SMOKE OMAHA
+loc_7gj2zv6q,Kwik Stop #15,NE,Kearney,1206 W. 24th,40.69912000,-99.09800200,KWIK STOP
+loc_m7mvqkjv,FastVape Gypsum,CO,Gypsum,700 red table ,39.64661651,-106.93729410,FASTVAPE GYPSUM
+loc_95qvv5jy,FastVape Edwards,CO,Edwards,188E main street c103c,39.64271796,-106.59077013,FASTVAPE EDWARDS
+loc_2mk6ygx9,FastVape Vail,CO,AVON,40815 US-6,39.62263145,-106.47880341,FASTVAPE VAIL
+loc_95vnwm5y,Everest Distributor,UT,Salt Lake City,729 West 1700 South,40.73314667,-111.91195183,EVEREST DISTRIBUTOR
+loc_qzwrykyy,Smokes 4 U,UT,Salt Lake City,657 West 5300 South,40.65383910,-111.90911006,SMOKES 4 U
+loc_xpkr29g6,Smoked Out Ink,UT,Riverton,12571 S Pasture Rd Ste B,40.52264159,-111.98715713,SMOKED OUT INK
+loc_vmz92qvm,Express Mart LLC,NV,Elko,1790 Idaho St.,40.84239300,-115.75134200,EXPRESS MART LLC
+loc_exn8q2jv,Sunshine Gas & Food,CA,Red Bluff,22700 Antelope Blvd,40.18622800,-122.19149700,SUNSHINE GAS & FOOD
+loc_xpzq5gn6,Smart Stop (76 Gas Station),NV,Sparks,350 N Mccarran Blvd,39.53655648,-119.73541196,SMART STOP (76 GAS STATION)
+loc_rkez7gpq,Nahar Food And Liquor,NV,Reno,600 S Virginia St,39.51977647,-119.80965196,NAHAR FOOD AND LIQUOR
+loc_7gj2zg6q,Northfield,NJ,Northfield,1324 Tilton Road,39.37328100,-74.55285400,NORTHFIELD
+loc_956r75my,Northfield News & Tobacc0,NJ,Northfield,1205 Tilton Rd,39.37358645,-74.55423122,NORTHFIELD NEWS & TOBACC
+loc_yz2yxzzv,Nenu's Convenience,NJ,Little Egg Harbor Twp,802 Route 9 N,39.62585100,-74.31464400,NENU'S CONVENIENCE
+loc_57jwg7qn,Corner Store of Tuckerton,NJ,Tuckerton,606 Route 9 South,39.60150200,-74.35990100,CORNER
+loc_yz2yxz8v,Mckinley Convenience Store,NJ,Manahawkin,100 Mckinley Ave,39.69190200,-74.26868100,MCKINLEY CONVENIENCE STORE
+loc_yz2yxwgv,Usa Gas,NJ,Absecon,281 S New York Rd,39.51986940,-74.45953593,USA GAS
+loc_g28wkpr7,Quick Stop,NJ,Barnegat,21 S Main St,39.73290300,-74.23766200,QUICK STOP
+loc_57jwgz8n,Suzys Convenience Store,NJ,Barnegat,455 N Main St Ste A,39.76103500,-74.21981100,SUZYS CONVENIENCE STORE
+loc_pqkmzqnk,Sunoco,NJ,Waretown,412 Us-9,39.78629652,-74.19773122,SUNOCO
+loc_rknrk2qq,OA Convenience,NJ,Manahawkin,1504 Route 72 West,39.73086509,-74.29381217,OA CONVENIENCE
+loc_2m5qpmm9,Exxon Shop,NJ,Manahawkin,555 Route 72 W,39.79350000,-74.36900100,EXXON SHOP
+loc_7gj2zxkq,Miller's,VA,Williamsburg,5534 Centerville Rd,37.31543000,-76.79001426,MILLER'S
+loc_qzgm6x6y,Dk Mart,NJ,Clayton,235 S Delsea Dr,39.65265800,-75.09017700,DK MART
+loc_xpzq5ge6,Yogis Quick Shop,NJ,Blackwood,192 Fries Mill Rd,39.73536286,-75.04791657,YOGIS QUICK SHOP
+loc_57jwgzxn,Shop N Go,NJ,Blackwood,109 Johnson Rd,39.74925850,-75.04502418,SHOP N GO
+loc_2m5qpmr9,Pantry 1 Food Mart,NJ,Marlton,479 Old Marlton Pike W,39.89293303,-74.93217814,PANTRY 1 FOOD MART
+loc_k6nmpkrq,Speedy Mart,NJ,Blackwood,715 Somerdale Rd,39.84300100,-75.04673900,SPEEDY MART
+loc_956r75wy,One Stop Conv.,NJ,Magnolia,103 Ne Atlantic Ave,39.85444700,-75.03563700,ONE STOP CONV.
+loc_wykvjynx,38 Tobacco Mart,NJ,Maple Shade,461 Route 38 West,39.94191110,-74.99713675,38 TOBACCO MART
+loc_pqkmzqxk,66,NJ,Gloucester City,174 S Broadway,39.89286900,-75.12009800,
+loc_yz2yxpkv,White Oak Mart,VA,Fredericksburg,1175 White Oak Rd,38.29941865,-77.36324582,WHITE OAK MART
+loc_2m6zrx99,Ferry Farm Tobacco & Vape Inc,VA,Fredericksburg,91 Washington Square Plz,38.28351627,-77.43655127,FERRY FARM TOBACCO & VAPE INC
+loc_qzwryk2y,Culpeper Super Tobacco & Vape,VA,Culpeper,100 James Madison Hwy,38.48035583,-77.99304882,CULPEPER SUPER TOBACCO & VAPE
+loc_g28wkzp7,Horizon Food Store,VA,Culpepper,591 Madison Rd,38.45908011,-78.01314441,HORIZON FOOD STORE
+loc_57jwg55n,B & B Grab N Go,VA,Orange,16584 Tomahawk Creek Rd,38.21441384,-78.08158716,B & B GRAB N GO
+loc_m7nxe2vv,301 Convenience Store,VA,Hanover,13234 Hanover Ct House Rd,37.76639592,-77.36998549,301 CONVENIENCE STORE
+loc_g2eqmrw7,Native Smoke,VA,Mechanicsville,6300 Mechanicsville Turnpike Ste C,37.61766800,-77.32079300,NATIVE SMOKE
+loc_7gj2zxxq,Native Smoke,VA,Mechanicville,6300 Mechanicsville Turnpike SUITE C,37.61766800,-77.32079300,NATIVE SMOKE
+loc_m7nxe2pv,Ruckersville Food Store,VA,Ruckersville,13793 Spotswood Trl,38.23849600,-78.38707500,RUCKERSVILLE FOOD STORE
+loc_n95w8qm5,Ruckersville Food Store,VA,Ruckersville ,13793 Spotswood Trail,38.23849643,-78.38707503,RUCKERSVILLE FOOD STORE
+loc_wy88wrpx,Hop-In,VA,Charlottesville ,1099 Rio Rd East,38.06661901,-78.46556250,HOP-IN
+loc_zzrpkw8w,Ridgefield Exxon,VA,Henrico,10400 Ridgefield Pkwy,37.62376616,-77.60394127,RIDGEFIELD EXXON
+loc_m7v6qrwv,Puff City Tobacco & Vape,VA,Virginia Beach,1993 Sandbridge Road Suite 104,36.75018100,-76.00860700,PUFF CITY TOBACCO & VAPE
+loc_wykvjzgx,Corner mart,VA,Colonial Heights,801 Boulevard Colonial Heights,37.24790610,-77.41036127,CORNER MART
+loc_pqkmzg2k,Varina Exxon,VA,Richmond,3275 New Market Rd,37.43434395,-77.32965428,VARINA EXXON
+loc_vmz92vxm,Lovely Market,VA,Richmond,11461 Robious Rd,37.52084715,-77.60844238,LOVELY MARKET
+loc_7gj2z86q,Happy Shopper,VA,Midlothian,13101 Hull Street Rd N,37.42101827,-77.63631552,HAPPY SHOPPER
+loc_m7nxep8v,Highland Outpost,VA,Mcdowell,8555 Highland Tpke,38.33712628,-79.49509130,HIGHLAND OUTPOST
+loc_572v28nn,Quick way,VA,Salem ,2702 colonial ave sw 24015,37.25080481,-79.96217688,QUICK WAY
+loc_g256xjx7,BP,VA,Bedford,"407 N Bridge St, ",37.33815828,-79.52231513,BP
+loc_k6nmpwrq,Waynesboro Bp,VA,Waynesboro,2900 W Main St,38.08278624,-78.92974129,WAYNESBORO BP
+loc_pqkmzg6k,Dcs Express,VA,Lynchburg,18243 Forest Rd,37.38036838,-79.24718947,DCS EXPRESS
+loc_pqpxwvmk,Crozet Vape and Tobacco,VA,Crozet,5734 Three Notch'd Road Unit B,38.06969800,-78.69782700,CROZET VAPE AND TOBACCO
+loc_2m5qpee9,The Trading Post,VA,North Garden,3017 Monacan Trail Rd,37.96844800,-78.63970600,THE TRADING POST
+loc_qz86pw7y,New Martinsville Drive Thru,WV,New Martinsville,631 3rd Street,39.64614200,-80.85771700,NEW MARTINSVILLE DRIVE THRU
+loc_wy5xnk2x,Wv Smoke Shop LLC,WV,Charleston,1902 7th Ave,38.37508900,-81.66882200,WV SMOKE SHOP LLC
+loc_576verpn,Claypool Hill Mart,VA,Pounding Mill,12962 Governor G C Peery Hwy Ste B,37.06503200,-81.73521100,CLAYPOOL HILL MART
+loc_8y9p5m56,Crossroads Farm Supply & Deli,VA,Abingdon,19852 Old Jeb Stuart Hwy,36.66987200,-81.85998700,CROSSROADS FARM SUPPLY & DELI
+loc_m7vz7eyv,394 Tobacco,TN,Bluff City,3847 Highway 394 Ste 2,36.50944726,-82.27337403,394 TOBACCO
+loc_qzpp22my,Circle K 4703259,KY,Mt. Sterling,892 Indian Mound Dr.,38.06620551,-83.95557934,CIRCLE K
+loc_qzgmv2ry,Mapleleaf Bp,KY,Lexington,3100 Mapleleaf Dr,38.00572539,-84.42454543,MAPLELEAF BP
+loc_vmjjkk9m,Circle K 4703257,KY,Richmond,1000 Amberly Way,37.73571600,-84.32796700,CIRCLE K
+loc_8yrrwwr6,Circle K 4703248,KY,Nicholasville,100 Bellerive Blvd.,37.97986298,-84.57808574,CIRCLE K
+loc_95xx22ry,Circle K 4703255,KY,Berea,300 Richmond Road North,37.58626616,-84.28346138,CIRCLE K
+loc_xpk8vj96,Columbus Food Mart,OH,Columbus,3495 Parsons Avenue,39.89145031,-82.98707930,COLUMBUS FOOD MART
+loc_qzwrz52y,Bp Giant Oil,OH,Dayton,2431 Needmore Rd.,39.82013000,-84.18776800,BP GIANT OIL
+loc_8y9qjxm6,Vibrant Shell,OH,Morrow,720 U.S. 22,39.34754600,-84.20268200,VIBRANT SHELL
+loc_rkez75nq,Lebanon Smoke Shop,OH,Lebanon,601 East Main St,39.43238923,-84.19567531,LEBANON SMOKE SHOP
+loc_95vpg9zy,Good Spirits Tobacco in Hebron,KY,Hebron,1960 North Bend Road,39.09121100,-84.71178100,GOOD SPIRITS TOBACCO IN HEBRON
+loc_yzk5q9gv,Union Food Mart,KY,Union,2003 Hathaway Road,38.94516100,-84.68178600,UNION FOOD MART
+loc_n9q29865,Spear Ridge General Store,KY,Florence,7305 Industrial Rd,38.97918500,-84.62037900,SPEAR RIDGE GENERAL STORE
+loc_2m8877q9,Circle K 4703321,KY,Erlanger,3060 Dixie Highway,39.02263934,-84.58713859,CIRCLE K
+loc_qzwrz5vy,Gp Monroe,OH,Monroe,1502 Roden Park Dr,39.44128746,-84.42876567,GP MONROE
+loc_5769n8rn,Luckie's Pony Keg,OH,Cincinnati,8600 Blue Ash Road,39.21538047,-84.38706456,LUCKIE'S PONY KEG
+loc_g2eqmrg7,Deer Park Shell,OH,Cincinnati,4375 East Galbraith Road,39.20752954,-84.38979628,DEER PARK SHELL
+loc_k6vwe9wq,AltSmoke,OH,eastgate,4450 eastgate dr STE.248,39.09693410,-84.27604596,ALTSMOKE
+loc_95vn5q9y,Mb Smokeshop (Cin),OH,Amelia,1369 W Ohio Pike,39.03828640,-84.23336138,MB SMOKESHOP (CIN)
+loc_vmz9nkmm,King Smoke & Vape Sc,KY,Dayton,Jay 118 6th Ave,39.10898900,-84.47971100,KING SMOKE & VAPE SC
+loc_rknv2jjq,Route 17 Marathon,KY,Covington,4147 Madison Pike,38.99188400,-84.53417900,ROUTE 17 MARATHON
+loc_2m6zmzn9,Spear Ridge General Store,KY,Independence,11990 Mitch Dr Ste 100,38.90715900,-84.54382900,SPEAR RIDGE GENERAL STORE
+loc_7g7ygynq,Sam Git N Go,KY,Shelbyville,590 Frankfort Rd,38.21156000,-85.19673100,SAM GIT N GO
+loc_g2yy55w7,Circle K 4703331,KY,Shelbyville,1631 Mt Eden Road,38.18862568,-85.21013961,CIRCLE K
+loc_vmgemeym,Sky LLC,KY,Shelbyville,50 Breighton Blvd,38.18916423,-85.28028315,SKY LLC
+loc_xpkrpz56,Harry's Market Eft,KY,Harrodsburg,419 E Office St,37.75993800,-84.83790900,HARRY'S MARKET EFT
+loc_xpzqemm6,Catletts Deli and Food,KY,Lagrange,201 South 1st Street,38.40637200,-85.37798700,CATLETTS DELI AND FOOD
+loc_k67e6eeq,Milton Liquor & Smokers/Bp,KY,Milton,12921 Hwy 421,38.72338600,-85.37020700,MILTON LIQUOR & SMOKERS/BP
+loc_xpxxmmm6,Circle K 4700112,KY,Louisville,1330 S. Hurstbourne Pkwy,38.22638458,-85.57789206,CIRCLE K
+loc_pqprqrjk,Circle K,KY,Louisville,9602 Taylorsville Rd,38.20524477,-85.57982538,CIRCLE K
+loc_wy5xyx7x,Circle K,KY,Louisville,12415 Taylorsville Rd,38.18762567,-85.52414012,CIRCLE K
+loc_69kkyyk5,Circle K 4703237,KY,Louisville,4700 Bardstown Rd.,38.17879600,-85.62398200,CIRCLE K
+loc_n9vv55m5,Circle K 4703317,KY,Fern Creek,6325 Bardstown Road,38.15462512,-85.58814023,CIRCLE K
+loc_rkww55wq,Circle K 4703245,KY,Louisville,5001 Preston Hwy.,38.17604500,-85.71313800,CIRCLE K
+loc_7g7ygyjq,Circle K,KY,Louisville,7201 Fegenbush Ln,38.14535625,-85.62731140,CIRCLE K
+loc_5722qq2n,Circle K 4703224,KY,Louisville,1255 W. Ashland Avenue,38.18704626,-85.78333141,CIRCLE K
+loc_qzwrzrky,Circle K,KY,Louisville,4100 Dixie Hwy,38.18944144,-85.81007633,CIRCLE K
+loc_qzwrzrgy,Circle K - 4703314,KY,Louisville,Sec Preston Hwy & Manslick Rd,38.11807890,-85.67724370,CIRCLE K
+loc_wy88rrvx,Circle K 4703315,KY,Louisville,5929 New Cut Road,38.12662467,-85.77514053,CIRCLE K
+loc_qzgmv27y,National Liquor,KY,Louisville,8808 National Turnpike,38.12180761,-85.74844587,NATIONAL LIQUOR
+loc_xpxxmmx6,Circle K 4703228,KY,Louisville,5203 Greenwood Rd.,38.14411968,-85.85204867,CIRCLE K
+loc_8y9pypm6,Circle K,KY,Louisville,9200 Dixie Hwy,38.12125669,-85.85578331,CIRCLE K
+loc_yzrrmmyv,Circle K 4703303,KY,Louisville,5414 Valley Station Road,38.10644624,-85.86455141,CIRCLE K
+loc_m7vz7zjv,Circle K,KY,Louisville,10642 Dixie Hwy,38.09997564,-85.87151001,CIRCLE K
+loc_exn8x8wv,Circle K,KY,Louisville,13401 Dixie Hwy,38.06174624,-85.88611141,CIRCLE K
+loc_g2ex28k7,Harlan Tobacco Outlet,KY,Harlan,310 S Main St Ste 2,36.84390600,-83.32301200,HARLAN TOBACCO OUTLET
+loc_69gnzqm5,Good Food Mart Eft,KY,Betsy Layne,27 Pharmacy St,37.55073300,-82.63303500,GOOD FOOD MART EFT
+loc_g2vxpwg7,Vapor Delirium,TN,Johnson City,2913 Boones Creek Road Ste 9,36.38467836,-82.42013914,VAPOR DELIRIUM
+loc_7g7y5q5q,Buds Tobacco And Vape 2 Ach,TN,Johnson City,2927 N Roan St Ste A,36.35889300,-82.38716100,BUDS TOBACCO AND VAPE 2 ACH
+loc_pqyxqnek,Andys Quick Stop market,TN,Jonesborough,905 E Jackson Blvd,36.30228895,-82.45874342,ANDYS QUICK STOP MARKET
+loc_exn8x55v,Eagle Market N Tobacco 2,TN,Greeneville,125 W Bernard Ave,36.16000600,-82.82179200,EAGLE MARKET N TOBACCO
+loc_jy52wkje,Mosheim Tobacco & Grocery,TN,Mosheim,7120 Blue Springs Pkwy,36.19741100,-82.94580800,MOSHEIM TOBACCO & GROCERY
+loc_exn869pv,Weigel's #68,TN,Morristown,2750 N Davy Crockett Pkwy,36.25442699,-83.27734192,WEIGEL'S
+loc_jy5xmqve,Weigel's 1077,TN,Jefferson City,143 W. Broadway Blvd,36.11392700,-83.49643000,WEIGEL'S
+loc_xpkrpzy6,Blue Rock Market,KY,Corbin,10200 S Us Highway 25,36.96883200,-84.08071100,BLUE ROCK MARKET
+loc_95vn569y,King Smoke & Tob/ Dhruvi 12 LLC,KY,Corbin,3822 Cumberland Falls Hwy,36.90983600,-84.15228200,KING SMOKE & TOB/ DHRUVI 12 LLC
+loc_zz8rgk6w,Weigel's 1039,TN,Corryton,7420 Tazewell Pike,36.11807415,-83.85377856,WEIGEL'S
+loc_g2ex9qx7,Weigel's #60,TN,Knoxville,5904 Washington Pike,36.05203400,-83.87391100,WEIGEL'S
+loc_696qevg5,Ians Market # 142,TN,Knoxville,216 E Blount Ave Apt 2101,35.95441800,-83.91492200,IANS MARKET
+loc_696q9qw5,King Xpress,KY,Somerset,2615 W Hwy 80,37.08466300,-84.66266500,KING XPRESS
+loc_7g7ygyeq,Quickmart Eft,KY,Somerset,600 Enterprise Dr,37.02914600,-84.61856300,QUICKMART EFT
+loc_exn8xznv,Circle K,KY,Bardstown,1085 Bloomfield Rd,37.82747800,-85.42304000,CIRCLE K
+loc_7grrpp2q,Circle K 4703252,KY,Hodgenville,600 N Lincoln Blvd,37.58032400,-85.73848000,CIRCLE K
+loc_g2yy55m7,Circle K 4703700,TN,Cookeville,1300 East Spring St,36.15359234,-85.47614004,CIRCLE K
+loc_jy52wzke,Circle K,TN,Portland,404 S Broadway,36.58452823,-86.51823273,CIRCLE K
+loc_5722qqqn,Circle K 4700095,KY,Henderson,3113 Highway 41 N,37.88349900,-87.56300790,CIRCLE K
+loc_wy5xyx8x,Circle K,KY,Philpot,5611 Highway 54,37.73623149,-87.00408718,CIRCLE K
+loc_zz8ezqpw,Sprint Self Serve,IN,Bedford,2507 16th St,38.86129700,-86.50593300,SPRINT SELF SERVE
+loc_qzgmvrxy,Shell,IN,Brownsburg,1447 East Main Street,39.83294653,-86.37047142,SHELL
+loc_vmgemwnm,Jumpin Jimmy's #82,IL,Bunker Hill,302 N. Washington St.,39.04493400,-89.95205400,JUMPIN JIMMY'S
+loc_vmz9nzvm,Sav-On Phillips 66 O Fallon,IL,O’Fallon,720 S Lincoln Ave,38.58539800,-89.91069100,SAV-ON PHILLIPS 66 O FALLON
+loc_wy5xyn2x,Sav on liquor and wine,IL,Belleville,1100 Carlyle Road,38.51833000,-89.94418200,SAV ON LIQUOR AND WINE
+loc_expj777v,Gas mart 37,MO,St.louis,11050 Riverview dr,38.76806511,-90.18098411,GAS MART
+loc_zz6286yw,James Henry Provisions and company Downtown ,MO,St. Louis ,434 North 4th St. ,38.62997951,-90.18684069,JAMES HENRY PROVISIONS AND COMPANY DOWNTOWN
+loc_jy52ye6e,Circle K #4701618,MO,St. Louis,35 S Grand Blvd,38.63401222,-90.23404370,CIRCLE K
+loc_g2ex2w57,Circle K #4701621,MO,St. Louis,5215 Lucas And Hunt Rd,38.71223916,-90.28556821,CIRCLE K
+loc_wyqxvzex,Gas Mart 35,MO,Saint Louis ,4403 Laclede Ave,38.63923756,-90.25543385,GAS MART
+loc_m7mwpygv,Hampton BP,MO,Saint Louis ,1104 Hampton Ave. ,38.62904299,-90.28675803,HAMPTON BP
+loc_zz8ezpmw,Circle K #4701654,MO,St. Louis,1514 Hampton Ave,38.62379633,-90.28713148,CIRCLE K
+loc_k6gp27eq,Royals liquor ,MO,St louis,6400 Gravois avenue ,38.57324860,-90.28072523,ROYALS LIQUOR
+loc_xpkrpqz6,Circle K #4701616,MO,Saint Ann,10691 Saint Charles Rock Rd,38.73285000,-90.39027824,CIRCLE K
+loc_n9q29m55,Circle K #4701645,MO,St. Charles,3700 Elm St,38.82050388,-90.51471415,CIRCLE K
+loc_zz8ezprw,Elm Street Wine & Spirit,MO,Saint Charles,2303 Elm St,38.79454182,-90.49920471,ELM STREET WINE & SPIRIT
+loc_pqprqm5k,Circle K #4701642,MO,St. Charles,2702 Droste Rd,38.79321636,-90.51622148,CIRCLE K
+loc_exn8xygv,Circle K #4701614,MO,St. Louis,3294 Telegraph Rd,38.49662100,-90.30002700,CIRCLE K
+loc_7gxq58rq,Gas mart 22,MO,St. Louis,6901 Hampton Ave ,38.57383190,-90.29515694,GAS MART
+loc_2m6zmq79,Circle K #4701610,MO,St. Louis,5590 Telegraph Rd,38.47306600,-90.30430822,CIRCLE K
+loc_xpkrpqm6,Circle K #4701630,MO,St. Louis,9998 Tesson Ferry Rd,38.53485495,-90.33877028,CIRCLE K
+loc_g2mjej97,Gasmart 29,MO,Webstergroves,7996 big bend blvd,38.59269239,-90.33650470,GASMART
+loc_k6wz76wq,Wheeler Service Station,MO,Saint Louis,7830 Clayton RD. ,38.63734791,-90.33908172,WHEELER SERVICE STATION
+loc_xpxxmmn6,Circle K 4701640,MO,Arnold,504 Jeffco Blvd,38.45239630,-90.36182148,CIRCLE K
+loc_m79955xv,Circle K 4703347,KY,Hopkinsville,3249 Lafayette Rd,36.83860356,-87.50014336,CIRCLE K
+loc_k67e6nxq,Circle K - 4703380,KY,Franklin,601 North Main Street,36.72960178,-86.57814185,CIRCLE K
+loc_wy5xyjpx,Circle K,TN,Clarksville,648 Lafayette Rd,36.57171100,-87.42617000,CIRCLE K
+loc_n9q29gn5,Circle K,TN,Clarksville,523 Dover Rd,36.55259887,-87.41514322,CIRCLE K
+loc_95vnwyny,Keystop Of White House,TN,White House,713 Highway 76,36.46951102,-86.67443598,KEYSTOP OF WHITE HOUSE
+loc_jynn66ee,Circle K 4703326,KY,Irvington,503 W. Us 60,37.80762008,-86.32284074,CIRCLE K
+loc_jynn667e,Circle K 4703696,TN,Gallatin,1221 South Water Ave,36.36459579,-86.43914162,CIRCLE K
+loc_pqpr8xxk,Circle K,TN,Hendersonville,1187 W Main St,36.30852700,-86.66555700,CIRCLE K
+loc_exn9krvv,USA Vape Outlet,TN,Old Hickory,15375 Lebanon Road,36.21683989,-86.58349855,USA VAPE OUTLET
+loc_jynn665e,Circle K 4703942,TN,Hermitage,4711 Andrew Jackson,36.21559336,-86.59714188,CIRCLE K
+loc_m79955vv,Circle K 4703950,TN,Madison,1516 Gallatin Pike South,36.23959375,-86.72314209,CIRCLE K
+loc_2m6wy289,Laverete’s Market,TN,Nashville,1313 51st Avenue North,36.16210158,-86.84922840,LAVERETE’S MARKET
+loc_8y9p5q76,Circle K,TN,Nashville,1191 Murfreesboro Pike,36.12175790,-86.70491314,CIRCLE K
+loc_qzwry9qy,Circle K,TN,Nashville,198 Haywood Ln,36.06968201,-86.69391666,CIRCLE K
+loc_2m887769,Circle K 4703935,TN,Nashville,5040 Nolensville Rd.,36.05959080,-86.71614208,CIRCLE K
+loc_zz8enx5w,Mk Vending,TN,Nashville,355 Barrywood Dr,36.06703631,-86.75064847,MK VENDING
+loc_vmgewr8m,Circle K,TN,Nashville,629 Old Hickory Blvd,36.10959162,-86.92314242,CIRCLE K
+loc_yzkezx7v,Circle K,TN,Bellevue,7725 Highway 70 S,36.07951724,-86.96561386,CIRCLE K
+loc_8yrrwwj6,Circle K 4703907,TN,Franklin,1100 Hillsboro Road,35.94658895,-86.88014235,CIRCLE K
+loc_wykvjpjx,Patriot Express Mart,TN,Paris,1330 E. Wood Street,36.30959489,-88.29614466,PATRIOT EXPRESS MART
+loc_m7vz7erv,Circle K,TN,Fairview,7002 City Center Way,35.97558942,-87.12914275,CIRCLE K
+loc_rknrkw7q,Ozark Liquor & Tobacco,MO,Fredericktown,100 Kingsbury Boulevard,37.55869100,-90.30921700,OZARK LIQUOR & TOBACCO
+loc_2m887789,Circle K 4701683,MO,Bonne Terre,1015 Highway K,37.92142200,-90.53681300,CIRCLE K
+loc_exvvggjv,Circle K 4701632,MO,Herculaneum,1199 Scenic Dr,38.25578800,-90.40048400,CIRCLE K
+loc_95vn5ryy,Circle K #4701601,MO,Imperial,1060 Main St,38.36914542,-90.37957499,CIRCLE K
+loc_zzjjmmmw,Circle K 4701600,MO,Hillsboro,10201 Business 21,38.24887000,-90.55786000,CIRCLE K
+loc_jynn669e,Circle K 4701634,MO,Arnold,2001 Richardson Rd,38.41795800,-90.39031000,CIRCLE K
+loc_k67ez8kq,Circle K,TN,Jackson,3162 N Highland Ave,35.69658485,-88.82914554,CIRCLE K
+loc_wy88rr8x,Circle K 4701677,MO,Sullivan,408 S. Highway 185,38.22281400,-91.14912800,CIRCLE K
+loc_xpkrpxe6,Circle K #4701602,MO,Cedar Hill,8401 Industrial Dr,38.35525400,-90.65362000,CIRCLE K
+loc_zz8ezp9w,Circle K #4701684,MO,Wentzville,2200 Granville Drive,38.85338400,-90.87181400,CIRCLE K
+loc_qzwrzmyy,Circle K #4701652,MO,Lake Saint Louis,1001 Lk St Louis Blvd,38.80298636,-90.76913149,CIRCLE K
+loc_xpkrpq96,Circle K #4701643,MO,O'fallon,602 N Main St,38.81723000,-90.69920400,CIRCLE K
+loc_m7vz7xjv,Circle K #4701637,MO,O'fallon,2035 Highway K,38.78061900,-90.70067800,CIRCLE K
+loc_wy5xyvrx,Circle K #4701644,MO,St. Charles,1750 O'fallon Rd,38.73454400,-90.68909400,CIRCLE K
+loc_7g7ygrzq,Circle K #4701682,MO,Cottleville,4524 Mid Rivers Mall Dr.,38.76347635,-90.63423148,CIRCLE K
+loc_rknrkz5q,Circle K #4701639,MO,St. Peters,6105 Mexico Rd,38.78988636,-90.60642148,CIRCLE K
+loc_yzkezymv,Circle K #4701641,MO,St. Charles,1525 Caulks Hill Rd,38.74373700,-90.58125310,CIRCLE K
+loc_k67e62xq,Circle K #4701647,MO,Chesterfield,14804 Clayton Rd,38.61729400,-90.53731200,CIRCLE K
+loc_g2yy5567,Circle K 4701635,MO,Maryland Heights,2090 Craig Rd,38.69711634,-90.44168148,CIRCLE K
+loc_k67e6m5q,Circle K #4701657,MO,St. Louis,13655 Manchester Rd,38.59667600,-90.47737900,CIRCLE K
+loc_g2ex2yr7,Sav On Liquor + Wine #8,MO,Ballwin,1142 Meramec Station Rd Unit 4,38.57149324,-90.49840538,SAV ON LIQUOR + WINE
+loc_95xx22xy,Circle K 4701649,MO,Des Peres,12804 Manchester Road,38.60115632,-90.45413148,CIRCLE K
+loc_exn8xy8v,One Stop Bp,MO,Saint Louis,10901 Manchester Rd,38.60001900,-90.40954700,ONE STOP BP
+loc_7grrppwq,Circle K 4701612,MO,Sunset Hills,1435 S Kirkwood Rd,38.55805632,-90.40770148,CIRCLE K
+loc_576v7wqn,Circle K #4701623,MO,St. Louis,9931 Watson Rd #R,38.55639372,-90.39508893,CIRCLE K
+loc_m7vz79ev,Circle K #4701627,MO,Fenton,105 Delores Dr,38.49803400,-90.46750500,CIRCLE K
+loc_576v72gn,Circle K #4701603,MO,Fenton,2285 S Old Highway 141,38.46989600,-90.43136300,CIRCLE K
+loc_m7vz7x5v,Circle K #4701625,MO,St. Louis,5253 Mattis Rd,38.51009611,-90.37383613,CIRCLE K
+loc_pqyy55yk,Circle K 4701676,MO,Arnold,2046 Key West Drive,38.44048385,-90.38589609,CIRCLE K
+loc_m7nxkexv,Smoke Bros,MO,Lees summit,1620 se blue parkway,38.90388700,-94.34454200,SMOKE BROS
+loc_qzw9nqxy,Greenhouse Glass,MO,Kansas City,206 NE Barry Rd,39.24682800,-94.57847400,GREENHOUSE GLASS
+loc_g2expzg7,The Southern Chef 4,AR,Brookland,801 North Holman Street,35.91003900,-90.57782500,THE SOUTHERN CHEF
+loc_wy5xyv7x,Jo Ji's Quick Stop,MO,Nixa,1202 N. Main,37.06145892,-93.29401979,JO JI'S QUICK STOP
+loc_qzwrzm9y,Downtown Liquor & More,MO,Granby,224 W Valley St,36.91908605,-94.25609154,DOWNTOWN LIQUOR & MORE
+loc_pqkmv2gk,Former Spectrum Plus,AR,Fayetteville,2332 N College Ave.,36.09362591,-94.15267154,FORMER SPECTRUM PLUS
+loc_7g7ygjnq,Paola Tobacco & Vape,KS,Paola,301 Angela St,38.57280600,-94.85877400,PAOLA TOBACCO & VAPE
+loc_exn8xzyv,Puff City Smoke And Gifts,KS,Olathe,2135 E 151st St,38.85366600,-94.78013900,PUFF CITY SMOKE AND GIFTS
+loc_696v2xx5,Vape House,KS,Overland Park,12671 Antioch Rd,38.89889637,-94.68573155,VAPE HOUSE
+loc_zzrpkmqw,Super Mart,OK,Tahlequah,1205 E 1st St,35.90454700,-94.98730000,SUPER MART
+loc_956r725y,Sunny's Kwik Stop #2,OK,Owasso,11700 E 86th St N,36.27806100,-95.84317300,SUNNY'S KWIK STOP
+loc_2m52ng59,South Yale Smoke Shop,OK,TULSA,10940 s yale ave,36.00396205,-95.92299363,SOUTH YALE SMOKE SHOP
+loc_xpkrp766,Baba Jee 1,OK,Muskogee,1304 North York Street,35.75776500,-95.33994100,BABA JEE
+loc_956r72ky,Cowboy Corner,OK,Stillwater,524 S Duck,36.11647978,-97.06278445,COWBOY CORNER
+loc_qzgm625y,Cowboy Corner,OK,Stillwater,1204 S Main,36.10898570,-97.05864961,COWBOY CORNER
+loc_xpzqe8p6,Arbor Liquor,CO,Littleton,4550 S Kipling St,39.63401180,-105.10978412,ARBOR LIQUOR
+loc_zzrpgxnw,Harlan C-Store,CO,Lakewood,6000 W 1st Ave,39.71820651,-105.06314172,HARLAN C-STORE
+loc_g2expke7,Dsh Gas Food,CO,Wheat Ridge,5795 W 29th Ave,39.75880100,-105.05977400,DSH GAS FOOD
+loc_exzy566v,Terrible Herbst #381,NV,North Las Vegas,439 E Dorrell Lane,36.28573176,-115.13661539,TERRIBLE HERBST
+loc_n98mgzz5,Terrible Herbst #237,NV,North Las Vegas,2836 W. Ann Rd.,36.26170443,-115.17932540,TERRIBLE HERBST
+loc_8yze65y6,Terribles,NV,N Las Vegas,5685 Losee Rd,36.26357407,-115.11706304,TERRIBLES
+loc_69gnmee5,Terrible Herbst #439,NV,North Las Vegas,2816 West Craig Road,36.23965300,-115.17936500,TERRIBLE HERBST
+loc_956r7wwy,Terribles,NV,N Las Vegas,4280 E Tropical Pkwy,36.26940144,-115.08323223,TERRIBLES
+loc_xpzq5226,Terrible Herbst #280,NV,North Las Vegas,335 W. Craig Road,36.23913594,-115.14434189,TERRIBLE HERBST
+loc_yz2yx88v,Terrible Herbst #204,NV,North Las Vegas,1412 W. Craig Rd.,36.23984983,-115.12477822,TERRIBLE HERBST
+loc_wykvjnnx,Terrible Herbst #215,NV,North Las Vegas,1220 E. Lake Mead,36.19609600,-115.12559900,TERRIBLE HERBST
+loc_pqkmz88k,Terrible Herbst #209,NV,North Las Vegas,1003 E. Lake Mead Blvd.,36.19527593,-115.12843189,TERRIBLE HERBST
+loc_wykvjnmx,Terribles,NV,Las Vegas,1600 N Mlk Blvd,36.18884700,-115.16009600,TERRIBLES
+loc_exzy5xev,Terribles,NV,Henderson,2605 St Rose Pkwy,36.01520100,-115.10197700,TERRIBLES
+loc_wy6wnk8x,Sunny Hills Exotics ,NV,Henderson,11115 S Eastern Ave ,35.99018518,-115.10150810,SUNNY HILLS EXOTICS
+loc_pqpr79xk,41 Pit Stop,CA,Madera,224 Tesoro Viejo Blvd,36.96656010,-119.79321090,41 PIT STOP
+loc_95vny76y,Visalia Valero,CA,Visalia,8847 Avenue 280 Ste A,36.29808100,-119.25716600,VISALIA VALERO
+loc_7gj2mz6q,Clays Liquor,CA,Salinas,634 E Laurel Dr,36.69629600,-121.63976700,CLAYS LIQUOR
+loc_m7vzgkgv,Twin Pines Smoke Shop,CA,Middletown,22223 S State Highway 29,38.73013677,-122.62195585,TWIN PINES SMOKE SHOP
+loc_qzwrzj8y,Parkdale Food Mart,NC,Grantsboro,6814 Hwy 55 East,35.13232100,-76.91015500,PARKDALE FOOD MART
+loc_n98mgkn5,Magic Humidor Tob Vape,NC,New Bern,3323 Dr M L King Blvd,35.09862024,-77.09468589,MAGIC HUMIDOR TOB VAPE
+loc_vmgr78mm,Supreme Smoke,NC,Jacksonville,93 Western Boulevard Suite A,34.74407400,-77.37975400,SUPREME SMOKE
+loc_k6789rkq,Happy Smoke Tobacco,NC,Jacksonville,331 Western Boulevard Suite H,34.76510200,-77.38389600,HAPPY SMOKE TOBACCO
+loc_wykvjmxx,Mr Tobacco,NC,Jacksonville,4200 Western Blvd,34.80070600,-77.41478300,MR TOBACCO
+loc_qzw9nqzy,Tobacco City,NC,Jacksonville,521 Yopp Road Suite 106,34.75188400,-77.46230300,TOBACCO CITY
+loc_rknv2yxq,Maxx Tobacco And Vape,NC,Jacksonville,3431 Richlands Highway,34.76226000,-77.48681500,MAXX TOBACCO AND VAPE
+loc_g28wkqx7,Smoke City & Vapor,NC,Jacksonville,5527 Richlands Hwy,34.82663200,-77.52487500,SMOKE CITY & VAPOR
+loc_m7v6qrgv,Dempsey's Kwik Mart,NC,Jacksonville,1693 Catherine Lake Road,34.81937400,-77.53006300,DEMPSEY'S KWIK MART
+loc_k6789r6q,A & B Tobacco,NC,Wilmington,7419 Market Street Suite B,34.27864300,-77.81387900,A & B TOBACCO
+loc_95vpgzwy,K Tobacco and Vape,NC,Wilmington,6756 Gordon Road,34.26387137,-77.83240938,K TOBACCO AND VAPE
+loc_696v2595,Buy Quick,NC,Wilmington,4601 Gordon Road,34.27709300,-77.86595000,BUY QUICK
+loc_xpk8vjp6,Tiger Mart 8,NC,Warsaw,2675 Nc 24,34.99302573,-78.13670128,TIGER MART
+loc_7gj2zqkq,Wrightsville Country Store,NC,Wilmington,2401 Wrightsville Ave,34.22691170,-77.91545888,WRIGHTSVILLE COUNTRY STORE
+loc_qzw9nqyy,Kwik Stop Market and Smoke,NC,Wilmington,6306 Carolina Beach Road,34.11092800,-77.90088700,KWIK STOP MARKET AND SMOKE
+loc_g2eqmr97,Village Supermarket,NC,Wilmington,26 South Second Street,34.23442700,-77.94766100,VILLAGE SUPERMARKET
+loc_yz2yxrjv,Turtle Market,SC,North Myrtle Beach,3901 Highway 17 S,33.80205679,-78.72826047,TURTLE MARKET
+loc_qzgm6mky,Kite Surfing BP,SC,turbeville,7800 Myrtle Beach Hwy,33.89992788,-80.09002826,KITE SURFING BP
+loc_7g7ygk7q,Global Market #2,SC,Florence,2631 W Palmetto St Unit A,34.17846500,-79.82763600,GLOBAL MARKET
+loc_xpzq5xq6,Refuel,SC,Florence,6515 E. Palmetto St.,34.20111900,-79.59417100,REFUEL
+loc_rkez7veq,Refuel,NC,Hope Mills,6049 Camden Rd.,34.97897900,-78.97895100,REFUEL
+loc_g2eqmr27,Sanford BP LLC,NC,Sanford,1141 North Horner Boulevard,35.49642101,-79.19710473,SANFORD BP LLC
+loc_8ykqzp56,Angier Tobacco Shop “Up N Smoke”,NC,ANGIER ,1363 N Raleigh st,35.52652159,-78.74485665,ANGIER TOBACCO SHOP “UP N SMOKE”
+loc_wy5m9egx,Archer Lodge Express,NC,Clayton,13726 Buffalo Road,35.69097516,-78.37169783,ARCHER LODGE EXPRESS
+loc_2m6wy2m9,D T Mini Mart,NC,Raleigh,5115 Western Boulevard,35.78644796,-78.71099710,D T MINI MART
+loc_95vn5eey,2030 Smoke Shop,NC,Charlotte,7520 S Tryon St Ste 17,35.15038100,-80.92498000,2030 SMOKE SHOP
+loc_zzrpkxpw,Cigarettes & More 2,NC,Monroe,3816 Sardis Church Rd Ste 102,35.06320743,-80.63382072,CIGARETTES & MORE
+loc_576v7gzn,Circle K # 2721509,SC,Spartanburg,2050 South Pine St.,34.93342694,-81.89356128,CIRCLE K
+loc_7g7ygz6q,Airport Smokers LLC,SC,West Columbia,3307 Platt Springs Rd,33.95467000,-81.11807500,AIRPORT SMOKERS LLC
+loc_g28wkyr7,Refuel,SC,Mt. Pleasant,3050 Iron Clad Alley,32.86403600,-79.78657300,REFUEL
+loc_pqkmzmqk,Refuel,SC,Summerville,2520 N. Main Street,33.05409105,-80.10125245,REFUEL
+loc_yz2yxy5v,CIRCLE K #2723871 (refuel),SC,Summerville,1571 North Main Street,33.03951900,-80.13913900,CIRCLE K
+loc_k6nmp2pq,JP Ridgeland SC,SC,Ridgeland,"8548 Grahamville Rd, Unit 101",32.47627300,-80.96882500,JP RIDGELAND SC
+loc_yzmeg6vv,Shell,GA,Alpharetta,1510 Mcfarland pkwy,34.11031004,-84.22103630,SHELL
+loc_jy52ym7e,Lit Up Tobacco & More,SC,Easley,1212 E Main St,34.83142700,-82.58262600,LIT UP TOBACCO & MORE
+loc_wy5xypqx,Spinx #344,NC,Hendersonville,6024 Asheville Hwy,35.40352800,-82.50944400,SPINX
+loc_pqpk9zvk,Weigel's 1092,TN,Alcoa,1150 Hunters Crossing Drive,35.76521100,-83.99117000,WEIGEL'S
+loc_rknrgveq,Ians Market 120,TN,Knoxville,1180 Keowee Ave,35.93379684,-83.96265968,IANS MARKET
+loc_xpkrpem6,Amoco,SC,Anderson,409 E Greenville St,34.51205607,-82.64857040,AMOCO
+loc_yzkezz2v,Country Boy Business,GA,Demorest,2476 Cannon Bridge Rd,34.56205516,-83.57710752,COUNTRY BOY BUSINESS
+loc_exn8xx9v,Duncan Market #60,GA,Cleveland,60 Tesnatee Gap Valley Rd,34.59128600,-83.78237000,DUNCAN MARKET
+loc_956r8wny,JP Lexington Road,GA,Athens,1590 Lexington Rd,33.94607556,-83.35157137,JP LEXINGTON ROAD
+loc_qzwrzxjy,On The Way,GA,Athens,1097 Baxter St,33.94583556,-83.40222137,ON THE WAY
+loc_wy5xyjvx,Circle K,TN,Chattanooga,9652 E Brainerd Rd,34.99938800,-85.09551500,CIRCLE K
+loc_7gj2znkq,Harry's Tobacco,TN,Ooltewah,9409 Apison Pike Ste 107,35.06091798,-85.06983886,HARRY'S TOBACCO
+loc_xpkr2856,Circle K,TN,Ooltewah,5020 Little Debbie Pkwy,35.06518721,-85.07297556,CIRCLE K
+loc_k6nmpmyq,tobacco and beverage mart,TN,Chattanooga,8126 E BRAINERD RD suite 104,35.00336200,-85.14895200,TOBACCO AND BEVERAGE MART
+loc_qzpp22jy,Circle K 4703609,TN,Harrison,6239 Highway 58,35.12357546,-85.12571395,CIRCLE K
+loc_yzkezxqv,Circle K,TN,Cleveland,2300 Spring Place Rd SE,35.12757918,-84.85059883,CIRCLE K
+loc_pqprqzmk,Circle K,TN,Chattanooga,4900 Brainerd Rd,35.01222800,-85.22788900,CIRCLE K
+loc_7g7ygzeq,Circle K,TN,Cleveland,1700 Harrison Pike,35.16857620,-84.89513909,CIRCLE K
+loc_exvvggev,Circle K 4703626,TN,Sweetwater,1157 Highway 68,35.58658305,-84.46713839,CIRCLE K
+loc_n9q29gy5,Former Harry's,TN,Cleveland,150 Mouse Creek Rd NW,35.20036419,-84.85196926,FORMER HARRY'S
+loc_g2yy5577,Circle K 4703630,TN,Cleveland,3480 Keith St Nw,35.19164700,-84.86260900,CIRCLE K
+loc_7g7y5qqq,Alger's,TN,Harrison,11210 Birchwood Pk,35.25229177,-85.06799060,ALGER'S
+loc_7g7y5v5q,Circle K,TN,Soddy Daisy,11280 Dayton Pike,35.28355781,-85.15413952,CIRCLE K
+loc_95xx22ey,Circle K 4703605,TN,Dunlap,17330 Rankin Ave,35.39257987,-85.37513988,CIRCLE K
+loc_8y9p5gy6,Circle K,TN,Soddy Daisy,109 Sequoyah Rd,35.25301377,-85.18118262,CIRCLE K
+loc_rknrgxkq,Circle K,TN,Soddy Daisy,8640 Dayton Pike,35.22357710,-85.21813962,CIRCLE K
+loc_pqyy55ek,Circle K 4703611,TN,Hixson,6917 Middle Valley Rd,35.17333900,-85.20619600,CIRCLE K
+loc_zzjjmmyw,Circle K 4703715,TN,Manchester,2278 Hillsboro Blvd,35.45858095,-86.05514099,CIRCLE K
+loc_m79955qv,Circle K 4703711,TN,Manchester,1200 Mcarthur St,35.46658108,-86.08714105,CIRCLE K
+loc_8y9p5qq6,Circle K,TN,Hixson,6224 Hixson Pike,35.15365760,-85.19913959,CIRCLE K
+loc_exn8x5yv,Circle K,TN,Chattanooga,712 Signal Mountain Rd,35.09954575,-85.32800140,CIRCLE K
+loc_n9q29gm5,Circle K,TN,Chattanooga,2514 Amnicola Hwy,35.07272300,-85.26826900,CIRCLE K
+loc_k62255yq,Circle K 4703646,TN,Hixson,1005 Hixson Pike,35.06772601,-85.28961027,CIRCLE K
+loc_n9vv55n5,Circle K 4703616,TN,Jasper,4919 Main St,35.07399900,-85.61683100,CIRCLE K
+loc_jy52wzwe,Raceway #7020,TN,South Pittsburg,730 E 12th St,34.99622700,-85.70361300,RACEWAY
+loc_m7vz7gvv,3010 Tm LLC,GA,Ball Ground,3010 Ballground Hwy Bp,34.34073600,-84.38101900,3010 TM LLC
+loc_zzrpgn8w,JP Cartersville,GA,Cartersville,2290 Us-411,34.24030600,-84.77482400,JP CARTERSVILLE
+loc_8y9pyg76,Kamran And Zeeshan Llc/Chevron,GA,Calhoun,1402 Us 41,34.47024500,-84.93402200,KAMRAN AND ZEESHAN LLC/CHEVRON
+loc_zz8eznzw,Milton Chevron,GA,Roswell,13625 Arnold Mill Road,34.11398400,-84.38531600,MILTON CHEVRON
+loc_576v77en,Chevron/Kashinath LLC,GA,Dallas,251 E Memorial Dr,33.92650100,-84.83186700,CHEVRON/KASHINATH LLC
+loc_xpkrpg56,Pranav/Jk Old Country Store,GA,Chickamauga,5661 W Highway 136,34.79432200,-85.33610300,PRANAV/JK OLD COUNTRY STORE
+loc_8yvz6kq6,Circle K,AL,Gadsden,1205 W. Meighan Blvd,34.02216700,-86.02170400,CIRCLE K
+loc_2m98wpq9,Don's Maverix,AL,Boaz,299 US HWY 431,34.19128496,-86.14804757,DON'S MAVERIX
+loc_qz8g65xy,Circle K,AL,Gadsden,1747 Rainbow Drive,33.97937900,-86.00826200,CIRCLE K
+loc_vm6z2v5m,Circle K,AL,Gadsden,100 Taylor Drive,33.99784557,-86.09132141,CIRCLE K
+loc_m7vz77mv,Food Mart - Macon,GA,Macon,1436 Forsyth St,32.83780729,-83.64392452,FOOD MART - MACON
+loc_2m6zmm89,Extramile #8066,GA,Greensboro,2204 S Main St,33.55055975,-83.20058216,EXTRAMILE
+loc_8y9qj7k6,Happy Foods,GA,Bonaire,3001 Moody Road,32.55409700,-83.62525700,HAPPY FOODS
+loc_m7nxkjqv,JP Covington,GA,Social Circle,387 Highway 11 North,33.66060182,-83.71566562,JP COVINGTON
+loc_n9q29975,Extramile #8046,GA,Monroe,1865 Highway 138,33.77903800,-83.77665200,EXTRAMILE
+loc_956r8m6y,Jp Eastlake,GA,Mcdonough,2062 Highway 155 N,33.50663336,-84.14111273,JP EASTLAKE
+loc_exn8xxmv,As King Tobacco & Vape LLC / -,GA,Mcdonough,1132 Ga 20,33.46991900,-84.11638200,AS KING TOBACCO & VAPE LLC /
+loc_k6nmxzxq,Ace Forsyth #17598,GA,Forsyth,171 North Lee Street,33.03892894,-83.93829928,ACE FORSYTH
+loc_xpzqe256,Jp Griffin,GA,Griffin,301 Wilson Rd,33.23260800,-84.23060500,JP GRIFFIN
+loc_vmgemmpm,Ram Lalla LLC 76,GA,Fort Valley,100 Ga 49 Connector 76 Hra 7549,32.65213300,-83.75596300,RAM LALLA LLC
+loc_pqkm9jqk,Jp Lagrange,GA,Lagrange,1740 Lafayette Pkwy,33.04018541,-84.96513139,JP LAGRANGE
+loc_n9r8gek5,Circle K,AL,Valley,2905 20th Avenue,32.84449538,-85.18177140,CIRCLE K
+loc_zz8e7v7w,Circle K,AL,Valley,603 Us Highway 29,32.80435400,-85.18012000,CIRCLE K
+loc_2mk5pew9,Circle K,AL,Valley,588 Fob James Drive,32.81766600,-85.20833100,CIRCLE K
+loc_pqkmvgek,Circle K,AL,Lanett,2837 S Phillips Rd,32.83655524,-85.23104414,CIRCLE K
+loc_wy6kjqmx,Circle K,AL,Lafayette,57 N. Lafayette St.,32.90111338,-85.40145427,CIRCLE K
+loc_zz6rk6kw,Circle K,AL,Opelika,1200 Columbus Pkwy.,32.64408300,-85.34885900,CIRCLE K
+loc_69gn58m5,2706690,AL,Opelika,1200 Columbus Pkwy.,32.64408300,-85.34885900,
+loc_956rzk7y,Circle K,AL,Opelika,511 2nd Ave,32.65186535,-85.37837140,CIRCLE K
+loc_7gj2k5rq,JP Dunwoody,GA,Brookhaven,3500 Ashford Dunwoody Rd NE,33.89391600,-84.32887300,JP DUNWOODY
+loc_2m6zmme9,1048 Mega Mart LLC,GA,Marietta,1048 Franklin Gtwy SE,33.92964179,-84.49549067,1048 MEGA MART LLC
+loc_8y9pygv6,Marutinandan8 LLC Hra 820,GA,Bremen,644 Waddell St,33.72346300,-85.16500000,MARUTINANDAN8 LLC HRA
+loc_57kjg59n,Circle K,AL,Lineville,88810 Hwy 9 North,33.31046700,-85.75352900,CIRCLE K
+loc_95q67kyy,Circle K,AL,Oxford,1601 Hwy 21 S,33.60244493,-85.83329495,CIRCLE K
+loc_g2n8kvq7,Circle K,AL,Ashland,83162 Hwy 9,33.27360001,-85.83610004,CIRCLE K
+loc_697gm8v5,Circle K,AL,Anniston,1443 Lenlock Lane,33.71644270,-85.85668204,CIRCLE K
+loc_956rzq6y,Mapco Express #5124,AL,Alexandria,7640 Us Highway 431,33.78184148,-85.89610554,MAPCO
+loc_7gj2m9jq,Mapco Express #5117,AL,Alexandria,7665 Us Highway 431,33.78260300,-85.89737900,MAPCO
+loc_k6gnpw8q,Circle K,AL,Ohatchee,7876 Alabama Hwy 77,33.78136537,-86.03758568,CIRCLE K
+loc_vmz98xkm,Circle K,AL,Talladega,67420 Al Highway 77,33.47605433,-86.11934432,CIRCLE K
+loc_2m5q2jz9,Mapco Express #5176,AL,Sylacauga,1312 Talladega Hwy,33.18433800,-86.24308100,MAPCO
+loc_qz8g659y,Circle K,AL,Sylacauga,42675 Us Hwy 280,33.15793515,-86.27096055,CIRCLE K
+loc_69gn5775,Kangaroo Express,AL,Childersburg,32344 Us Highway 280,33.28122265,-86.36111558,KANGAROO EXPRESS
+loc_k6gnpgpq,Circle K,AL,Phenix City,1800 Stadium Road,32.49848072,-85.01676201,CIRCLE K
+loc_8yzex7y6,2706721,AL,Phenix City,1603 Auburn Rd,32.47537400,-85.03894300,
+loc_2m6zmmx9,Loc Stop,GA,Dawson,735 Forrester Dr SE,31.76188500,-84.43930700,LOC STOP
+loc_xpzqj6m6,Mapco Express #7513,AL,Auburn,2385 Moores Mill Rd,32.58505800,-85.43815300,MAPCO
+loc_wykve6rx,Circle K,AL,Auburn,804 E Glenn Ave,32.60855300,-85.46442900,CIRCLE K
+loc_exzyrpjv,2706703,AL,Auburn,600 Shug Jordan Pkwy.,32.61476389,-85.50791147,
+loc_95q67kpy,Circle K,AL,Auburn,2393 E University Dr,32.62807500,-85.46111600,CIRCLE K
+loc_m7mnemev,Circle K,AL,Auburn,2884 E. University Dr.,32.63727535,-85.47931140,CIRCLE K
+loc_vm6z2vrm,Circle K,AL,Opelika,3902 Pepperell Pkwy,32.63032596,-85.43748858,CIRCLE K
+loc_yz62xpqv,Circle K,AL,Montgomery (Waugh),12654 Hwy 80,32.36669400,-86.05174400,CIRCLE K
+loc_g28wrvr7,2709071,AL,Montgomery (Waugh),12654 Hwy 80,32.36669400,-86.05174400,
+loc_rkezym6q,Circle K,AL,Montgomery,7891 Vaughn Rd,32.33873916,-86.17971966,CIRCLE K
+loc_n98m7e75,2709332,AL,Montgomery,800 N Eastern Blvd,32.36552744,-86.21222883,
+loc_expz57kv,Circle K,AL,Montgomery,1220 Perry Hill Rd,32.36132530,-86.24483141,CIRCLE K
+loc_956rzkky,Circle K,AL,Montgomery,3620 Wetumpka Hwy,32.44621000,-86.21293300,CIRCLE K
+loc_yz2ygppv,Circle K #2709313,AL,Montgomery,3930 Atlanta Hwy,32.38231100,-86.24553200,CIRCLE K
+loc_vm6z2v7m,Circle K,AL,Montgomery,1024 Ann Street,32.36894692,-86.27107661,CIRCLE K
+loc_qz8g65yy,Circle K,AL,Jasper,613 Hwy. 78 E,33.84764900,-87.26864200,CIRCLE K
+loc_rknrgxvq,Mill Street Discount Tobacco,TN,Pulaski,942 Mill St,35.18865100,-87.04822300,MILL STREET DISCOUNT TOBACCO
+loc_rkww55pq,Circle K 2704393,AL,Athens,271 Us Hwy 31 N,34.80606570,-86.95105142,CIRCLE K
+loc_jy52wzge,Blanche Grocery & Deli,TN,Taft,1627 Ardmore Hwy,35.03870700,-86.75437900,BLANCHE GROCERY & DELI
+loc_5722qqjn,Circle K 2709325,AL,Harvest,1006 Harvest Road,34.85925500,-86.74848700,CIRCLE K
+loc_yzrrmmmv,Circle K 2723677,AL,Huntsville,6278 University Drive,34.74587474,-86.68311460,CIRCLE K
+loc_g2yy5587,Circle K 2709319,AL,Gurley,6016 Hwy 72 East,34.74320000,-86.67326200,CIRCLE K
+loc_n9q2xe85,Mapco #5210,AL,Gurley,6016 Hwy 72 East,34.74320000,-86.67326200,MAPCO
+loc_jy5k7rne,Local Market & Cafe,TN,Tullahoma,735 Clement Drive,35.34953600,-86.21850700,LOCAL MARKET & CAFE
+loc_576ve95n,Circle K,TN,Murfreesboro,2610 S Church St,35.79952000,-86.39930900,CIRCLE K
+loc_xpxxmmv6,Circle K 4703712,TN,Murfreesboro,2493 South Church Street,35.80634700,-86.39702800,CIRCLE K
+loc_k6gjze5q,Gulf,TN,Murfreesboro,2927 Old Fort Pkwy,35.84411425,-86.45017629,GULF
+loc_696q9mq5,Circle K,TN,Arrington,8003 Horton Hwy,35.85458743,-86.65914198,CIRCLE K
+loc_2m6zrwe9,Circle K,TN,Murfreesboro,2010 NW Broad St,35.87751800,-86.42471100,CIRCLE K
+loc_yzkezxjv,Circle K,TN,Franklin,1501 New Highway 96 W,35.92945600,-86.89938600,CIRCLE K
+loc_exvvggzv,Circle K 2709310,AL,Huntsville,2209 Winchester Road NE,34.81850570,-86.49200142,CIRCLE K
+loc_95xx226y,Circle K 2709065,AL,Owens Crossroads,8947 Hwy 431 S,34.58624477,-86.45069655,CIRCLE K
+loc_jy52zp6e,Circle K Store 2709328,AL,Huntsville,11821 Memorial Pkwy SE,34.61543039,-86.56700426,CIRCLE K
+loc_wy88rrrx,Circle K 2723734,AL,Huntsville,11040 Memorial Pkwy Sw,34.62952567,-86.56764142,CIRCLE K
+loc_rknrxm6q,Mapco #5204,AL,Owens Cross Roads,6670 Highway 431 S,34.65882900,-86.48369100,MAPCO
+loc_g28wrrk7,Bailey Cove Chevron,AL,Huntsville,7525 Bailey Cove Road SE,34.66971807,-86.53908005,BAILEY COVE CHEVRON
+loc_vmge5vzm,Legend Mini Mart Cbd & Vape,AL,Guntersville,12976 Us Highway 431,34.30847759,-86.29696186,LEGEND MINI MART CBD & VAPE
+loc_vmge5vpm,Circle K 2709300,AL,Huntsville,1582 Hwy 72 E,34.77350958,-86.53689501,CIRCLE K
+loc_2m887759,Circle K 2709305,AL,Decatur,1126 6th Ave SE,34.59082643,-86.98020894,CIRCLE K
+loc_wy88rrkx,Circle K 2709302,AL,Decatur,2400 Beltline Rd,34.59147567,-87.02905143,CIRCLE K
+loc_pqpr7g2k,Mapco Express #7543,AL,Priceville,3227 Point Mallard Pkwy SE,34.53694566,-86.91178142,MAPCO
+loc_qzpp222y,Circle K 2723670,AL,Decatur,2317 Hwy 31 S/I-65 Exit 334,34.56680720,-86.97340262,CIRCLE K
+loc_57jw8kmn,Circle K - 2704889,AL,Cullman,6001 Al Hwy 157,34.20649300,-86.87532100,CIRCLE K
+loc_pqkmv6rk,Ali's Corporation,AL,Arley,35100 Us Hwy 278,34.17228200,-87.11473400,ALI'S CORPORATION
+loc_8y9pg7g6,High Tide Valero #7,AL,Warrior,4739 Skyline Drive,33.84847568,-86.82973383,HIGH TIDE VALERO
+loc_yzkezypv,Waypoint 72 LLC,MS,Holly Springs,4957 Hwy 72,34.94659300,-89.32085000,WAYPOINT 72 LLC
+loc_qzpp22gy,Circle K 2709078,MS,Holly Springs,1246 Hwy 7 N,34.79798200,-89.44595400,CIRCLE K
+loc_vmjjkkzm,Circle K 2709076,MS,Holly Springs,621 Hwy 7 S,34.75172200,-89.45156200,CIRCLE K
+loc_qzwry96y,Dragon Tobacco And Vape,TN,Oakland,200 Chickasaw Ridge Dr Ste 22,35.22897536,-89.52359178,DRAGON TOBACCO AND VAPE
+loc_rkww552q,Circle K 4703901,TN,Piperton,1220 Highway 57,35.04757421,-89.62214684,CIRCLE K
+loc_rknrgvxq,Elite Vapor,TN,Jackson,1660 S Highland Ave Ste A,35.56628100,-88.81340400,ELITE VAPOR
+loc_2m5qpq99,Abbey Management Inc,TN,Arlington,4930 Airline Rd Ste 101,35.26074100,-89.66273300,ABBEY MANAGEMENT INC
+loc_8yze6ew6,Airline Travel Express,TN,Arlington,4930 Airline Rd,35.26074100,-89.66273300,AIRLINE TRAVEL EXPRESS
+loc_rknrk79q,Brighton 2024,TN,Brighton,34 W Kenwood Ave,35.48408200,-89.74001500,BRIGHTON
+loc_yzke85qv,Circle K,TN,Memphis,7461 Us Highway 64,35.20411300,-89.81420700,CIRCLE K
+loc_vmgem26m,Circle K,TN,Cordova,1755 N Germantown,35.17357629,-89.79314712,CIRCLE K
+loc_vmjjkk7m,Circle K 4703667,TN,Memphis,5075 Stage Rd,35.20665768,-89.89414728,CIRCLE K
+loc_n9q2zky5,Circle K 4703951,TN,Memphis,3333 Thomas St,35.21667800,-90.03098000,CIRCLE K
+loc_7grrppeq,Circle K 4703661,TN,Memphis,2950 Kirby Parkway,35.06757455,-89.84214720,CIRCLE K
+loc_yzrrmmqv,Circle K 4703673,TN,Memphis,585 S Highland St,35.11557534,-89.94614737,CIRCLE K
+loc_95vnwpgy,Circle K,TN,Memphis,1834 Madison Ave,35.13857570,-90.00014746,CIRCLE K
+loc_xpkrpq56,Raptor Express,MS,Olive branch,8961 church rd,34.93304437,-89.83185412,RAPTOR EXPRESS
+loc_qzpp22wy,Circle K 4703918,TN,Memphis,1505 E. Brooks Rd.,35.06057444,-90.01361475,CIRCLE K
+loc_jynn66xe,Circle K 2709318,MS,Oliver Branch,4955 Goodman Road,34.96242256,-89.90250752,CIRCLE K
+loc_576v7wnn,Cairo Express LLC,MS,Ecru,7901 Highway 15 N,34.35972674,-89.03057135,CAIRO EXPRESS LLC
+loc_pqyy555k,Circle K 2723695,MS,Senatobia,510 East Main Street,34.61955800,-89.95245800,CIRCLE K
+loc_xpxxmmz6,Circle K 2709810,MS,Southaven,35 Goodman Rd E,34.96219700,-89.98937400,CIRCLE K
+loc_7grrppjq,Circle K 2707745,MS,Horn Lake,3971 Goodman Road W,34.96199573,-90.05986148,CIRCLE K
+loc_rk6e7mxq,Circle K,AL,Jemison,24819 US Highway 31,32.96104807,-86.74472663,CIRCLE K
+loc_qz8g65zy,Circle K,AL,Alabaster,8233 Highway 119,33.20016900,-86.82734700,CIRCLE K
+loc_697gm8j5,Circle K,AL,Calera,5133 Hwy 31,33.14758243,-86.74905129,CIRCLE K
+loc_pq6kzgqk,Circle K,AL,Helena,1107A Townhouse Road,33.27285300,-86.83050800,CIRCLE K
+loc_zz8e7wew,Helena Shell #17 (4),AL,Helena Al,100 Sarah Ln,33.28329700,-86.85051500,HELENA SHELL
+loc_8yzexk76,2704894,AL,McCalla,6663 Old Tuscaloosa Hwy,33.31733100,-87.03956600,
+loc_wy6kjqnx,Circle K,AL,McCalla,6663 Old Tuscaloosa Hwy,33.31733100,-87.03956600,CIRCLE K
+loc_95q67k5y,Circle K,AL,Pelham,3000 Pelham Parkway,33.29615546,-86.81262142,CIRCLE K
+loc_57kjg5en,Circle K,AL,Bessemer,2921 Morgan Road,33.33648867,-86.91730315,CIRCLE K
+loc_jyjxqpwe,Circle K,AL,Bessemer,2593 Morgan Rd SE,33.34117109,-86.92543509,CIRCLE K
+loc_n9q2xr65,Shop N Go 2 -Columbiana Venture,AL,Columbiana,25 Springs Crossing Pkwy,33.18000000,-86.64305000,SHOP N GO 2 -COLUMBIANA VENTURE
+loc_8y9pgvx6,Grab And Go 2,AL,Clanton,890 Logan Rd,32.81994400,-86.62333200,GRAB AND GO
+loc_pq6kzg7k,Circle K,AL,Moody,2110 Moody Pkwy,33.57039400,-86.51912700,CIRCLE K
+loc_vmge5xrm,Deerfoot Shell,AL,Trusville,7200 Gadsden Hwy,33.63971900,-86.58060400,DEERFOOT SHELL
+loc_vmz98v9m,2723805,AL,Irondale,1816 Crestwood Blvd.,33.53310549,-86.70437142,
+loc_expz57qv,Circle K,AL,Irondale,1816 Crestwood Blvd.,33.53310549,-86.70437142,CIRCLE K
+loc_k67ekwpq,Chalkville Mtn Shell W,AL,Trussville,5965 Chalkville Rd,33.63989500,-86.62338500,CHALKVILLE MTN SHELL W
+loc_57kjg5zn,Circle K,AL,Birmingham,1685 Montclair Road,33.52698169,-86.71817154,CIRCLE K
+loc_exzyrppv,Kangaroo Express,AL,Chelsea,16725 Highway 280,33.34803934,-86.63141537,KANGAROO EXPRESS
+loc_pqkmv6ek,Kangaroo Express,AL,Birmingham,701 Key Dr,33.42742862,-86.70825773,KANGAROO EXPRESS
+loc_g2n8kvp7,Circle K,AL,Birmingham,232 Roebuck Plaza Dr.,33.58895086,-86.70185491,CIRCLE K
+loc_yz62xpwv,Circle K,AL,Pell City,1403 Martin Street N,33.60395600,-86.28274800,CIRCLE K
+loc_k6nmrqeq,2709329,AL,Springville,6158 Main St,33.77177900,-86.47513100,
+loc_2mk5pen9,Circle K,AL,Pinson,6408 Old Springville Rd.,33.69102990,-86.61976599,CIRCLE K
+loc_7g9jzx5q,Circle K,AL,Birmingham,1700 Tallapoosa Street,33.55249100,-86.78340300,CIRCLE K
+loc_2m5q2kv9,Mapco Express 7554,AL,Birmingham,1901 Finley Blvd,33.54184173,-86.82507547,MAPCO
+loc_pq6kzg8k,Circle K,AL,Graysville,1050 South Main St.,33.61644200,-86.96994700,CIRCLE K
+loc_2m6zne99,Industrial Shell- Riskers LLC,AL,Jasper,4729 Industrial Pkwy,33.79784316,-87.23719425,INDUSTRIAL SHELL- RISKERS LLC
+loc_qzgmq8my,Circle K,AL,Birmingham,1200 Bankhead Hwy W,33.53325900,-86.85698100,CIRCLE K
+loc_xpkrg666,Alabama Wholesale,AL,Birmingham,613 Graymont Ave N,33.51133100,-86.82655700,ALABAMA WHOLESALE
+loc_vm6z2vwm,Circle K,AL,Birmingham,1503 11th Ave. South,33.49731400,-86.80360400,CIRCLE K
+loc_8yzexvr6,Circle K,AL,Birmingham,1250 Columbiana Rd,33.45155548,-86.81156142,CIRCLE K
+loc_k6nmrq8q,Shell ( Circle K ),AL,Pelham,630 Cahaba Valley Rd,33.33514546,-86.78197142,SHELL ( CIRCLE K )
+loc_2m5q2jw9,Kangaroo Express,AL,Pelham,715 Cahaba Valley Rd,33.33707500,-86.78141500,KANGAROO EXPRESS
+loc_wykvezmx,Circle K 2707205,AL,Pelham,2101 Pelham Pkwy,33.34166200,-86.79476100,CIRCLE K
+loc_8yvz6kg6,Circle K,AL,Hoover,2157 Valleydale Rd,33.35901700,-86.77115600,CIRCLE K
+loc_xpzqjyx6,2706732,AL,Hoover,2157 Valleydale Rd,33.35901700,-86.77115600,
+loc_k6nmrw2q,2723821,AL,Hoover,2501 John Hawkins Pkwy.,33.35534100,-86.84683100,
+loc_zz6rkwnw,Circle K,AL,Hoover,2501 John Hawkins Pkwy.,33.35554546,-86.84668142,CIRCLE K
+loc_jyjxqpze,Circle K,AL,Birmingham,2677 Valleydale Road,33.38352000,-86.73894300,CIRCLE K
+loc_zzrp5wjw,2723813,AL,Hoover,3640 Lorna Road,33.38211547,-86.79495142,
+loc_yz62xpzv,Circle K,AL,Hoover,3640 Lorna Road,33.38222075,-86.79524539,CIRCLE K
+loc_69gn58k5,2723835,AL,Hoover,2195 Hwy. 150,33.35177663,-86.87371329,
+loc_k6gnpwzq,Circle K,AL,Hoover,2195 Hwy. 150,33.35177663,-86.87371329,CIRCLE K
+loc_expz576v,Circle K,AL,Birmingham,3101 Shannon Oxmoor Rd,33.43040552,-86.84820662,CIRCLE K
+loc_n9r8gez5,Circle K,AL,Bessemer,580 14th St.,33.39134547,-86.94837142,CIRCLE K
+loc_2mk5per9,Circle K,AL,Bessemer,998 Academy Drive,33.36766900,-87.00451700,CIRCLE K
+loc_m7mne27v,Circle K,AL,Tuscaloosa,"4751 Rice Mine Rd, NE Suite A",33.26197400,-87.51523500,CIRCLE K
+loc_n9r8ge95,Circle K,AL,Brookwood,15463 Hwy 216,33.25811800,-87.34018700,CIRCLE K
+loc_k6gnpw6q,Circle K,AL,Tuscaloosa,615 University Blvd.,33.20919881,-87.54462511,CIRCLE K
+loc_wy5xgzmx,Ez Stop,AL,Tuscaloosa,305 15th Street,33.19829679,-87.53903502,EZ STOP
+loc_g2n8kv27,Circle K,AL,Cottondale,"6404 University Blvd, E.",33.18998400,-87.45212700,CIRCLE K
+loc_956rz9xy,Kangaroo Express,AL,Tuscaloosa,2400 Mcfarland Blvd E,33.18723300,-87.52619000,KANGAROO EXPRESS
+loc_2mk5pem9,Circle K,AL,Tuscaloosa,6718 Hwy 69 South,33.14624700,-87.54504500,CIRCLE K
+loc_vmz98vym,Circle K,AL,Knoxville,30054 Us Highway 11,32.98826598,-87.78889397,CIRCLE K
+loc_k6gnpwmq,Circle K,AL,Prattville,716 South Memorial Dr.,32.45953532,-86.45125142,CIRCLE K
+loc_697gm8n5,Circle K,AL,Prattville,1846 Fairview Ave.,32.48223200,-86.41961800,CIRCLE K
+loc_zz6rkwpw,Circle K,AL,Millbrook,1167 Hwy 14,32.49179000,-86.40676900,CIRCLE K
+loc_g2n8kvw7,Circle K,AL,Millbrook,2261 Cobbs Ford Rd,32.46088532,-86.38520142,CIRCLE K
+loc_pqkmv2qk,Circle K,AL,Prattville,1715 S Memorial Drive,32.42258600,-86.41061600,CIRCLE K
+loc_m7vzg2xv,United Point,AL,Millbrook,4211 Al Hwy 14,32.51965349,-86.36871732,UNITED POINT
+loc_qzgmq55y,Circle K,AL,Montgomery,215 Dickerson St,32.37594530,-86.32326141,CIRCLE K
+loc_jyjxqp7e,Circle K,AL,Montgomery,318 Madison Ave,32.37957600,-86.30437200,CIRCLE K
+loc_jyjxqpee,Circle K,AL,Montgomery,4400 Selma Hwy,32.30840100,-86.38869300,CIRCLE K
+loc_g2n8kvm7,Circle K,AL,Montgomery,966 West South Blvd,32.32727600,-86.32951800,CIRCLE K
+loc_zz6rkw7w,Circle K,AL,Clanton,2131 7th Street S,32.80192537,-86.58222142,CIRCLE K
+loc_8yzex7m6,Circle K,AL,Selma,4865 Us Highway 80 E,32.43704045,-87.10165499,CIRCLE K
+loc_rk6e7mzq,Circle K,AL,Greenville,1007 Fort Dale Rd,31.85248500,-86.64176600,CIRCLE K
+loc_wykv2qzx,Rubys Beer & Tobacco,MS,Starkville,632 Hwy 12,33.45796527,-88.79889800,RUBYS BEER & TOBACCO
+loc_yzkezynv,Pm Pure Market,MS,Carthage,1151 Highway 16 E,32.73405765,-89.52333588,PM PURE MARKET
+loc_57kjg5yn,Circle K,MS,Canton,1963 Hwy 43,32.61182900,-90.00891800,CIRCLE K
+loc_2mk5pk29,Circle K,MS,Sandersville,101 South Front Street,31.78587820,-89.03421320,CIRCLE K
+loc_expz5prv,Circle K,MS,Laurel,905 Chantilly Street,31.69834519,-89.11602146,CIRCLE K
+loc_yzkezn5v,Kangaroo Express,MS,Pearl,100 Cross Park Dr,32.29016500,-90.04346200,KANGAROO EXPRESS
+loc_g2n8kv67,Circle K,MS,Brandon,2166 Hwy. 18,32.27295000,-90.03730200,CIRCLE K
+loc_rk6e7m9q,Circle K,MS,Jackson,6154 Old Canton Rd.,32.38552000,-90.11604800,CIRCLE K
+loc_k6gnpwvq,Circle K,MS,Madison,100 Colony Crossing Blvd.,32.47319000,-90.14271200,CIRCLE K
+loc_8y9pyej6,Sbds LLC,MS,Flora,582 Highway 49,32.52621487,-90.30942515,SBDS LLC
+loc_k6gnpgqq,Circle K,MS,Magee,121 Pinola Drive SE,31.86391099,-89.72888001,CIRCLE K
+loc_8yvz6v76,Circle K,MS,Magee,1539 Simpson Hwy,31.86609766,-89.73684572,CIRCLE K
+loc_2mk5pe99,Circle K,MS,Pearl,461 South Pearson Rd.,32.26251811,-90.13317889,CIRCLE K
+loc_qzwrzj9y,Fillup LLC,MS,Pearl,101 South Pearson Road,32.27423200,-90.13746900,FILLUP LLC
+loc_m7mne2yv,Circle K,MS,Florence,3100 Hwy 49 South,32.15522527,-90.12373148,CIRCLE K
+loc_697gm8p5,Circle K,MS,Jackson,1264 High Street,32.30370000,-90.16979500,CIRCLE K
+loc_jynn662e,Circle K 2709975,AR,Star City,100 North Lincoln Avenue,33.94281300,-91.84392900,CIRCLE K
+loc_rkww55rq,Circle K 2709991,AR,Bauxite,14206 West Sardis Road,34.55676400,-92.43514900,CIRCLE K
+loc_95xx222y,Circle K 2709994,AR,Alexander,15968 North Alexander Rd,34.60552765,-92.44504522,CIRCLE K
+loc_m79955zv,Circle K 2709982,AR,Bryant,1524 S Reynolds Road,34.60754191,-92.49203407,CIRCLE K
+loc_576vzmrn,Big Red,AR,Bryant,1611 N Reynolds Rd,34.60865747,-92.49265028,BIG RED
+loc_95xx22ny,Circle K 2709964,AR,Benton,620 Military Rd,34.56931200,-92.58624100,CIRCLE K
+loc_7grrppyq,Circle K 2709963,AR,Bryant,2400 Springhill Road,34.61638200,-92.51572700,CIRCLE K
+loc_5722qqvn,Circle K 2709980,AR,Benton,1219 West South Street,34.56439000,-92.60115200,CIRCLE K
+loc_m7nxrpqv,Big Red,AR,Benton,19820 Interstate 30 N,34.60113500,-92.54851400,BIG RED
+loc_wy88rrxx,Circle K 2709970,AR,Benton,4720 Highway 67,34.54225557,-92.63211915,CIRCLE K
+loc_jyxerv7e,Big Red,AR,Benton,2908 Congo Rd,34.59022900,-92.56945900,BIG RED
+loc_g2yy55x7,Circle K 2709978,AR,Benton,2501 Northlake Road,34.64969700,-92.51512500,CIRCLE K
+loc_7gj2mmqq,Big Red #119,AR,North Little Rock,601 W Broadway St,34.75700569,-92.27434151,BIG RED
+loc_exvvgggv,Circle K 2741789,AR,Rockport,3508 Oliver Lancaster Blvd,34.40397700,-92.82349400,CIRCLE K
+loc_yzrrmmev,Circle K 2709968,AR,Beebe,21 Highway 64 West,35.06895991,-91.92048300,CIRCLE K
+loc_exvvgg8v,Circle K 2709974,AR,Ward,906 North Street,35.03421200,-91.95717600,CIRCLE K
+loc_zz8e7vqw,Big Red #132,AR,Cabot,12410 Highway 5,34.98229400,-92.07122700,BIG RED
+loc_g2expzn7,Big Red,AR,Sherwood,14203 Hwy 107,34.86649200,-92.19869500,BIG RED
+loc_n9q29mn5,The Castle D,MS,Clarksdale,529 N State St Ste D,34.19509600,-90.56462200,THE CASTLE D
+loc_jy52zvje,Big Red,AR,Sherwood,3900 E Kiehl Ave,34.83184571,-92.19075151,BIG RED
+loc_zzjjmmew,Circle K 2709986,AR,Benton,11580 Hwy 70,34.53941500,-92.71273000,CIRCLE K
+loc_57jw8m8n,Big Red,AR,Hot Springs National Park,2975 Malvern Ave,34.47227565,-92.99118152,BIG RED
+loc_rknrxj9q,Valero Corner Store,AR,Hot Springs National Park,1024 Airport Rd,34.47743693,-93.11623690,VALERO CORNER STORE
+loc_m7vzgpxv,Valero Corner Store,AR,Little Rock,14000 Kanis Rd,34.74513569,-92.43002151,VALERO CORNER STORE
+loc_696qjxp5,Corner Store,AR,Hot Springs National Park,1676 Higdon Ferry Rd,34.46166809,-93.07560866,CORNER STORE
+loc_pqpr72kk,Exxon,AR,Clarksville,2745 W Main St,35.46362200,-93.52284500,EXXON
+loc_zz8e7v9w,1885 Higdon Operations LLC.,AR,Hot Springs,1885 Higdon Ferry Rd,34.45490700,-93.07690500,1885 HIGDON OPERATIONS LLC.
+loc_rknrxjkq,Big Red #157,AR,Arkadelphia,3005B Pine St,34.11871900,-93.08754700,BIG RED
+loc_k62255eq,Circle K 2709987,AR,Pearcy,3544 Airport Road,34.44769000,-93.21122300,CIRCLE K
+loc_n9vv5525,Circle K 2709972,AR,Glenwood,47 Highway 70 East,34.32176115,-93.54927051,CIRCLE K
+loc_n98m6e85,Refuel,MS,Greenville,465 State Highway 1 N,33.40972200,-91.03727600,REFUEL
+loc_k6nmxweq,Refuel,MS,Isola,23459 US Hwy 49,33.26341193,-90.58864239,REFUEL
+loc_xp6z5yn6,Circle K,MS,Yazoo City,1501 Jerry Clower Blvd,32.86719758,-90.39399357,CIRCLE K
+loc_wy6kjqrx,Circle K,MS,Vicksburg,574 Hwy 61 N,32.35224749,-90.82880140,CIRCLE K
+loc_57kjg5qn,Circle K,MS,Vicksburg,4460 Clay Street,32.34373000,-90.82953300,CIRCLE K
+loc_jyjxqp6e,Circle K,MS,Vicksburg,3060 Indiana Ave.,32.32993700,-90.86342600,CIRCLE K
+loc_57jwx58n,Circle K - 2723444,MS,Vicksburg,3140 Indiana Ave,32.33020500,-90.85884600,CIRCLE K
+loc_2mk5pe79,Circle K,MS,Vicksburg,4150 Washington St,32.31369529,-90.89936149,CIRCLE K
+loc_k6nmxwrq,Kangaroo Express,MS,Vicksburg,3400 Halls Ferry Rd,32.31465700,-90.87694300,KANGAROO EXPRESS
+loc_expz57gv,Circle K,LA,Tallulah,1503 Highway 65 south,32.31011400,-91.22690602,CIRCLE K
+loc_n9r8ge55,Circle K,MS,Vicksburg,4888 Hwy 61 S,32.25221723,-90.92081214,CIRCLE K
+loc_576v7vkn,Circle K,LA,Bastrop,1514 E Madison Ave,32.78063200,-91.89724500,CIRCLE K
+loc_k6nmxvrq,2707782,LA,Rayville,2204 Julia St,32.45327300,-91.75964300,
+loc_yz2yj7kv,Circle K,LA,Monroe,560 Lincoln Rd,32.54614832,-92.01453365,CIRCLE K
+loc_n9r8gep5,Circle K,MS,Clinton,549 Highway 80 West,32.33475400,-90.33502500,CIRCLE K
+loc_expz57jv,Circle K,MS,Clinton,550 Springridge Rd.,32.32384100,-90.32624000,CIRCLE K
+loc_m7nxk26v,2723742,MS,Byram,7442 Siwell Road,32.18540200,-90.25880700,
+loc_qzwrz2ny,Circle K,LA,Winnsboro,3480 Front St,32.17918300,-91.72606800,CIRCLE K
+loc_expz57yv,Circle K,LA,Monroe,1471 Garrett Rd,32.49731053,-92.05432918,CIRCLE K
+loc_vmgemkzm,Circle K,LA,Monroe,1407 Sterlington Rd,32.53483900,-92.07990400,CIRCLE K
+loc_rkezq9nq,2707760,LA,Monroe,1600 Martin Luther King DR.,32.49089000,-92.08369000,
+loc_8yvz6kr6,Circle K,LA,Monroe,1600 Martin Luther King DR.,32.49044600,-92.08438900,CIRCLE K
+loc_wy5xyrpx,Circle K,LA,West Monroe,200 Bridge St,32.50418000,-92.12764000,CIRCLE K
+loc_7g9jzx2q,Circle K,LA,West Monroe,1102 Jonesboro Rd,32.48667532,-92.15498151,CIRCLE K
+loc_wy6kjqvx,Circle K,LA,West Monroe,503 Thomas Rd,32.49972400,-92.15685000,CIRCLE K
+loc_95q67kry,Circle K,LA,West Monroe,170 Well Rd,32.51382200,-92.19250000,CIRCLE K
+loc_2m6zm7v9,Cypress Lake,LA,West Monroe,715 Camp Road,32.50609248,-92.26931355,CYPRESS LAKE
+loc_m7nxkyrv,Circle K,LA,Ruston,1705 N Service Rd E,32.54142601,-92.61493104,CIRCLE K
+loc_57kjg52n,Circle K,LA,Ruston,1408 N Trenton St,32.54330733,-92.63939350,CIRCLE K
+loc_95q67kxy,Circle K,LA,Minden,1400 Shreveport Rd,32.60639534,-93.30642153,CIRCLE K
+loc_pqkm9njk,Circle K,LA,Haughton,5020 Highway 80,32.55668497,-93.55443709,CIRCLE K
+loc_wykv2rjx,2708188,LA,Bossier City,7999 E Texas,32.55002368,-93.63004800,
+loc_yz2yjmjv,Circle K,LA,Bossier City,5302 Airline Dr.,32.61562200,-93.71383500,CIRCLE K
+loc_xp6z5yx6,Circle K,LA,Bossier City,4151 Airline Dr,32.57524534,-93.71497154,CIRCLE K
+loc_exzy2g2v,Valero Corner Store,LA,Bossier City,2840 Airline Dr,32.55489533,-93.70937154,VALERO CORNER STORE
+loc_956r828y,Circle K,LA,Bossier City,2032 Airline Dr,32.53200533,-93.70427154,CIRCLE K
+loc_697gm8y5,Circle K,LA,Bossier City,2651 Benton Road,32.55497000,-93.72604500,CIRCLE K
+loc_7g7ygy8q,Smokos Store,LA,Bossier City,1930 Airline Dr,32.52179533,-93.69626154,SMOKOS STORE
+loc_wykv2r2x,Circle K,LA,Bossier City,2470 Barksdale Blvd,32.50514533,-93.69878154,CIRCLE K
+loc_vmz9nknm,Circle K,LA,Bossier City,2001 Old Minden Rd,32.51782533,-93.71171154,CIRCLE K
+loc_yz62xprv,Circle K,LA,Bossier City,4006 Barksdale Blvd.,32.47912600,-93.67727900,CIRCLE K
+loc_jyjxqpne,Circle K,LA,Bossier City,1201 Barksdale Blvd,32.51630533,-93.72635154,CIRCLE K
+loc_2m5qg959,Circle K,LA,Jonesboro,635 Old Winnfield Rd,32.24012500,-92.71119800,CIRCLE K
+loc_qzgmv7vy,Circle K,LA,Shreveport,9009 Youree Dr,32.41275900,-93.70055300,CIRCLE K
+loc_rk6e7m5q,Circle K,LA,Shreveport,7950 Youree Drive,32.43228000,-93.71182600,CIRCLE K
+loc_k6gnpw2q,Circle K,LA,Shreveport,5704 Youree Drive,32.45651215,-93.72227531,CIRCLE K
+loc_2m5qg9g9,Circle K,LA,Shreveport,402 Kings Highway,32.48191900,-93.73744100,CIRCLE K
+loc_wykv2w2x,Circle K,LA,Shreveport,809 Olive St,32.49253600,-93.74757500,CIRCLE K
+loc_jyxem9me,Circle K,LA,Shreveport,5845 Line Ave,32.45612500,-93.74589600,CIRCLE K
+loc_8yze8n86,Valero Corner Store,LA,Shreveport,1304 Kings Hwy,32.48201900,-93.75676800,VALERO CORNER STORE
+loc_exzy2j2v,Circle K,LA,Shreveport,339 W 70th St,32.44215300,-93.75155800,CIRCLE K
+loc_vmz9nj5m,2707781,LA,Shreveport,130 E Bert Kouns Industrial Lp,32.39908531,-93.74767154,
+loc_qz8g657y,Circle K,LA,Shreveport,2095 W Bert Kouns Industrial Lp,32.40184800,-93.79123300,CIRCLE K
+loc_95q67kjy,Circle K,LA,Shreveport,9428 Mansfield Road,32.39509531,-93.81187154,CIRCLE K
+loc_xp6z5ym6,Circle K,LA,Shreveport,6704 Pines Rd,32.44810138,-93.86546497,CIRCLE K
+loc_qzwrz2xy,"S & A Truckers, W Stop",LA,Keithville,12300 Mansfield Rd,32.33690991,-93.82896689,"S & A TRUCKERS, W STOP"
+loc_wykvj5kx,Bobcat Kuntry,TX,Celina,204 E. Pecan St. Suite A,33.32503300,-96.78365300,BOBCAT KUNTRY
+loc_vmpmk7wm,Crowley’s Market,OK,Ada,3001 Arlington St,34.78114099,-96.63438202,CROWLEY’S MARKET
+loc_yzk5qg2v,Karry Out Corner,OK,Ada,320 South Mississippi Avenue,34.77192600,-96.66974200,KARRY OUT CORNER
+loc_vmgr78em,La La Land,OK,Okmulgee,1731 East 6th Street,35.62320400,-95.94528100,LA LA LAND
+loc_n98mg265,O You Stop,OK,Norman,101 N Porter Ave,35.22316500,-97.43916200,O YOU STOP
+loc_vmz92kmm,Ongo,OK,Okc,5541 Se 149th St,35.31990223,-97.42464640,ONGO
+loc_vmz92krm,On Go Express,OK,Oklahoma City,3700 SW 15th St,35.44781500,-97.58414000,ON GO EXPRESS
+loc_yzme7gzv,Vape King,OK,Oklahoma City,8009 S Western Ave,35.38702594,-97.53060109,VAPE KING
+loc_7gj2zy7q,Chickasha Gas N Go,OK,Chickasha,2901 W Hwy 62,35.06243971,-97.97077958,CHICKASHA GAS N GO
+loc_rkez7r2q,Bronco Corner (T-Birds),OK,Chickasha,402 W Country Club Rd,35.01517600,-97.92509200,BRONCO CORNER (T-BIRDS)
+loc_8yze6pj6,Campus Quick Stop,OK,Chickasha,1601 W Grand Ave,35.02955100,-97.95255400,CAMPUS QUICK STOP
+loc_576ve7mn,Tobacco Junction,TX,Longview,522 East Loop 281 Suite C,32.53967700,-94.73008900,TOBACCO JUNCTION
+loc_g2ex9927,Bradford Mart,TX,Montalba,17589 N State Highway 19,31.98831100,-95.76761800,BRADFORD MART
+loc_m7vz878v,Kims C Store,TX,Elkhart,211 S Us Highway 287,31.64703626,-95.57999341,KIMS C STORE
+loc_8y9p5y26,Corner Store #2419,TX,Irving,5401 N Macarthur Blvd,32.88372300,-96.96469300,CORNER STORE
+loc_95vnw5wy,Raceway,TX,Denton,1450 Dallas Drive,33.19428544,-97.11857159,RACEWAY
+loc_zzmkjmjw,AMP’D Smoke Shop,TX,Fort Worth,2401 Westport Pkwy Suite 130,32.97289906,-97.31165337,AMP’D SMOKE SHOP
+loc_n98mgrk5,Quickway Food Store,TX,Keller,901 Keller Pkwy Ste A,32.93477900,-97.23323400,QUICKWAY FOOD STORE
+loc_zz8ennxw,Valero Corner Store,TX,Mesquite,1145 Interstate 30,32.83319731,-96.61356253,VALERO CORNER STORE
+loc_57jwg6qn,Howies Liquors,TX,Dallas,Snagz Inc 3609 Greenville Ave,32.83131700,-96.77033500,HOWIES LIQUORS
+loc_exn86x9v,LILLYâS FOOD 3,TX,Commanche,1001 E. Central Avenue,31.89792200,-98.59237000,LILLYÂS FOOD
+loc_95vnww5y,Hoff's Beverage Barn,TX,Miles,209 W Highway 67,31.59403100,-100.18443700,HOFF'S BEVERAGE BARN
+loc_n9rgvq25,Premium Vapor Company,TX,Midland,424 Andrews Highway,31.99706004,-102.10253742,PREMIUM VAPOR COMPANY
+loc_576veezn,Kent Kwik #327,TX,Midland,5501 Thomason Dr,31.98034866,-102.15013657,KENT KWIK
+loc_jy52zrye,Sky Island Vapors LLC,AZ,Tucson,6173 E Broadway Blvd,32.22202000,-110.86038300,SKY ISLAND VAPORS LLC
+loc_g2nkyex7,ISmoke Cave Creek,AZ,Phoenix,"18413 N Cave Creek Rd, Unit N2",33.65421661,-112.02953632,ISMOKE CAVE CREEK
+loc_57kg26vn,ISmoke Bell,AZ,Phoenix,3238 E Bell Road,33.64215912,-112.01230430,ISMOKE BELL
+loc_jyjqn52e,ISmoke Up high,AZ,Scottsdale,7127 E Becker Ln # D,33.58271613,-111.92700980,ISMOKE UP HIGH
+loc_exp5vn8v,ISmoke Peoria,AZ,Peoria,6750 W Peoria Ave,33.58259987,-112.20416380,ISMOKE PEORIA
+loc_8y9pg7x6,Hills Smoke Shop Inc,AZ,Fountain Hills,16650 E Palisades Blvd Ste 102,33.60917300,-111.72037100,HILLS SMOKE SHOP INC
+loc_exn9kmpv,Traders Smoke Shop,AZ,Flagstaff,1530 South Riordan Ranch Street Suite 411,35.18555882,-111.66032667,TRADERS SMOKE SHOP
+loc_m7vzgprv,Wild Side Smoke Shop,AZ,Flagstaff,1421 South Milton Road,35.18642576,-111.66213183,WILD SIDE SMOKE SHOP
+loc_5769nmkn,Smoke Depot,AZ,Gilbert,785 West Warner Road Suite A105,33.33374400,-111.80606500,SMOKE DEPOT
+loc_zz6kj8ew,ISmoke Mesa,AZ,Mesa,2829 E University Drive,33.42232460,-111.77004617,ISMOKE MESA
+loc_wy5m9zqx,Tempe Market & Grill,AZ,Tempe,1125 South Terrace Road,33.41580547,-111.92186183,TEMPE MARKET & GRILL
+loc_2mkp86z9,ISmoke Litchfield,AZ,Litchfield Park,13000 W Indian School Road,33.49476427,-112.33914253,ISMOKE LITCHFIELD
+loc_95vnyzyy,T. Herbst Ss,AZ,Quartzsite,1400 W Main St,33.66210000,-114.24080000,T. HERBST SS
+loc_yzkew9gv,Vm Energy/Charge N Go 2,AZ,Ehrenberg,49998 Ehrenberg Rd,33.61280000,-114.51940000,VM ENERGY/CHARGE N GO
+loc_pqkmzqwk,Terribles,NV,Jean,22625 State Hwy 161,35.78153000,-115.33265200,TERRIBLES
+loc_rknrxyyq,P Traders Inc -1,CA,Lancaster,1127 W Avenue L8 Ste 101,34.65320800,-118.14875500,P TRADERS INC
+loc_m7277jrv,Tanars Tobacco,CA,Newport Beach,2233 W.Balboa Blvd. Suite 108,33.61001540,-117.92894818,TANARS TOBACCO
+loc_jyxerqne,Ball Park Market,CA,San Diego,611 K St Ste B,32.70848400,-117.15909200,BALL PARK MARKET
+loc_7g7yvzgq,Super Vape Bros,CA,San Diego,530 Third Ave,32.71073100,-117.16179000,SUPER VAPE BROS
+loc_pqpr79pk,Palm Liquor,CA,San Diego,4150 Mission Blvd,32.79353728,-117.25319211,PALM LIQUOR
+loc_2m5q2gr9,J R Foodmart,CA,Camarillo,2616 Ventura Blvd,34.21556059,-119.03519503,J R FOODMART
+loc_pqpr799k,Discount Cigarette,CA,Santa Maria,2526 S Broadway,34.91434500,-120.43444100,DISCOUNT CIGARETTE
+loc_g28wjpj7,Jack Rabbits,FL,Hilliard,15807 County Road 108,30.68596244,-81.92718614,JACK RABBITS
+loc_m7vz775v,Raceway (Folkston),GA,Folkston,5042 Second St N,30.84475000,-82.00669500,RACEWAY (FOLKSTON)
+loc_qzgmvz7y,MAGUIRE Sunoco,FL,Orlando,3025 E Colonial Dr,28.55345370,-81.34553106,MAGUIRE SUNOCO
+loc_696v2x85,Sunshine Foodmart #280,FL,Orlando,901 South Orange Avenue,28.53115635,-81.37642386,SUNSHINE FOODMART
+loc_k6nmx6xq,Ami 70 Foodmart,FL,Tallahassee,16766 Blountstown Hwy,30.42057981,-84.54277140,AMI 70 FOODMART
+loc_wykv2y8x,Jiffy #1540,FL,Old Town,25807 SE Hwy 19,29.60124648,-82.97997294,JIFFY
+loc_yzkez8mv,Hetdaksh 2024 LLC,GA,Tifton,3655 Us Highway 82 W,31.44106643,-83.57258300,HETDAKSH 2024 LLC
+loc_n98m7ek5,Tobacco Shop,AL,Dothan,2109 Ross Clark Circle Ste 7,31.18871100,-85.39883700,TOBACCO SHOP
+loc_jyjxqp2e,Circle K,AL,Dothan,302 Ross Clark Circle,31.24744512,-85.37741140,CIRCLE K
+loc_57kjg5vn,Circle K,AL,Dothan,4196 Ross Clark Circle,31.25256800,-85.39211400,CIRCLE K
+loc_2mk5pez9,Circle K,AL,Headland,16970 Us Highway 431 South,31.35129886,-85.32809871,CIRCLE K
+loc_m7mne2zv,Circle K,AL,Dothan,4970 Montgomery Hwy.,31.27131512,-85.44773140,CIRCLE K
+loc_576vz5wn,Circle K,AL,Midland City,14930 S Us Highway 231,31.30664029,-85.49649248,CIRCLE K
+loc_xp6z5yr6,Circle K,AL,Enterprise,1315 E. Park Ave.,31.30774600,-85.82984300,CIRCLE K
+loc_yz2yg97v,Kangaroo Express,AL,Troy,101 Us Hwy 231 S,31.79690254,-85.98144086,KANGAROO EXPRESS
+loc_n98m6zx5,Circle K 8891,FL,Vernon,3315 Court Ave,30.62466300,-85.71264100,CIRCLE K
+loc_7gj2kg2q,Circle K 2708985,FL,Panama City,4645 Lindsey Crossing,30.23279100,-85.58454100,CIRCLE K
+loc_qz8g65ry,Circle K,FL,Lynn Haven,1208 Ohio Ave,30.24026495,-85.64941140,CIRCLE K
+loc_yz62xpev,Circle K,FL,Panama City,3200 W. Highway 390,30.20600143,-85.67247830,CIRCLE K
+loc_n9r8ge85,Circle K,FL,Bonifay,416 South Waukesha St,30.79518432,-85.67940721,CIRCLE K
+loc_7g9jzxyq,Circle K,FL,Panama City,2703 East 15th st,30.17549100,-85.62436100,CIRCLE K
+loc_8yvz6kz6,Circle K,FL,Panama City,7540 Hwy 22,30.15231400,-85.56516600,CIRCLE K
+loc_7gj2kg7q,2707289,FL,Panama City,1400 15th street,30.17562900,-85.68402300,
+loc_wy6kjqxx,Circle K,FL,Panama City,4402 West Highway 98,30.18084127,-85.71706257,CIRCLE K
+loc_vm6z2vem,Circle K,FL,Panama City Beach,10323 Front Beach Rd,30.17751494,-85.80579141,CIRCLE K
+loc_pq6kzgkk,Circle K,FL,Freeport?,39 State Highway 20 East,30.49798500,-86.13551141,CIRCLE K
+loc_57jwxzmn,2707241,FL,Freeport,39 State Highway 20 East,30.49798500,-86.13551141,
+loc_m7nxk7nv,78-Cross America Partners,FL,Mexico Beach,714 West Highway 98,29.93584883,-85.40082329,78-CROSS AMERICA PARTNERS
+loc_m7nxk7kv,78-Cross America Partners,FL,St. Joe Beach,8220 West Highway 98,29.91045093,-85.37347335,78-CROSS AMERICA PARTNERS
+loc_vm6z2vqm,Circle K,FL,Miramar Beach,10685 Us Hwy 98 W,30.37840600,-86.35337100,CIRCLE K
+loc_yz2yjz2v,Circle K,FL,Miramar Beach,1554 Scenic Gulf Dr,30.37698498,-86.37405142,CIRCLE K
+loc_95q67kmy,Circle K,FL,Destin,1554 Scenic Gulf Dr,30.37676844,-86.37459590,CIRCLE K
+loc_g256yr87,Hudson/Jiffy #1530,FL,Bronson,399 Hathaway Avenue,29.44767000,-82.64257000,HUDSON/JIFFY
+loc_7gj2kv2q,Jiffy 1530,FL,Bronson,399 N Hathaway Ave,29.44769000,-82.64257000,JIFFY
+loc_952jxzny,Hudson/Jiffy #1559,FL,Newberry,24252 W. Newberry Rd.,29.64992600,-82.59957500,HUDSON/JIFFY
+loc_697gm825,Circle K,AL,Dauphin Island,1001 Desoto Ave,30.25726758,-88.11298008,CIRCLE K
+loc_wy6kjqpx,Circle K,AL,Gulf Shores,2021 Gulf Shores Pkwy,30.27294000,-87.68789900,CIRCLE K
+loc_qzgmq5ky,2707057,AL,Foley,8951 State Highway 59,30.35531821,-87.68382631,
+loc_xpkrgy66,Kangaroo Express,AL,Orange Beach,4574 Orange Beach Blvd,30.29154500,-87.58060900,KANGAROO EXPRESS
+loc_vmge5vvm,Orange Beach C Store,AL,Orange Beach,26787 Canal Road,30.29343710,-87.56870994,ORANGE BEACH C STORE
+loc_pqkmvg8k,Circle K Gc,AL,Foley,701 S Mckenzie St,30.41262470,-87.68385911,CIRCLE K
+loc_exzyr76v,Kangaroo Express,AL,Foley,22164 Us Highway 98,30.40673820,-87.64603211,KANGAROO EXPRESS
+loc_956rz9ny,Circle K Gc 8948,AL,Summerdale,910 State Highway 59 S,30.47331100,-87.70378900,CIRCLE K
+loc_57jw8mqn,Ck Gc,AL,Theodore,6585 Rangeline Rd,30.55317800,-88.12231800,CK GC
+loc_8yvz6kj6,Circle K,AL,Theodore,5809 Hwy 90,30.54938531,-88.17320812,CIRCLE K
+loc_pqkmvgkk,Circle K,AL,Grand Bay,9440 Grand Bay Wilmer Rd S,30.49430486,-88.33650099,CIRCLE K
+loc_xp6z56e6,Circle K,AL,Grand Bay,1 Creel Rd,30.49793600,-88.33548000,CIRCLE K
+loc_zz6rkwyw,Circle K,AL,Mobile,6620 Theodore Dawes Rd,30.55845891,-88.19603752,CIRCLE K
+loc_jyxerv6e,Circle K,AL,Theodore,6620 Theodore Dawes Rd,30.55896600,-88.19645700,CIRCLE K
+loc_rk6e7m2q,Circle K,AL,Theodore,5550 Government Blvd.,30.56795428,-88.17192104,CIRCLE K
+loc_xp6z5yv6,Circle K,AL,Theodore,8510 Old Pascagoula Rd,30.54878400,-88.24278500,CIRCLE K
+loc_8y9pye66,Mom Love Store LLC,MS,Pascagoula,3103 Old Mobile Ave,30.36873498,-88.53044145,MOM LOVE
+loc_95q67k6y,Circle K,FL,Pensacola,13997 Sorrento Rd,30.31887510,-87.42422970,CIRCLE K
+loc_pq6kzgek,Circle K,AL,Robertsdale,21980 Hwy 59,30.54517709,-87.70824856,CIRCLE K
+loc_7g9jzx7q,Circle K,AL,Mobile,6225 Three Notch Road,30.58917700,-88.18736900,CIRCLE K
+loc_m7nxr26v,2707035,AL,Daphne,26072 State Hwy 181,30.60443717,-87.85154676,
+loc_qz8g65jy,Circle K,AL,Daphne,26072 State Hwy 181,30.60443717,-87.85154676,CIRCLE K
+loc_697gm8w5,Circle K,AL,East Brewton,400 Forrest Ave,31.09672700,-87.06406400,CIRCLE K
+loc_yz2ygpzv,2721575,AL,East Brewton,400 Forrest Ave,31.09672700,-87.06406400,
+loc_rk6e7m8q,Circle K,AL,Flomaton,745 Sidney E. Manning Blvd,31.00429127,-87.26387995,CIRCLE K
+loc_zz6rkw2w,Circle K,AL,Brewton,24599 Hwy 41,31.27733799,-87.20651900,CIRCLE K
+loc_k6gnpwyq,Circle K,AL,Brewton,13400 Hwy 113,31.20179170,-87.31088603,CIRCLE K
+loc_zzrpgzqw,Circle K,FL,Milton,5819 Dogwood Dr,30.64610000,-87.05611100,CIRCLE K
+loc_m7nxk7jv,Circle K,FL,Milton,5462 Stewart St,30.63283100,-87.04271700,CIRCLE K
+loc_69gnz9r5,Circle K,FL,Milton,5190 Ward Basin Rd,30.62224341,-87.02117356,CIRCLE K
+loc_exn8xq9v,Circle K-Florida:Circle K #27090,FL,Pace,5706 Quintette Rd,30.64508900,-87.18168700,CIRCLE K
+loc_rkezqk2q,2704963,FL,Pace,3900 Hwy 90,30.60026400,-87.16088000,
+loc_xp6z5yz6,Circle K,FL,Pace,3900 Hwy 90,30.59980300,-87.16101700,CIRCLE K
+loc_pqkmvgvk,2721577,AL,Monroeville,20 Al-21,31.05481300,-87.49307000,
+loc_k6nmx6jq,Circle K,FL,Milton,3804 Garcon Point Rd,30.57242208,-87.03132660,CIRCLE K
+loc_k6nmxkyq,Circle K-Florida:Circle K #27070,FL,Crestview,5720 Hwy 85N,30.79582546,-86.55720378,CIRCLE K
+loc_8yze8ym6,Circle K Gc,FL,Milton,3705 Avalon Blvd,30.57333400,-87.08775700,CIRCLE K
+loc_697gm8g5,Circle K,FL,Cantonment,4 E Quintette Road,30.65028000,-87.32092900,CIRCLE K
+loc_wy6kjq7x,Circle K,FL,Crestview,4980 S. Ferdon Blvd.,30.71182000,-86.57072000,CIRCLE K
+loc_jyxemz7e,2707315,FL,Crestview,4980 S. Ferdon Blvd.,30.71182000,-86.57072000,
+loc_xpzqep96,Circle K,FL,Milton,2665 Avalon Blvd,30.52500916,-87.08740199,CIRCLE K
+loc_69gnz9g5,2707608,FL,Milton,2665 Avalon Blvd,30.52500916,-87.08740199,
+loc_rkezqxzq,Circle K,FL,Cantonment,2200 S Highway 29 Ste 1,30.57008803,-87.29040315,CIRCLE K
+loc_qzgmvxny,2704966,FL,Cantonment,2200 Hwy 29 Ste B,30.57008803,-87.29040315,
+loc_jyjxqpxe,Circle K,FL,Cantonment,2611 S Hwy 29,30.56192501,-87.28769143,CIRCLE K
+loc_rkezqkzq,Circle K,FL,Pensacola,1900 E Nine Mile Rd,30.53230619,-87.22118347,CIRCLE K
+loc_expz57wv,Circle K,FL,Pensacola,1905 E. Olive Rd,30.51048685,-87.22321083,CIRCLE K
+loc_g28wj277,Circle K Gc 8989,FL,Pensacola,2401 Creighton Rd,30.49519081,-87.19658932,CIRCLE K
+loc_vmz9nmym,Circle K,FL,Pensacola,2825 Langley Ave,30.48713200,-87.18740700,CIRCLE K
+loc_qzgmvzjy,Circle K,FL,Pensacola,2205 W Nine Mile Rd,30.53362500,-87.31360143,CIRCLE K
+loc_xpzqepw6,Kangaroo Express,FL,Pensacola,7950 Pensacola Blvd,30.51108400,-87.26921500,KANGAROO EXPRESS
+loc_8yvz6km6,Circle K,FL,Pensacola,3225 West Nine Mile Rd,30.53384500,-87.33145143,CIRCLE K
+loc_2mk5pex9,Circle K,FL,Pensacola,330 Kenmore Rd,30.49026987,-87.25755788,CIRCLE K
+loc_2m5q2ez9,2706637,AL,Grove Hill,16400 Us-43,31.68388800,-87.78089100,
+loc_m7mne2wv,Circle K,AL,Grove Hill,16400 Us-43,31.68388800,-87.78089100,CIRCLE K
+loc_57kjg5pn,Circle K,AL,Jackson,3701 N College Ave,31.54944785,-87.87931811,CIRCLE K
+loc_g2n8kv77,Circle K,AL,Mount Vernon,20895 US Hwy 43,31.12743066,-88.00996778,CIRCLE K
+loc_7g9jzxeq,Circle K,AL,Bay Minette,49980 State Hwy 225,30.95170900,-87.85595800,CIRCLE K
+loc_m7nxrmyv,Kangaroo Express,AL,Bay Minette,410 Dolive St,30.88097468,-87.77893518,KANGAROO EXPRESS
+loc_rkezyjeq,Kangaroo Express,AL,Stapleton,35100 Hwy 59,30.73675600,-87.79259000,KANGAROO EXPRESS
+loc_57jw8mrn,Kangaroo Express,AL,Satsuma,5505 Highway 43,30.85002450,-88.05879837,KANGAROO EXPRESS
+loc_pq6kzgpk,Circle K,AL,Saraland,807 Celeste Rd,30.82936700,-88.09101800,CIRCLE K
+loc_yz62xpkv,Circle K,AL,Saraland,901 Forest Ave,30.83010000,-88.09338500,CIRCLE K
+loc_qzwrx5jy,Circle K,AL,Mobile,314 W Lee St,30.76723685,-88.09042505,CIRCLE K
+loc_qz8g65ky,Circle K,FL,Niceville,1381 John Sims Pkwy,30.51523500,-86.46172100,CIRCLE K
+loc_pq6kzgjk,Circle K,FL,Niceville,4563 Hwy. 20 East,30.48320400,-86.41704400,CIRCLE K
+loc_qzgmvxey,2708349,FL,FT Walton Beach,213 NW Racetrack Rd Nw,30.44615731,-86.60758023,
+loc_jyxemzve,2707210,FL,Fort Walton,188 Eglin Parkway NE,30.42323900,-86.61039200,
+loc_yz62xpvv,Circle K,FL,Destin,34920 Emerald Coast Pkwy.,30.38821900,-86.42547900,CIRCLE K
+loc_57jwxz5n,Circle K Gc 7210,FL,Fort Walton Beach,188 Eglin Pkwy NE,30.40575544,-86.60599546,CIRCLE K
+loc_8yvz6kp6,Circle K,FL,Gulf Breeze,3414 Gulf Breeze Pkwy,30.38826400,-87.08011200,CIRCLE K
+loc_g2n8kvg7,Circle K,FL,Pensacola,4450 Bayou Blvd,30.46619900,-87.20430700,CIRCLE K
+loc_xpzqepk6,Circle K,FL,Pensacola Beach,711A Quietwater Beach Rd,30.33430901,-87.14049341,CIRCLE K
+loc_xp6z5y96,Circle K,FL,Pensacola,3013 E Cervantes St,30.42484800,-87.18100000,CIRCLE K
+loc_69gnz9n5,Circle K,FL,Pensacola,700 Bayfront Pkwy,30.41653500,-87.20027200,CIRCLE K
+loc_vm6z2vkm,Circle K,FL,Pensacola,400 East Gregory Street,30.41652498,-87.20479143,CIRCLE K
+loc_pqkm9qek,Circle K,FL,Pensacola,501 Cervantes Street,30.42231818,-87.21083563,CIRCLE K
+loc_k6gnpweq,Circle K,FL,Pensacola,746 W Garden Street,30.41183000,-87.22568100,CIRCLE K
+loc_57kjg5rn,Circle K,FL,Pensacola,3109 Pace Blvd,30.44479499,-87.24042143,CIRCLE K
+loc_exzy2xev,Circle K 8905,FL,Pensacola,4 N Navy Blvd,30.38873604,-87.27815123,CIRCLE K
+loc_697gm8q5,Circle K,FL,Pensacola,601 N New Warrington Rd,30.41787989,-87.27593361,CIRCLE K
+loc_2mk5pe59,Circle K,FL,Pensacola,5910 W. Nine Mile Rd,30.53585500,-87.38502700,CIRCLE K
+loc_m7nxr2wv,Circle K - 2704391,AL,Lillian,34531 Us Highway 98,30.40879879,-87.43764042,CIRCLE K
+loc_rk6e7mpq,Circle K,FL,Pensacola,6920 Mobile Hwy,30.48610100,-87.31514800,CIRCLE K
+loc_m7vz7ggv,Circle K,FL,Pensacola,8000 W Highway 98,30.40203363,-87.31975498,CIRCLE K
+loc_956rzkgy,Circle K,AL,Loxley,26467 State Highway 59,30.61024100,-87.75015800,CIRCLE K
+loc_8yvz6ke6,Circle K,AL,Loxley,3215 South Hickory St,30.61804000,-87.75269900,CIRCLE K
+loc_qzgmq8vy,Circle K,AL,Daphne,28685 N Main St,30.64286000,-87.91105900,CIRCLE K
+loc_57jw856n,Circle K,AL,Mobile,3251 Dauphin St,30.68947186,-88.11893847,CIRCLE K
+loc_qz8g65wy,Circle K,AL,Mobile,3050 Cottage Hill Rd,30.66884900,-88.11729500,CIRCLE K
+loc_n98m7eq5,Circle K,AL,Mobile,3471 Spring Hill Ave,30.70374138,-88.12646666,CIRCLE K
+loc_wy6kj6ex,Circle K,MS,McLain,91933 US Highway 98,31.12601870,-88.84937878,CIRCLE K
+loc_pq6kz6vk,Circle K,MS,Brooklyn,2273 Hwy 49,31.06772045,-89.20885458,CIRCLE K
+loc_n9r8gr75,Circle K,MS,New Augusta,403 US Hwy 98,31.20059702,-89.02792142,CIRCLE K
+loc_g2n8knr7,Circle K,MS,Wiggins,1911 S Azalea Drive,30.82756200,-89.13557400,CIRCLE K
+loc_8yze8kz6,Kangaroo Express,MS,Hattiesburg,4050 U S Highway 11,31.25635615,-89.33903627,KANGAROO EXPRESS
+loc_yz62x6gv,Circle K,MS,Hattiesburg,4904 Hardy Street,31.32267513,-89.36449146,CIRCLE K
+loc_xp6z5676,Circle K,MS,Poplarville,1102 South Main Street,30.83532100,-89.53112900,CIRCLE K
+loc_qz8g68qy,Circle K,MS,Hattiesburg,7060 Highway 49,31.37872800,-89.36511500,CIRCLE K
+loc_m7x22ynv,Corner Mart,MS,Diberville,14432 Lamey Bridge Rd ,30.49590045,-88.90698361,CORNER MART
+loc_wy6kj62x,Circle K,MS,Gulfport,11160 Lorraine Rd.,30.44634499,-89.03015146,CIRCLE K
+loc_57jwx5jn,2723755,MS,Gulfport,11305 Three Rivers Rd.,30.44899499,-89.07601146,
+loc_k6gnpgxq,Circle K,MS,Biloxi,1000 Cedar Lake Rd,30.44705300,-88.93458100,CIRCLE K
+loc_yz2yjpjv,2723757,MS,Vancleave,8000 Tucker Rd,30.45831500,-88.84248400,
+loc_2mk5pkg9,Circle K,MS,Gulfport,11006 US Hwy 49,30.44359589,-89.09826924,CIRCLE K
+loc_zz6rk6gw,Circle K,MS,Ocean Springs,7600 Tucker Rd,30.45096809,-88.84130793,CIRCLE K
+loc_m7nxrpzv,2705984,AL,Semmes,6111 Lott Rd,30.81900999,-88.25902201,
+loc_n9r8geq5,Circle K,AL,Semmes,9879 Moffett Rd,30.78359000,-88.27596400,CIRCLE K
+loc_2mk5pe69,Circle K,AL,Semmes,7790 Moffett Rd,30.76248400,-88.22512400,CIRCLE K
+loc_zz6rk6vw,Circle K,MS,Collins,2985 Highway 49,31.62212600,-89.54177600,CIRCLE K
+loc_exzy27qv,Circle K,MS,Columbia,519 Highway 98 Byp,31.15810400,-90.06470500,CIRCLE K
+loc_7g9jz9zq,Circle K,MS,Moss Point,7100 Hwy. 63,30.44598600,-88.52944100,CIRCLE K
+loc_vm6z262m,Circle K,MS,Gautier,6601 Hwy. 90,30.40166000,-88.71871900,CIRCLE K
+loc_m7mnemkv,Circle K,MS,Ocean Springs,4020 Bienville Blvd,30.40816800,-88.75812000,CIRCLE K
+loc_exzyr7nv,Circle K,AL,Mobile,4880 Schillinger Rd S,30.58977436,-88.22526884,CIRCLE K
+loc_vmz98vgm,Circke K,AL,Mobile,9875 Airport Blvd,30.67145800,-88.27600600,CIRCKE K
+loc_wykveq5x,Circle K,AL,Mobile,8750 Cottage Hill Rd,30.64008022,-88.24715069,CIRCLE K
+loc_xp6z5yk6,Circle K,AL,Mobile,8130 Cottage Hill Road,30.64062800,-88.23251900,CIRCLE K
+loc_qzgmq5qy,2707741,AL,Mobile,9933 Tanner Williams Rd,30.71017300,-88.27689100,
+loc_57kjg5nn,Circle K,AL,Mobile,3449 Hillcrest Rd,30.61862502,-88.19021144,CIRCLE K
+loc_jyxemp8e,Circle K,MS,Ocean Springs,1104 Bienville Blvd,30.41572498,-88.82705146,CIRCLE K
+loc_zz6rkw8w,Circle K,AL,Mobile,6900 Airport Blvd,30.68376900,-88.20155900,CIRCLE K
+loc_m7nxr2vv,Circle K,AL,Mobile,1401 Knollwood Dr,30.66118042,-88.18105564,CIRCLE K
+loc_95q67q7y,Circle K,MS,Biloxi,2194 Beach Blvd.,30.39219200,-88.96686900,CIRCLE K
+loc_vmz9nvqm,Circle K,MS,Gulfport,1 Pass Rd,30.39355200,-89.04477000,CIRCLE K
+loc_qzgmv5ky,Circle K,MS,Gulfport,2803 25th Ave,30.38448100,-89.09389800,CIRCLE K
+loc_yz2yjpvv,Circle K,MS,Gulfport,10010 Highway 49,30.42828953,-89.09228675,CIRCLE K
+loc_57jwx5qn,Circle K,MS,Long Beach,124 E Beach Blvd,30.34591900,-89.14612200,CIRCLE K
+loc_expz5p2v,Circle K,MS,Diamondhead,100 Northeast Interchange,30.37512000,-89.37750700,CIRCLE K
+loc_57kjgk8n,Circle K,MS,Waveland,803 Hwy 90,30.29938120,-89.39743213,CIRCLE K
+loc_xp6z56j6,Circle K,LA,Pearl River,63525 Hwy 1090,30.35446900,-89.74357700,CIRCLE K
+loc_k6gnpgrq,Exxon,LA,Slidell,101 S Military Rd,30.28992203,-89.71920639,EXXON
+loc_7g9jz9kq,Exxon,LA,Slidell,60545 Us Hwy 11,30.31374400,-89.77001500,EXXON
+loc_wykv2wjx,Circle K,LA,Slidell,888 Gause Blvd,30.28481716,-89.77273572,CIRCLE K
+loc_m7mnemrv,Circle K,LA,Slidell,1900 Shortcut Hwy,30.27279400,-89.75930300,CIRCLE K
+loc_m7mnempv,Circle K,LA,Slidell,61104 Airport Road,30.31773600,-89.82513500,CIRCLE K
+loc_jyxem9qe,Kangaroo Express,LA,Slidell,368 Voters Rd,30.24696300,-89.76105200,KANGAROO EXPRESS
+loc_n98m6pg5,Circle K,LA,Slidell,2018 Old Spanish Trl,30.25095332,-89.76636753,CIRCLE K
+loc_n98m6pk5,Circle K Gc 7285,LA,Covington,1229 Collins Blvd,30.48446936,-90.09340206,CIRCLE K
+loc_57kjgkmn,Circle K,LA,Mandeville,4115 Hwy. 59,30.43303585,-90.04104373,CIRCLE K
+loc_2mk5pkj9,Circle K,LA,Covington,425 Hwy 190,30.47704207,-90.10396412,CIRCLE K
+loc_xpqrgn26,Peacock Chevron,LA,Covingtom,1515 N Hwy 190,30.45216942,-90.08287955,PEACOCK CHEVRON
+loc_expz5pmv,Circle K,LA,Covington,70325 Hwy. 21,30.45071300,-90.13824400,CIRCLE K
+loc_g2n8knz7,Circle K,LA,Covington,69290 Hwy. 21,30.44056499,-90.14265148,CIRCLE K
+loc_yz62x69v,Circle K,LA,Mandeville,1948 Florida St.,30.36288000,-90.06151300,CIRCLE K
+loc_697gm755,Exxon,LA,Slidell,979 Oak Harbor Blvd,30.22553200,-89.78575500,EXXON
+loc_95q67q9y,Circle K,LA,Harvey,1601 Lapalco Blvd,29.87474489,-90.04861148,CIRCLE K
+loc_yzkezexv,Inhale Smoke & Vape,LA,Gretna,700 Terry Pkwy Ste G,29.90070779,-90.03054433,INHALE SMOKE & VAPE
+loc_697gm785,Exxon,LA,Marrero,2699 Barataria Blvd,29.85269442,-90.10907930,EXXON
+loc_wy5xyr7x,Circle K,LA,Marrero,5000 Westbank Expy,29.89519490,-90.10068148,CIRCLE K
+loc_8yvz6vk6,Exxon,LA,New Orleans,"704 HOWARD AVE ""Lee Circle""",29.94350700,-90.07317700,EXXON
+loc_exzy2jpv,Circle K,LA,New Orleans,704 Howard Ave,29.94356200,-90.07345400,CIRCLE K
+loc_m7mnemmv,Circle K,LA,Abbeville,300 Veterans Memorial Dr,29.95204400,-91.99094700,CIRCLE K
+loc_g2n8knn7,Circle K,LA,Youngsville,3900 Verot School Rd,30.10881964,-92.03319695,CIRCLE K
+loc_2m5qg8x9,2706839,LA,Youngsville,3900 Verot School Rd,30.10881964,-92.03319695,
+loc_jyjxqj7e,Circle K,LA,Youngsville,1420 Fortune Road,30.12141000,-91.99132100,CIRCLE K
+loc_2mk5pkk9,Circle K,LA,Abbeville,1811 S. State St.,29.95923400,-92.14036000,CIRCLE K
+loc_k67e65nq,Valero Corner Store,LA,New Iberia,1213 E Admiral Doyle Dr,29.98315491,-91.81525150,VALERO CORNER STORE
+loc_zz6rk66w,Circle K,LA,Lafayette,2602 Kaliste Saloom Rd,30.15613800,-92.04956900,CIRCLE K
+loc_expz5pkv,Circle K,LA,Lafayette,3332 W. Pinhook Rd,30.16393800,-91.99663100,CIRCLE K
+loc_57kjgkkn,Circle K,LA,Lafayette,3801 Ambassador Caffery Pkwy,30.17122198,-92.06606341,CIRCLE K
+loc_696q9yg5,Valero Corner Store,LA,New Iberia,2709 E Old Spanish Trl,29.98762100,-91.78130802,VALERO CORNER STORE
+loc_57jwxyvn,Circle K,LA,Lafayette,624 E Kaliste Saloom Rd,30.19678600,-92.00368400,CIRCLE K
+loc_expz5ppv,Circle K,LA,Lafayette,3201 Johnston St.,30.20290600,-92.04882300,CIRCLE K
+loc_576v7qzn,Circle K,LA,Lafayette,615 W University Ave,30.22022800,-92.02342200,CIRCLE K
+loc_n9r8grr5,Circle K,LA,Lafayette,1802 Eraste Landry Rd,30.21931900,-92.06557800,CIRCLE K
+loc_696q9yj5,Cracker Barrel Store,LA,Lafayette,724 Eraste Landry Rd,30.22547700,-92.05206400,CRACKER BARREL STORE
+loc_xpkrpmg6,Circle K,LA,Lafayette,1111 Mudd Ave,30.23137000,-92.00315000,CIRCLE K
+loc_m7mnemqv,Circle K,LA,Lafayette,1912 Ne Evangeline Thruway,30.24845100,-92.01199200,CIRCLE K
+loc_wy6kj69x,Circle K,LA,Lafayette,1700 N. University Ave.,30.25271400,-92.03617200,CIRCLE K
+loc_2mk5pky9,Circle K,LA,Scott,1806 St. Mary St.,30.24373100,-92.10576600,CIRCLE K
+loc_g2n8knm7,Circle K,LA,Lafayette,3802 Moss St,30.27332200,-92.00747100,CIRCLE K
+loc_m7mnemwv,Exxon,LA,Zachary,4444 La Hwy 19,30.64726642,-91.15042472,EXXON
+loc_expz5pev,Circle K,LA,St. Francisville,6867 Us #61,30.78578300,-91.36948100,CIRCLE K
+loc_95q67qzy,Circle K,LA,Kentwood,901 Avenue G,30.93766507,-90.52638148,CIRCLE K
+loc_xpzqemy6,Circle K,LA,Baker,14689 Plank Rd,30.58007900,-91.12733200,CIRCLE K
+loc_jyxem9ye,2706820,LA,Denham Springs,34000 Hwy 16,30.56102100,-90.95512100,
+loc_m7nxkygv,Cracker Barrel Store,LA,Denham Springs,34000 Hwy 16 & Cane Market Rd,30.56102100,-90.95512100,CRACKER BARREL STORE
+loc_2mk5pkv9,Circle K,LA,Baton Rouge,9530 Hooper Rd.,30.53554757,-91.08095435,CIRCLE K
+loc_zzrpgmvw,Circle K,LA,Baton Rouge,7997 Plank Rd,30.52125800,-91.14620500,CIRCLE K
+loc_pq6kz6gk,Circle K,LA,Denham Springs,790 Cockerham Rd,30.50103300,-90.94392100,CIRCLE K
+loc_jy52yere,Hwy 98 Tobacco Inc. Eow,MS,Mccomb,119 W Presley Blvd Ste A,31.22957900,-90.45420300,HWY 98 TOBACCO INC. EOW
+loc_jyjxqjpe,Circle K,LA,Walker,8811 Florida Blvd.,30.48390400,-90.90197000,CIRCLE K
+loc_jyxemnye,S And R Food Mart,LA,Walker,28005 Walker Rd S,30.47359600,-90.86265202,S AND R FOOD MART
+loc_xp6z56y6,Circle K,LA,Denham Springs,102 Rushing Rd W,30.45674500,-90.95747700,CIRCLE K
+loc_jyxem9ze,Circle K,LA,Denham Springs,27325 Juban Rd,30.45901499,-90.91672149,CIRCLE K
+loc_2m6zmz29,Cracker Barrel Store,LA,Denham Springs,2602 S Range Ave,30.45207300,-90.95613500,CRACKER BARREL STORE
+loc_n9r8grq5,Circle K,LA,Baton Rouge,2020 Millerville Rd.,30.44118544,-91.02444160,CIRCLE K
+loc_2mk5pke9,Circle K,LA,Denham Springs,25797 S. LA Hwy 16,30.44205800,-90.94538500,CIRCLE K
+loc_7gj2kp8q,Circle K,LA,Baton Rouge,9110 Airline Hwy,30.44246300,-91.08925700,CIRCLE K
+loc_rk6e76jq,Circle K,LA,Hammond,46011 N Puma Dr,30.51725421,-90.50121362,CIRCLE K
+loc_vm6z268m,Circle K,LA,Hammond,42315 S Morrison Blvd,30.47467900,-90.48296500,CIRCLE K
+loc_k6nmxvzq,Circle K,LA,Hammond,1920 SW Railroad Ave,30.48317970,-90.45699948,CIRCLE K
+loc_jyjxqjve,Circle K,LA,Ponchatoula,15389 Hwy. 22,30.43875400,-90.46369400,CIRCLE K
+loc_8yze8wv6,Kangaroo Express,LA,Albany,28437 St Hwy 43,30.48088610,-90.57928288,KANGAROO EXPRESS
+loc_m7nxkypv,Circle K,LA,Ponchatoula,535 E Pine St,30.44048100,-90.43442900,CIRCLE K
+loc_vmz9npem,Circle K Gc 7238,LA,Kenner,4044 Williams Blvd,30.03001300,-90.23777300,CIRCLE K
+loc_wy6kj6jx,Exxon,LA,Kenner,3451 Williams Blvd,30.01915100,-90.24005400,EXXON
+loc_vmz9npym,2705200,LA,Laplace,4300 Hwy 51,30.08698900,-90.44561000,
+loc_57kjgkgn,Circle K,LA,Kenner,3101 Loyola Dr,30.01041492,-90.26721148,CIRCLE K
+loc_n9r8grg5,Exxon,LA,Kenner,3001 Loyola Dr,30.00849492,-90.26673148,EXXON
+loc_8yze8nz6,Circle K,LA,Kenner,2100 Veterans Memorial Blvd,30.00635900,-90.23554200,CIRCLE K
+loc_pqkm9nwk,Circle K,LA,Metairie,4601 Veterans Memorial Blvd,30.00602492,-90.18617148,CIRCLE K
+loc_expz5p5v,Exxon,LA,Metairie,3530 N Causeway Blvd,30.01353492,-90.15559148,EXXON
+loc_7gj2kw2q,Valero Corner Store,LA,Laplace,647 Belle Terre Blvd,30.09189800,-90.50514800,VALERO CORNER STORE
+loc_k6nmxv7q,2700467,LA,Metairie,330 Veterans Blvd,30.00027492,-90.12643148,
+loc_n98m6p95,Circle K,LA,Destrehan,1960 Ormond Blvd,29.96914100,-90.37553500,CIRCLE K
+loc_k6gnpg7q,Circle K,LA,Gonzales,2031 W. Hwy #30,30.21022800,-90.94308400,CIRCLE K
+loc_8yze8n76,Valero Corner Store,LA,Prairieville,14001 Hwy 73,30.27136715,-90.98434562,VALERO CORNER STORE
+loc_m7vz7zkv,Runway Fuel Station,LA,Geismar,13142 Highway 73,30.25850600,-90.98885200,RUNWAY FUEL STATION
+loc_n98m65w5,Circle K,LA,Baton Rouge,14940 Airline Hwy,30.35881200,-91.00980900,CIRCLE K
+loc_8yvz6v96,Exxon,LA,Baton Rouge,18051 Old Perkins Rd E,30.34806500,-91.02659300,EXXON
+loc_7gj2kpmq,Cracker Barrel Store,LA,Baton Rouge,18149 Highland Rd,30.34864800,-91.02822200,CRACKER BARREL STORE
+loc_zz6rk68w,Circle K,LA,Baton Rouge,15940 Tiger Bend Rd.,30.38912600,-91.00797300,CIRCLE K
+loc_pqkm952k,Circle K,LA,Baton Rouge,4851 O Neal Ln,30.40790500,-91.00816700,CIRCLE K
+loc_xp6z56k6,Circle K,LA,Baton Rouge,5055 Jones Creek Rd,30.40801940,-91.01597950,CIRCLE K
+loc_vmz9nkxm,Circle K,LA,Baton Rouge,6678 Siegen Ln,30.38863456,-91.06233436,CIRCLE K
+loc_jyxem6ve,Circle K,LA,Baton Rouge,12860 Perkins Rd,30.36826134,-91.07483381,CIRCLE K
+loc_69gnzyx5,Circle K,LA,Baton Rouge,2340 S Sherwood Forest Blvd,30.43135499,-91.05744149,CIRCLE K
+loc_rkezq5jq,Circle K,LA,Baton Rouge,10391 Airline Hwy,30.41632498,-91.06892149,CIRCLE K
+loc_exzy2gmv,Circle K,LA,Baton Rouge,4415 Floynell Dr,30.40858041,-91.07347018,CIRCLE K
+loc_k6gnpg9q,Circle K,LA,Baton Rouge,5550 Bluebonnet Blvd.,30.39713800,-91.08501600,CIRCLE K
+loc_yz62x66v,Circle K,LA,Baton Rouge,9990 Bluebonnet Blvd,30.35494900,-91.11049300,CIRCLE K
+loc_95q67qqy,Circle K,LA,Baton Rouge,9320 Burbank Dr,30.35990497,-91.12473149,CIRCLE K
+loc_7g9jz97q,Exxon,LA,Baton Rouge,8885 Highland Rd,30.36909548,-91.12300659,EXXON
+loc_k6nmx5qq,Circle K,LA,Baton Rouge,5857 Essen Ln,30.39538498,-91.10895149,CIRCLE K
+loc_n9r8grn5,Circle K,LA,Port Allen,102 Lobdell Hwy #415,30.44947935,-91.24458436,CIRCLE K
+loc_k6nmxvqq,Circle K,LA,Port Allen,650 S Alexander Ave,30.44644037,-91.20996931,CIRCLE K
+loc_8yze8wk6,Circle K,LA,Baton Rouge,3289 Highland Rd,30.41858300,-91.17615300,CIRCLE K
+loc_zz6rk6yw,Circle K,LA,Baton Rouge,4245 Nicholson Dr.,30.39795746,-91.17877545,CIRCLE K
+loc_wy6kj6px,Circle K,LA,Plaquemine,23055 Hwy 1,30.29748500,-91.24134600,CIRCLE K
+loc_2mk5pk69,Exxon,LA,Baton Rouge,3373 Florida Boulevard,30.45040957,-91.15507573,EXXON
+loc_wy6kj65x,Circle K,LA,Baton Rouge,3676 Government St.,30.44413680,-91.15179647,CIRCLE K
+loc_wykv2rzx,Circle K,LA,Baton Rouge,5377 Highland Rd,30.39395498,-91.15918149,CIRCLE K
+loc_qzgmv2ey,Circle K,LA,Baton Rouge,5035 Government St,30.44462665,-91.13827362,CIRCLE K
+loc_57jwxqmn,Circle K,LA,Baton Rouge,4527 Perkins Rd,30.41664000,-91.14249200,CIRCLE K
+loc_expz5pnv,Exxon,LA,Baton Rouge,4527 Perkins Rd,30.41664000,-91.14249200,EXXON
+loc_m7mnemvv,Circle K,LA,Baton Rouge,2959 College Dr,30.42125498,-91.14014149,CIRCLE K
+loc_956r829y,Circle K,LA,Baton Rouge,7475 Jefferson Hwy,30.43331613,-91.11086420,CIRCLE K
+loc_zz8ezmew,Valero Corner Store,LA,Opelousas,719 Creswell Ln,30.51966600,-92.07838400,VALERO CORNER STORE
+loc_n9r8gry5,Circle K,LA,Lafayette,105 W. Gloria Switch Rd.,30.29516300,-92.02739000,CIRCLE K
+loc_wy5xyx2x,Valero Corner Store,LA,Franklin,1923 Main St,29.80988300,-91.51068100,VALERO CORNER STORE
+loc_qzwrz2yy,Legends Smoke And Vape Inc,LA,Leesville,2500 Mcrae St Ste B,31.11765285,-93.27435246,LEGENDS SMOKE AND VAPE INC
+loc_vmz9np9m,Circle K,LA,Leesville,1008 S. 5th Street,31.13413900,-93.26522600,CIRCLE K
+loc_xpkrprj6,Circle K,LA,Dequincy,700 E Fourth St,30.45110781,-93.42984574,CIRCLE K
+loc_7g9jz9eq,Circle K,LA,Eunice,2251 W Laurel Ave,30.49487900,-92.43955700,CIRCLE K
+loc_zzrpg9pw,2709075,LA,Lake Charles,944 Hwy 171,30.31554034,-93.19736032,
+loc_57jwxy6n,Circle K Gc,LA,Moss Bluff,944 Hwy 171 N,30.31554034,-93.19736032,CIRCLE K
+loc_n98m6p85,Valero Corner Store,LA,Jennings,1407 Elton Rd,30.23536800,-92.66357500,VALERO CORNER STORE
+loc_57kjgknn,Circle K,LA,Rayne,1325 The Blvd,30.24916300,-92.26989200,CIRCLE K
+loc_m7nxkyyv,Grab N Geaux 31,LA,Lake Charles,3999 5th Ave Ste A,30.18586900,-93.18829800,GRAB N GEAUX
+loc_k6gnpgyq,Circle K,LA,Lake Charles,107 S Jefferson Dr,30.17519484,-93.21846005,CIRCLE K
+loc_qzgmvpyy,Circle K Gc 9086,LA,Westlake,2336 Westwood Rd,30.26446700,-93.25799300,CIRCLE K
+loc_8yvz6v26,Circle K,LA,West Lake,2336 West Wood RD,30.26371201,-93.25758497,CIRCLE K
+loc_95vn52ey,Break Time Travel Plaza,LA,Vinyon,5430 Hwy 108 West,30.18344700,-93.56418000,BREAK TIME TRAVEL PLAZA
+loc_yz2yjr5v,Circle K,LA,Sulphur,4532 Hwy 27,30.17374027,-93.37590416,CIRCLE K
+loc_69gnzkr5,Orbit Valero,LA,Lake Charles,4400 lake street,30.18160500,-93.23253800,ORBIT VALERO
+loc_7gj2kwwq,Circle K Gc 9074,LA,Lake Charles,5721 Nelson Rd,30.15249100,-93.24902000,CIRCLE K
+loc_vm6z26vm,Circle K,LA,Houma,4973 Hwy 182,29.64562720,-90.68721835,CIRCLE K
+loc_rk6e766q,Circle K,LA,Morgan City,7700 La-182,29.69313800,-91.17770900,CIRCLE K
+loc_7g9jz9xq,Circle K,LA,Patterson,1100 Hwy 90 W,29.69023200,-91.30944100,CIRCLE K
+loc_jy98yv5e,Pic Way (Shell),TX,Houston,11825 Jones Rd,29.94688700,-95.58538800,PIC WAY (SHELL)
+loc_pqpr88nk,Valero Corner Store,TX,Riverside,3782B Highway 19,30.85351892,-95.40226136,VALERO CORNER STORE
+loc_n9q2zzp5,Corner Store #0541,TX,Roans Prairie,15513 Highway 30,30.58493501,-95.94343157,CORNER STORE
+loc_n98mgqz5,Hi Fi Investments LLC Dba Barracks Market,TX,College Station,3201 Holleman Drive Southsuite 100,30.56945000,-96.32487600,HI FI INVESTMENTS LLC DBA BARRACKS MARKET
+loc_qzgm68ey,Express Mart,TX,Spring,18618 Champion Forest Dr,30.03351860,-95.55568090,EXPRESS MART
+loc_pqpr886k,79 Express Mart,TX,Taylor,2207 W 2nd Street,30.56734000,-97.43227900,79 EXPRESS MART
+loc_yzke8wxv,Fastime #2,TX,Copperas Cove,802 West Ave B,31.13018600,-97.91131800,FASTIME
+loc_jy52wyje,Freshville Market #13 Eft,TX,La Grange,1335 N Jefferson St,29.91943500,-96.88167600,FRESHVILLE MARKET
+loc_g2ex99x7,Swift Mart,TX,Pflugerville,21315 N State Highway 130 Ste 300,30.49835199,-97.58065798,SWIFT MART
+loc_jy52ww2e,Snack Stop #5,TX,Pflugerville,1041 E Wells Branch Pkwy Ste 100,30.42848200,-97.63550800,SNACK STOP
+loc_wy5xnyjx,Mp Market & Eatery,TX,Manor,13801 N Fm 973 Rd,30.36310200,-97.53144400,MP MARKET & EATERY
+loc_pqpr8qzk,Mp Market & Eatery,TX,Manor,13801 N Fm 973 Rd Bldg 1,30.36310200,-97.53144400,MP MARKET & EATERY
+loc_696qejx5,Briggs Market,TX,Briggs,3583 Us 183,30.88518600,-97.92276400,BRIGGS MARKET
+loc_57jwgk7n,Texan Mart,TX,Leander,12681 Old Fm 2243,30.57547501,-97.91345160,TEXAN MART
+loc_yzke8zjv,Smart Stop #17,TX,Leander,22657 Nameless Road,30.57031501,-97.94273160,SMART STOP
+loc_576veznn,Weirdo,TX,Austin,4829 Us Highway 183 S,30.18084945,-97.68721601,WEIRDO
+loc_vmgewwgm,7 Eleven,TX,Spicewood,17000 Sweetwater Vlg,30.31953200,-98.00744600,7-ELEVEN/SPEEDWAY
+loc_xpkr22k6,Corner Store,TX,Stockdale,1003 State Highway 123 S,29.22487479,-97.95564160,CORNER STORE
+loc_g2ex99m7,Rodeo Travel Center # 5,TX,Seguin,1631 N State Highway 123,29.58708400,-97.94351200,RODEO TRAVEL CENTER
+loc_xpkr2g66,Corner Store,TX,Boerne,31700 Ih 10 W,29.75598488,-98.70491162,CORNER STORE
+loc_yzke8z8v,TXB,TX,Eagle Pass,2196 El Indio Hwy,28.69595470,-100.48600165,TXB
+loc_7gj2z9yq,Bucks Food & Fuel,TX,Marble Falls,8201 W Fm 1431,30.60517100,-98.37139000,BUCKS FOOD & FUEL
+loc_m7vz88yv,Ranchos,TX,Round Mountain,160 Morning Dew Dr,30.46026900,-98.32931600,RANCHOS
+loc_yz2yxp8v,Fuelbee,TX,San Antonio,635 S Frio St,29.42037455,-98.50464278,FUELBEE
+loc_wy5xnyqx,Corner Store #1507,TX,Laredo,4418 State Highway 359,27.49765451,-99.44828163,CORNER STORE
+loc_pq5re2mk,Mullethead Outfitters,FL,St James City,10191 Stringfellow Rd Suite 3,26.60821366,-82.11680477,MULLETHEAD OUTFITTERS
+loc_pqprqxyk,Ellenton Fine Cigars,FL,Ellenton,7210 Us 301,27.53520700,-82.49155200,ELLENTON FINE CIGARS
+loc_qzgmvyyy,Kwik Stop,FL,Tampa,6106 S Westshore Blvd,27.88008246,-82.52679536,KWIK STOP
+loc_k6nmx6pq,Mz Food Store & Deli,FL,Tampa,5247 S Macdill Ave,27.88735100,-82.49425000,MZ FOOD STORE & DELI
+loc_k6nmxzkq,Rainbow food store,FL,Valrico,4322 bell shoals rd,27.87496300,-82.26882100,RAINBOW FOOD STORE

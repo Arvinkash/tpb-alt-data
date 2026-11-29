@@ -1,0 +1,44 @@
+key,name,state,city,street,in_stock,chain
+/arkansas/pine-bluff/2901-s-hazel-st,SUPER MART HAZEL  LLC,AR,Pine Bluff,2901 S HAZEL ST,Y,SUPER MART HAZEL LLC
+/arizona/peoria/24650-n-lake-pleasant-pkwy,BEVMO! #86,AZ,Peoria,24650 N LAKE PLEASANT PKWY,N,BEVMO!
+/arizona/scottsdale/7129-e-shea-blvd,BEVMO! #87,AZ,Scottsdale,7129 E SHEA BLVD,Y,BEVMO!
+/california/el-cajon/660-s-magnolia-ave,NICK'S LIQUOR(CLOSED),CA,El Cajon,660 S MAGNOLIA AVE,N,NICK'S LIQUOR(CLOSED)
+/california/friant/17822-friant-rd,FRIANT DEPOT SHELL,CA,Friant,17822 FRIANT RD,Y,FRIANT DEPOT SHELL
+/california/goshen/30900-camp-dr,GOSHEN SUPERMARKET        (BD),CA,Goshen,30900 CAMP DR,N,GOSHEN SUPERMARKET (BD)
+/california/jamestown/11405-jacksonville-rd,MOCCASIN POINT MARINA LP,CA,Jamestown,11405 JACKSONVILLE RD,N,MOCCASIN POINT MARINA LP
+/california/julian/2117-main-st,JACK'S GROCERY,CA,Julian,2117 MAIN ST,N,JACK'S GROCERY
+/california/lake-forest/23635-el-toro-rd,BEVMO! #84,CA,Lake Forest,23635 EL TORO RD,N,BEVMO!
+/california/marysville/28-e-12th-st,SUPER QUICK LIQUORS,CA,Marysville,28 E 12TH ST,N,SUPER QUICK LIQUORS
+/california/oroville/1-alverda-dr,FEATHER FALLS SMOKE SHOP,CA,Oroville,1 ALVERDA DR,N,FEATHER FALLS SMOKE SHOP
+/california/redding/18135-clear-creek-rd,EAGLE LAKE RV PARK,CA,Redding,18135 CLEAR CREEK RD,N,EAGLE LAKE RV PARK
+/california/san-diego/1879-palm-ave,FARM FRESH MARKET,CA,San Diego,1879 PALM AVE,N,FARM FRESH MARKET
+/california/san-francisco/1098-howard-st,TONY BALONEYS,CA,San Francisco,1098 HOWARD ST,N,TONY BALONEYS
+/california/san-francisco/600-post-st,TOWN & COUNTRY MARKET,CA,San Francisco,600 POST ST,Y,TOWN & COUNTRY MARKET
+/california/san-francisco/ciba-group-llc-9am-10pm,NOE HILL MARKET,CA,San Francisco,CIBA GROUP LLC 9AM 10PM,N,NOE HILL MARKET
+/california/santa-ana/1216-w-1st-st,SANTA ANA FOOD MRKT,CA,Santa Ana,1216 W 1ST ST,N,SANTA ANA FOOD MRKT
+/california/susanville/472-425-buffum-ln,LEAVITT LAKE MARKET    (BD)  (EF,CA,Susanville,472-425 BUFFUM LN,Y,LEAVITT LAKE MARKET (BD) (EF
+/california/visalia/28809-road-156,CASA BLANCA MARKET,CA,Visalia,28809 ROAD 156,N,CASA BLANCA MARKET
+/california/westminster/14511-brookhurst-st,SOUTHBAY GAS CORPORATION,CA,Westminster,14511 BROOKHURST ST,N,SOUTHBAY GAS CORPORATION
+/georgia/decatur/3584-wesley-chapel-rd,WALGREENS E697,GA,Decatur,3584 WESLEY CHAPEL RD,Y,WALGREENS
+/illinois/chicago/1301-w-hollywood-ave,HOLLYWOOD SPIRITS       00050458,IL,Chicago,1301 W HOLLYWOOD AVE,N,HOLLYWOOD SPIRITS
+/kentucky/dunmor/11061-us-highway-431-s,WAYNE'S PLACE MAHAKAL24 INC,KY,Dunmor,11061 US HIGHWAY 431 S,N,WAYNE'S PLACE MAHAKAL24 INC
+/michigan/grand-rapids/1559-michigan-st-ne,GRAPEVINE WINE & DELI,MI,Grand Rapids,1559 MICHIGAN ST NE,N,GRAPEVINE WINE & DELI
+/minnesota/east-bethel/23733-highway-65-ne,BETHEL LIQUOR  LLC,MN,East Bethel,23733 HIGHWAY 65 NE,Y,BETHEL LIQUOR LLC
+/minnesota/marshall/2687-county-road-8,D'S LIQUOR & TOBACCO-MARSHALL,MN,Marshall,2687 COUNTY ROAD 8,Y,D'S LIQUOR & TOBACCO-MARSHALL
+/missouri/kansas-city/1414-e-27th-st,WELCOME HOUSE,MO,Kansas City,1414 E 27TH ST,N,WELCOME HOUSE
+/mississippi/florence/1451-highway-469-s,BRIDGES QUICKIE #1             D,MS,Florence,1451 HIGHWAY 469 S,N,BRIDGES QUICKIE
+/mississippi/houston/101-n-pontotoc-st,HOUSTON EXPRESS LLC   EOW,MS,Houston,101 N PONTOTOC ST,N,HOUSTON EXPRESS LLC EOW
+/new-jersey/freehold/113-throckmorton-st,WAHO CONVENIENCE,NJ,Freehold,113 THROCKMORTON ST,N,WAHO CONVENIENCE
+/new-york/lisbon/county-rte-28,MORGAN'S AUTO,NY,Lisbon,COUNTY RTE 28,Y,MORGAN'S AUTO
+/new-york/massapequa-park/1048-park-blvd,CLARK NEWS INC,NY,Massapequa Park,1048 PARK BLVD,N,CLARK NEWS INC
+/new-york/new-york/281-meacham-ave,SUPER VALUE NYC,NY,New York,281 MEACHAM AVE,Y,SUPER VALUE NYC
+/oklahoma/fort-cobb/2732-sunset-bay-dr,SUNSET COVE MARINA,OK,Fort Cobb,2732 SUNSET BAY DR,Y,SUNSET COVE MARINA
+/oklahoma/norman/13801-marina-rd,LITTLE RIVER MARINA,OK,Norman,13801 MARINA RD,N,LITTLE RIVER MARINA
+/south-carolina/cross/139-canal-landing-rd,CANAL LAKES FISH CAMP,SC,Cross,139 CANAL LANDING RD,N,CANAL LAKES FISH CAMP
+/tennessee/fayetteville/1604-huntsville-hwy,#LIQUOR LOCKER,TN,Fayetteville,1604 HUNTSVILLE HWY,N,
+/tennessee/memphis/1-mina-ave,DINESH KUMAR,TN,Memphis,1 MINA AVE,N,DINESH KUMAR
+/texas/houston/1001-fannin-st-ste-m170,GLAMOUR'S VARIETY,TX,Houston,1001 FANNIN ST STE M170,Y,GLAMOUR'S VARIETY
+/texas/houston/1100-louisiana-st-ste-87,PIER NEWSTAND,TX,Houston,1100 LOUISIANA ST STE 87,Y,PIER NEWSTAND
+/texas/houston/300-clay-st-ste-301,GATEWAY NEWSTAND,TX,Houston,300 CLAY ST STE 301,Y,GATEWAY NEWSTAND
+/texas/trinity/1075-marina-dr,OUTBACK CAMPGROUND AND MARINA,TX,Trinity,1075 MARINA DR,N,OUTBACK CAMPGROUND AND MARINA
+/wisconsin/madison/902-e-johnson-st,MADISON FOOD MART INC,WI,Madison,902 E JOHNSON ST,Y,MADISON FOOD MART INC
