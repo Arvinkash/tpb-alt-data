@@ -1,12 +1,14 @@
-# Store saturation model - method note
-County-level model of how far FRE and ALP store counts can grow. Penetration is a brand's core-channel stores divided by
-core outlets (convenience/gas + tobacco/vape, Overture universe, Nov 6 2026). We fit logit penetration by weighted least
-squares on counties with at least 20 core outlets in the most-penetrated states (TN, KY, AR, MT, NE), using outlet
-density per square mile, outlets per capita and log population, then predict a ceiling for every county (never below its
-current level). Flavor-ban states (CA, MA) get the brand's observed ban/non-ban penetration ratio
-(FRE 0.81, ALP 0.48). Whitespace is ceiling x outlets minus current stores.
-Non-core listings (drug, grocery, liquor; mostly Walgreens for FRE) are held at Nov 6 levels. Outlet-level chain flags were
-not in the shared data, so chain share is not a feature. Backtest: fit on Nov 6 only, ranked 3,132 counties by
-predicted ALP whitespace, and checked where the 1,467 ALP stores added since Nov 6 landed (1 could not be
-placed in a county). Caveats: the ceiling assumes other states can reach mature-state penetration at equal density;
-the Overture universe misses ~29% of TPB stores, which were added back as outlets; three weeks of adds is a short test.
+# Saturation model (outlet level) - method note
+Data: Nov 6 2026 outlet universe (447,234 outlets; 236,412 core = convenience/gas + tobacco/vape), FRE/ALP flags updated
+to the Nov 28 locator (1,683 FRE and 1,269 ALP stores added since Nov 6; those
+not matching an outlet are added as new core outlets). Ceiling: logistic model of whether a core outlet carries the brand,
+fit on mature states (TN, KY, AR, MT, NE) with outlet channel, chain size, county density / outlets per capita /
+population / chain share / tobacco-vape share, and distance to the nearest brand store (set to the mature-state median when
+predicting, i.e. "if covered like a mature state"). County ceiling = sum of outlet probabilities (expected carriers at maturity), floored at the county's current stores. Flavor-ban states
+(CA, MA) are scaled by the observed ban/non-ban ratio. Non-core channels are held at today's stores.
+The model's FY30E store rows are on a Nielsen basis; locator/Nielsen was 1.19x for ALP in Q2'26 and ~2x for FRE in Nov,
+so ceilings are also shown divided by 1.2 and 2.0. Backtest: a propensity model fit on Nov 6 flags only (adds outlet-level
+FRE presence/in-stock, the chain's ALP rate elsewhere and county ALP penetration, both leave-one-out) scores every
+un-carried Nov 6 core outlet; we report the share of actual ALP adds since Nov 6 in the top 10% / 25% of scores. No
+parameters were chosen by looking at the test. Caveats: 3 weeks of adds; locator listings are not sales; ~29% of TPB
+stores were missing from Overture and were imputed (channel/geo); chain names come from Overture and are not cleaned.

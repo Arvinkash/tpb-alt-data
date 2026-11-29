@@ -1,0 +1,3 @@
+score,candidates,adds_among_candidates,share_of_adds_top10%,lift_top10%,share_of_adds_top25%,lift_top25%,note
+propensity model (Nov 6 data),209948,137,0.124,1.2,0.489,2.0,target = un-carried Nov 6 outlets that gained ALP; new ALP ids at outlets already carrying ALP are re-listings and excluded; 85 ALP stores with no Nov 6 outlet cannot be scored
+random,209948,137,0.1,1.0,0.25,1.0,target = un-carried Nov 6 outlets that gained ALP; new ALP ids at outlets already carrying ALP are re-listings and excluded; 85 ALP stores with no Nov 6 outlet cannot be scored

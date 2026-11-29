@@ -1,0 +1,42 @@
+Rows: 447,234 (expected 447,234)
+Columns (24): outlet_id, source, tpb_status, fre_in_stock, name, chain, channel, core, street, city, state, zip, lat, lon, place_geoid, place_name, county_fips, county_name, cbsa_code, cbsa_name, tpb_location_ids, match_rule, channel_source, geo_source
+Core outlets: 236,412 (expected 236,412)
+Duplicate outlet_id: 0
+Missing lat/lon: 3, missing county_fips: 5
+
+Channel mix (outlets / FRE / ALP / Both):
+                 outlets    fre    alp   both   core
+channel                                             
+convenience_gas   197188  54594  21625  14944   True
+grocery            82103   3199   1182    783  False
+dollar_discount    54061    199    342     67  False
+tobacco_vape       39224   7464   4839   3032   True
+liquor             37979   2537   1424    760  False
+drug               36679   6020     84     46  False
+
+Source: {'Overture universe': 423097, 'Added: FRE/ALP store not in universe': 24137}
+channel_source: {'universe': 423097, 'chain lookup': 10458, 'default (c-store)': 9424, 'name keyword': 4255}
+geo_source: {'universe': 423097, 'nearest outlet in same state': 22544, 'nearest outlet >2 km: county/CBSA only': 1588, nan: 5}
+
+Outlets carrying a TPB location id: 83,877; location ids linked: 84,395 of 83,877 in the Nov 6 file
+Location ids not found in Nov 6 file: 518
+Nov 6 location ids with no outlet: 0
+Status agrees with Nov 6 file: 99.39% of linked ids
+FRE in-stock agrees (where FRE): 100.00%
+Universe totals FRE 74,013 / ALP 29,496 / in stock 49,367 vs Nov 6 file 74,013 / 29,496 / 49,367
+
+Today's locator (Nov 28) matched to outlets:
+  fre_today: 75,653
+  alp_today: 30,565
+  fre_today_via_nov_link: 73,970
+  alp_today_via_nov_link: 29,296
+  fre_new_since_nov6: 1,683
+  fre_new_matched_addr: 1,086
+  fre_new_matched_50m: 242
+  fre_new_unmatched: 355
+  alp_new_since_nov6: 1,269
+  alp_new_matched_addr: 1,025
+  alp_new_matched_50m: 159
+  alp_new_unmatched: 85
+  outlets_fre_now: 75,289
+  outlets_alp_now: 29,706

@@ -1,197 +1,210 @@
 """
-Store saturation model + backtest (FRE, ALP, TPB = FRE or ALP), US county level.
+Store saturation model, outlet-level backtest and chain whitespace (FRE, ALP).
 
-Inputs (all already in the repo; reference/ is read-only and never modified):
-  reference/alt_data/part1/TPB_Penetration_2026-11-06.xlsx  'By County'  core outlets (Overture convenience/gas +
-      tobacco/vape) and core-channel FRE / ALP / TPB store counts per county, Nov 6 2026
-  reference/alt_data/part2/tpb_store_overlap_2026-11-06.csv store-level Nov 6 file (coords, nearest-rival distances)
-  data/locator/alp/adds_vs_nov6_*.csv                         actual ALP adds since Nov 6 (backtest target)
-  data/locator/{fre,alp}/<latest>.csv                         today's listings (for "today" counts)
-  reference/model/TPB_Final_Pitch_MODL_V2.xlsx 'Revenue Build' FY30E store counts (read only)
-  Census: 2023 cartographic county boundaries (downloaded, cached in data/saturation/_geo/) and ACS 2022 county population.
+Inputs (reference/ is read-only; never modified, never committed):
+  reference/alt_data/tpb_universe_outlets_2026-11-06_csv.gz  447,234 outlets, six channels, Nov 6 FRE/ALP flags
+  reference/alt_data/part2/tpb_store_overlap_2026-11-06.csv  links outlets to locator keys (via scrapers.universe)
+  data/locator/{fre,alp}/<latest>.csv                         today's locator -> today's flags (scrapers.universe)
+  reference/model/TPB_Final_Pitch_MODL_V2.xlsx 'Revenue Build' FY30E store counts (rows 81 FRE, 48 ALP)
+  Census ACS 2022 county population; data/manual/flavor_bans.csv
 
-Method
-  penetration p = brand core stores / core outlets.  Fit logit(p) by weighted least squares (weights = core outlets)
-  on counties in "mature" states (top decile of states by TPB core penetration) with >= 20 core outlets.
-  Features: log outlets per sq mi, log outlets per 1,000 people, log population.  Ceiling = max(predicted, current).
-  Flavor-ban states (data/manual/flavor_bans.csv) cannot be fit from mature states (none have bans), so their ceiling
-  is scaled by the brand's observed ban-state / non-ban penetration ratio.  Whitespace = ceiling x outlets - stores.
-  Not available in the reference data: outlet-level chain vs independent flags (only county totals were shared).
-  Distance to nearest FRE/ALP store is not used for the ceiling (it reflects current coverage, not potential);
-  it is used in the backtest's second score.
-Backtest: everything above is fit on Nov 6 data only; rank counties by predicted ALP whitespace and check what share of
-  actual ALP adds since Nov 6 fall in the top 10% / 25% of counties, against naive rankings.
+1. CEILING (core outlets = convenience/gas + tobacco/vape).  Logistic model of P(outlet carries brand) fit on core
+   outlets in mature states (top decile of states by TPB core penetration, Nov 6), using today's flags.  Features:
+   outlet channel (tobacco/vape vs c-store), chain size (independent / 2-49 outlets / 50+ nationally), county outlet
+   density, outlets per 1,000 people, log population, county chain share, county tobacco/vape share, and distance to the
+   nearest store of the brand.  For the ceiling, distance is set to the mature-state median (a "covered like a mature
+   state" counterfactual).  Outlet ceiling = max(predicted p, 1 if carried); flavor-ban states scaled by the brand's
+   observed ban/non-ban penetration ratio.  Non-core channels (drug, grocery, liquor, dollar) held at today's stores.
+2. BACKTEST (ALP).  Propensity model fit on ALL core outlets with Nov 6 flags only (carried vs not), same features plus
+   FRE carried / FRE in stock at the outlet, the chain's ALP rate elsewhere (leave-one-out), and county ALP penetration.
+   Scored on un-carried Nov 6 core outlets; target = ALP added since Nov 6 (matched to the outlet).  Not tuned to the test.
+3. CHAIN WHITESPACE.  30 largest chains by outlets: FRE / ALP stores today, penetration, ALP whitespace = outlets
+   carrying FRE but not ALP.
 
 Run:  python -m scrapers.saturation_model
-Output: data/saturation/{ceiling_by_state,whitespace_by_state,county_model,backtest}.csv, method_note.md
+Out:  data/saturation/{national_ceiling,ceiling_by_state,backtest_outlet,coefficients}.csv, method_note.md
+      data/whitespace/chain_whitespace.csv
 """
-import glob, io, math, os, zipfile
-import numpy as np, pandas as pd, requests, shapefile
-from shapely.geometry import shape, Point
-from shapely.strtree import STRtree
+import os
+import numpy as np, pandas as pd, openpyxl
+from sklearn.linear_model import LogisticRegression
+from sklearn.neighbors import BallTree
 from .common import DATA, ROOT, get
-from .alp_locator import norm_state
+from .universe import load, today_flags
 
-REF = ROOT / "reference"
-OUT = DATA / "saturation"; GEO = OUT / "_geo"
-TIGER = "https://www2.census.gov/geo/tiger/GENZ2023/shp/cb_2023_us_county_20m.zip"
-MIN_CORE = 20
+OUT = DATA / "saturation"; WS = DATA / "whitespace"
+R = 6371.0  # km
 
-def counties():
-    GEO.mkdir(parents=True, exist_ok=True)
-    z = GEO / "county.zip"
-    if not z.exists(): z.write_bytes(get(TIGER, timeout=120).content)
-    zf = zipfile.ZipFile(z); base = [n[:-4] for n in zf.namelist() if n.endswith(".shp")][0]
-    r = shapefile.Reader(shp=io.BytesIO(zf.read(base + ".shp")), dbf=io.BytesIO(zf.read(base + ".dbf")),
-                         shx=io.BytesIO(zf.read(base + ".shx")))
-    geoms, rows = [], []
-    for sr in r.iterShapeRecords():
-        d = sr.record.as_dict(); geoms.append(shape(sr.shape.__geo_interface__))
-        rows.append({"fips": d["GEOID"], "aland_sqmi": d["ALAND"] / 2.59e6})
-    return geoms, pd.DataFrame(rows)
-
-def assign(lat, lon, geoms, fips, tree):
-    out = []
-    for la, lo in zip(lat, lon):
-        if pd.isna(la) or pd.isna(lo): out.append(None); continue
-        p = Point(float(lo), float(la)); hit = None
-        for i in tree.query(p):
-            if geoms[i].contains(p): hit = fips[i]; break
-        out.append(hit)
-    return out
+def dist_to(points_lat, points_lon, ref_lat, ref_lon, exclude_self=False):
+    ref = np.radians(np.column_stack([ref_lat, ref_lon])); q = np.radians(np.column_stack([points_lat, points_lon]))
+    k = 2 if exclude_self else 1
+    d, _ = BallTree(ref, metric="haversine").query(q, k=k)
+    return d[:, k - 1] * R * 0.621371  # miles
 
 def population():
-    key = os.getenv("CENSUS_API_KEY")
-    js = get("https://api.census.gov/data/2022/acs/acs5", params={"get": "B01003_001E", "for": "county:*", "key": key}).json()
-    d = pd.DataFrame(js[1:], columns=js[0]); d["fips"] = d.state + d.county
-    return d.assign(pop=d.B01003_001E.astype(float))[["fips", "pop"]]
+    js = get("https://api.census.gov/data/2022/acs/acs5", params={"get": "B01003_001E,NAME", "for": "county:*",
+             "key": os.getenv("CENSUS_API_KEY")}).json()
+    d = pd.DataFrame(js[1:], columns=js[0]); d["county_fips"] = d.state + d.county
+    return d.assign(pop=d.B01003_001E.astype(float))[["county_fips", "pop"]]
 
-def wls(X, y, w):
-    W = np.sqrt(w)[:, None]
-    beta, *_ = np.linalg.lstsq(X * W, y * W[:, 0], rcond=None)
-    return beta
+def features(c, brand_flag, county):
+    """Outlet feature matrix for core outlets c (DataFrame) given the brand carry flag used for distances."""
+    X = pd.DataFrame(index=c.index)
+    X["tobacco_vape"] = (c.channel == "tobacco_vape").astype(int)
+    X["chain_small"] = c.chain_size.between(2, 49).astype(int)
+    X["chain_large"] = (c.chain_size >= 50).astype(int)
+    cc = c[["county_fips"]].merge(county, on="county_fips", how="left").set_index(c.index)
+    for f in ["x_density", "x_percap", "x_logpop", "chain_share", "tv_share"]:
+        X[f] = cc[f].fillna(county[f].median())
+    carried = c[brand_flag].values
+    d = np.full(len(c), 50.0); ok = c.lat.notna().values
+    ref = c[carried & ok]
+    d_all = dist_to(c.lat[ok], c.lon[ok], ref.lat, ref.lon)
+    d_self = dist_to(c.lat[ok & carried], c.lon[ok & carried], ref.lat, ref.lon, exclude_self=True)
+    d[ok] = d_all; d[ok & carried] = d_self
+    X["log_dist"] = np.log1p(np.minimum(d, 50))
+    return X
 
 def main():
-    OUT.mkdir(parents=True, exist_ok=True)
-    cty = pd.read_excel(REF / "alt_data/part1/TPB_Penetration_2026-11-06.xlsx", sheet_name="By County", header=7, dtype={"County FIPS": str})
-    cty = cty.rename(columns={"County FIPS": "fips", "Core outlets": "core", "FRE": "fre", "ALP": "alp", "TPB (FRE or ALP)": "tpb", "State": "state", "County": "county"})
-    cty = cty[cty.fips.str.fullmatch(r"\d{5}", na=False)][["fips", "county", "state", "core", "fre", "alp", "tpb"]]
-    for c in ["core", "fre", "alp", "tpb"]: cty[c] = pd.to_numeric(cty[c], errors="coerce").fillna(0)
-    geoms, gdf = counties(); fips = gdf.fips.tolist(); tree = STRtree(geoms)
-    cty = cty.merge(gdf, on="fips", how="left").merge(population(), on="fips", how="left")
+    OUT.mkdir(parents=True, exist_ok=True); WS.mkdir(parents=True, exist_ok=True)
+    u0 = load()
+    u, st = today_flags(u0)
+    u["fre_nov"] = u.tpb_status.isin(["FRE only", "Both"]); u["alp_nov"] = u.tpb_status.isin(["ALP only", "Both"])
+    u["fre_in_stock_nov"] = u.fre_in_stock.eq("Y")
+    u["chain_size"] = u.groupby("chain").outlet_id.transform("size").where(u.chain.notna(), 1).fillna(1)
+    core = u[u.core].copy()
+    # county features from the outlet universe
+    pop = population()
+    county = core.groupby("county_fips").agg(core_n=("outlet_id", "size"), chain_share=("chain", lambda s: s.notna().mean()),
+                                              tv_share=("channel", lambda s: (s == "tobacco_vape").mean()),
+                                              alp_pen_nov=("alp_nov", "mean")).reset_index()
+    # land area from Census county boundaries cached by the earlier county model
+    import zipfile, io, shapefile
+    zf = zipfile.ZipFile(OUT / "_geo/county.zip"); base = [n[:-4] for n in zf.namelist() if n.endswith(".shp")][0]
+    rd = shapefile.Reader(dbf=io.BytesIO(zf.read(base + ".dbf")))
+    land = pd.DataFrame([{"county_fips": r["GEOID"], "sqmi": r["ALAND"] / 2.59e6} for r in rd.records()])
+    county = county.merge(land, on="county_fips", how="left").merge(pop, on="county_fips", how="left")
+    county["x_density"] = np.log((county.core_n + 1) / county.sqmi.clip(lower=1))
+    county["x_percap"] = np.log((county.core_n + 1) / (county["pop"].clip(lower=100) / 1000))
+    county["x_logpop"] = np.log(county["pop"].clip(lower=100))
     bans = set(pd.read_csv(DATA / "manual/flavor_bans.csv").query("covers_pouches == 'yes'").state)
-    cty["ban"] = cty.state.isin(bans)
+    core["ban"] = core.state.isin(bans)
+    stp = core.assign(tpb=core.fre_nov | core.alp_nov).groupby("state").agg(n=("tpb", "size"), pen=("tpb", "mean"))
+    stp = stp[stp.n >= 500]
+    mature = stp.pen.sort_values(ascending=False).head(max(3, round(len(stp) * 0.10))).index.tolist()
 
-    # store-level Nov 6 file -> county; distance features (used in backtest score 2)
-    nov = pd.read_csv(REF / "alt_data/part2/tpb_store_overlap_2026-11-06.csv", dtype=str)
-    for c in ["map_lat", "map_lon", "nearest_alp_mi"]: nov[c] = pd.to_numeric(nov[c], errors="coerce")
-    nov["fips"] = assign(nov.map_lat, nov.map_lon, geoms, fips, tree)
-    fre_only = nov[nov.status == "FRE only"]
-    fo = fre_only.groupby("fips").agg(fre_only=("location_id", "size"), fre_only_far=("nearest_alp_mi", lambda s: int((s > 2).sum())))
-    cty = cty.merge(fo, on="fips", how="left").fillna({"fre_only": 0, "fre_only_far": 0})
-
-    # features
-    cty["x_density"] = np.log((cty.core + 1) / cty.aland_sqmi.clip(lower=1))
-    cty["x_percap"] = np.log((cty.core + 1) / (cty["pop"].clip(lower=100) / 1000))
-    cty["x_logpop"] = np.log(cty["pop"].clip(lower=100))
-    feats = ["x_density", "x_percap", "x_logpop"]
-    st = cty.groupby("state")[["core", "tpb"]].sum(); st["pen"] = st.tpb / st.core
-    st = st[st.core >= 500]
-    mature = st.pen.sort_values(ascending=False).head(max(3, round(len(st) * 0.10))).index.tolist()
-    train = cty[cty.state.isin(mature) & (cty.core >= MIN_CORE)].dropna(subset=feats)
-    rep = cty.dropna(subset=feats).copy()
-    X_all = np.column_stack([np.ones(len(rep))] + [rep[f] for f in feats])
-    coefs = {}
-    for b in ["fre", "alp", "tpb"]:
-        y = np.log((train[b] + 0.5) / (train.core - train[b] + 0.5))
-        beta = wls(np.column_stack([np.ones(len(train))] + [train[f] for f in feats]), y.values, train.core.values)
-        coefs[b] = beta
-        pred = 1 / (1 + np.exp(-(X_all @ beta)))
-        nonban = rep[~rep.ban]; banr = rep[rep.ban]
-        ratio = (banr[b].sum() / banr.core.sum()) / (nonban[b].sum() / nonban.core.sum()) if len(banr) else 1
-        pred = np.where(rep.ban, pred * ratio, pred)
-        cur = rep[b] / rep.core.clip(lower=1)
-        rep[f"{b}_ceiling_pen"] = np.maximum(pred, cur)
-        rep[f"{b}_ceiling"] = rep[f"{b}_ceiling_pen"] * rep.core
-        rep[f"{b}_whitespace"] = (rep[f"{b}_ceiling"] - rep[b]).clip(lower=0)
-        coefs[b + "_ban_ratio"] = ratio
-    rep.to_csv(OUT / "county_model.csv", index=False)
-
-    # by state
-    agg = {c: "sum" for c in ["core", "fre", "alp", "tpb", "fre_ceiling", "alp_ceiling", "tpb_ceiling",
-                              "fre_whitespace", "alp_whitespace", "tpb_whitespace"]}
-    bys = rep.groupby("state").agg(agg)
-    for b in ["fre", "alp", "tpb"]:
-        bys[f"{b}_pen_now"] = bys[b] / bys.core; bys[f"{b}_pen_ceiling"] = bys[f"{b}_ceiling"] / bys.core
-    bys[[c for c in bys.columns if "pen" in c or c in ["core", "fre_ceiling", "alp_ceiling", "tpb_ceiling"]]].round(3) \
-        .sort_values("tpb_ceiling", ascending=False).to_csv(OUT / "ceiling_by_state.csv")
-    bys[["core", "fre", "alp", "tpb", "fre_whitespace", "alp_whitespace", "tpb_whitespace"]].round(0) \
-        .sort_values("tpb_whitespace", ascending=False).to_csv(OUT / "whitespace_by_state.csv")
-
-    # national: core-channel ceiling, plus today's non-core listings held flat, vs today and the model's FY30
-    import openpyxl
-    rb = openpyxl.load_workbook(REF / "model/TPB_Final_Pitch_MODL_V2.xlsx", read_only=True, data_only=True)["Revenue Build"]
-    r = {i + 1: row for i, row in enumerate(rb.iter_rows(min_row=1, max_row=90, values_only=True))}
-    fy30 = {"FRE": r[81][38], "ALP": r[48][38]}
-    today = {"FRE": len(pd.read_csv(sorted(glob.glob(str(DATA / "locator/fre/20*.csv")))[-1], usecols=["location_id"])),
-             "ALP": len(pd.read_csv(sorted(glob.glob(str(DATA / "locator/alp/20*.csv")))[-1], usecols=["location_id"]))}
-    nov_all = {"FRE": int(nov.fre_url.notna().sum()), "ALP": int(nov.alp_store_id.notna().sum())}
-    nat = []
-    for B, b in [("FRE", "fre"), ("ALP", "alp")]:
-        core_now = rep[b].sum(); noncore = nov_all[B] - core_now
-        ceil_all = rep[f"{b}_ceiling"].sum() + noncore
-        nat.append({"brand": B, "core_stores_nov6": int(core_now), "core_ceiling": int(rep[f"{b}_ceiling"].sum()),
-                    "core_whitespace": int(rep[f"{b}_whitespace"].sum()), "noncore_listings_nov6": int(noncore),
-                    "all_channel_ceiling": int(ceil_all), "listings_today": today[B], "model_FY30E": int(round(fy30[B])),
-                    "FY30E_vs_ceiling": round(fy30[B] / ceil_all, 2), "today_vs_ceiling": round(today[B] / ceil_all, 2)})
+    # ---------------- 1. ceiling (today's flags)
+    coef_rows, nat, by_state = [], [], []
+    fy = openpyxl.load_workbook(ROOT / "reference/model/TPB_Final_Pitch_MODL_V2.xlsx", read_only=True, data_only=True)["Revenue Build"]
+    rr = {i + 1: r for i, r in enumerate(fy.iter_rows(min_row=1, max_row=90, values_only=True))}
+    fy30 = {"FRE": rr[81][38], "ALP": rr[48][38]}
+    # today's stores = outlets carrying the brand (re-listed duplicates collapse onto one outlet)
+    listings_today = {"FRE": st["outlets_fre_now"], "ALP": st["outlets_alp_now"]}
+    for B, flag in [("FRE", "fre_now"), ("ALP", "alp_now")]:
+        X = features(core, flag, county)
+        y = core[flag].astype(int)
+        tr = core.state.isin(mature)
+        m = LogisticRegression(max_iter=2000, C=1.0).fit(X[tr], y[tr])
+        coef_rows += [{"model": f"ceiling_{B}", "feature": f, "coef": round(c, 3)} for f, c in zip(X.columns, m.coef_[0])]
+        Xc = X.copy(); Xc["log_dist"] = X.loc[tr, "log_dist"].median()  # covered like a mature state
+        p = m.predict_proba(Xc)[:, 1]
+        nb, bb = core[~core.ban], core[core.ban]
+        ratio = bb[flag].mean() / nb[flag].mean() if len(bb) else 1.0
+        p = np.where(core.ban, p * ratio, p)
+        core[f"{B}_p"] = p
+        # county ceiling = expected carriers at maturity, never below current stores (no double counting)
+        cc = core.assign(_y=y.values).groupby(core.county_fips.fillna("NA")).agg(p=(f"{B}_p", "sum"), y=("_y", "sum"))
+        cc["ceil"] = np.maximum(cc.p, cc.y)
+        scale = (cc.ceil / cc.p.where(cc.p > 0)).fillna(1.0)
+        core[f"{B}_ceil"] = core[f"{B}_p"] * core.county_fips.fillna("NA").map(scale).values
+        noncore_now = int(u[~u.core][flag].sum())
+        ceil_all = cc.ceil.sum() + noncore_now
+        mature_check = (core.loc[tr, f"{B}_ceil"].sum(), int(y[tr].sum()))
+        print(f"{B}: mature-state core ceiling {mature_check[0]:,.0f} vs actual {mature_check[1]:,} stores (sanity: should be close)")
+        nat.append({"brand": B, "core_stores_today": int(y.sum()), "core_ceiling": int(cc.ceil.sum()), "core_pen_today": round(y.mean(), 3), "core_pen_ceiling": round(cc.ceil.sum() / len(core), 3),
+                    "noncore_stores_today (held)": noncore_now, "ceiling_all_channels": int(ceil_all),
+                    "stores_today (outlets carrying)": listings_today[B], "today_vs_ceiling": round(listings_today[B] / ceil_all, 2),
+                    "ceiling / 1.2 (Nielsen basis)": int(ceil_all / 1.2), "ceiling / 2.0 (Nielsen basis)": int(ceil_all / 2.0),
+                    "model_FY30E (Nielsen basis)": int(round(fy30[B])),
+                    "FY30E / (ceiling/1.2)": round(fy30[B] / (ceil_all / 1.2), 2),
+                    "FY30E / (ceiling/2.0)": round(fy30[B] / (ceil_all / 2.0), 2),
+                    "ban_ratio": round(ratio, 2)})
+        s = core.groupby("state").agg(core_outlets=("outlet_id", "size"), now=(flag, "sum"), ceiling=(f"{B}_ceil", "sum"))
+        by_state.append(s.assign(brand=B, whitespace=s.ceiling - s.now, pen_now=s.now / s.core_outlets, pen_ceiling=s.ceiling / s.core_outlets))
     nat = pd.DataFrame(nat)
+    bs = pd.concat(by_state).reset_index().round(3).sort_values(["brand", "whitespace"], ascending=[True, False])
+    bs.to_csv(OUT / "ceiling_by_state.csv", index=False); nat.to_csv(OUT / "national_ceiling.csv", index=False)
 
-    # backtest: ALP adds since Nov 6 by county
-    adds = pd.read_csv(sorted(glob.glob(str(DATA / "locator/alp/adds_vs_nov6_*.csv")))[-1], dtype=str)
-    adds["fips"] = assign(pd.to_numeric(adds.lat, errors="coerce"), pd.to_numeric(adds.lon, errors="coerce"), geoms, fips, tree)
-    a = adds.groupby("fips").size().rename("alp_adds")
-    bt = rep.merge(a, on="fips", how="left").fillna({"alp_adds": 0})
-    bt = bt[bt.core >= 1]
-    total = bt.alp_adds.sum(); located = len(adds); unplaced = int(adds.fips.isna().sum())
-    scores = {"model: ALP whitespace": bt.alp_whitespace,
-              "model: ALP whitespace x FRE-only stores >2 mi from ALP (cross-sell)": bt.alp_whitespace * (1 + bt.fre_only_far) ** 0.5,
-              "naive: core outlets (county size)": bt.core,
-              "naive: ALP stores already there": bt.alp,
-              "random (expected)": None}
-    res = []
-    for name, s in scores.items():
-        row = {"ranking": name}
+    # ---------------- 2. outlet-level ALP backtest (Nov 6 flags only)
+    base = core[~core.outlet_id.str.startswith("NEW-")].copy()   # outlets that existed in the Nov 6 universe
+    Xb = features(base, "alp_nov", county)
+    Xb["fre_nov"] = base.fre_nov.astype(int).values; Xb["fre_in_stock_nov"] = base.fre_in_stock_nov.astype(int).values
+    g = base.groupby("chain").alp_nov.agg(["sum", "count"])
+    cs, cn = base.chain.map(g["sum"]), base.chain.map(g["count"])
+    loo = ((cs - base.alp_nov) / (cn - 1)).where(cn > 1)
+    Xb["chain_alp_rate_loo"] = loo.fillna(base.alp_nov.mean()).values
+    Xb["chain_alp_rate_known"] = loo.notna().astype(int).values
+    cty_alp = base.groupby("county_fips").alp_nov.transform("sum"); cty_n = base.groupby("county_fips").alp_nov.transform("size")
+    Xb["county_alp_pen_loo"] = ((cty_alp - base.alp_nov) / (cty_n - 1).clip(lower=1)).fillna(base.alp_nov.mean()).values
+    Xb["ban"] = base.ban.astype(int).values
+    Xb = Xb.fillna(Xb.median())
+    yb = base.alp_nov.astype(int)
+    pm = LogisticRegression(max_iter=3000, C=1.0).fit(Xb, yb)
+    coef_rows += [{"model": "backtest_ALP_propensity", "feature": f, "coef": round(c, 3)} for f, c in zip(Xb.columns, pm.coef_[0])]
+    cand = ~base.alp_nov.values
+    sc = pd.DataFrame({"p": pm.predict_proba(Xb[cand])[:, 1], "added": base.alp_added_since_nov6.values[cand],
+                       "ceiling_p": base.loc[cand, "ALP_ceil"].values if "ALP_ceil" in base else np.nan})
+    n_add = int(sc.added.sum()); outside = int(core.outlet_id.str.startswith("NEW-ALP").sum())
+    rows = []
+    for name, col in [("propensity model (Nov 6 data)", "p")]:
+        r = sc.sort_values(col, ascending=False).reset_index(drop=True)
+        row = {"score": name, "candidates": len(r), "adds_among_candidates": n_add}
         for q in (0.10, 0.25):
-            if s is None:
-                row[f"share_of_adds_top{int(q*100)}%"] = q
-            else:
-                top = bt.loc[s.rank(ascending=False, method="first") <= q * len(bt)]
-                row[f"share_of_adds_top{int(q*100)}%"] = round(top.alp_adds.sum() / total, 3)
-        res.append(row)
-    res = pd.DataFrame(res)
-    res.to_csv(OUT / "backtest.csv", index=False)
-    nat.to_csv(OUT / "national_ceiling.csv", index=False)
+            k = int(q * len(r)); row[f"share_of_adds_top{int(q*100)}%"] = round(r.added[:k].sum() / n_add, 3)
+            row[f"lift_top{int(q*100)}%"] = round(r.added[:k].sum() / n_add / q, 1)
+        rows.append(row)
+    rows.append({"score": "random", "candidates": len(sc), "adds_among_candidates": n_add,
+                 "share_of_adds_top10%": 0.10, "lift_top10%": 1.0, "share_of_adds_top25%": 0.25, "lift_top25%": 1.0})
+    bt = pd.DataFrame(rows)
+    bt["note"] = (f"target = un-carried Nov 6 outlets that gained ALP; new ALP ids at outlets already carrying ALP are "
+                  f"re-listings and excluded; {outside} ALP stores with no Nov 6 outlet cannot be scored")
+    bt.to_csv(OUT / "backtest_outlet.csv", index=False)
+    pd.DataFrame(coef_rows).to_csv(OUT / "coefficients.csv", index=False)
 
-    note = f"""# Store saturation model - method note
-County-level model of how far FRE and ALP store counts can grow. Penetration is a brand's core-channel stores divided by
-core outlets (convenience/gas + tobacco/vape, Overture universe, Nov 6 2026). We fit logit penetration by weighted least
-squares on counties with at least {MIN_CORE} core outlets in the most-penetrated states ({', '.join(mature)}), using outlet
-density per square mile, outlets per capita and log population, then predict a ceiling for every county (never below its
-current level). Flavor-ban states ({', '.join(sorted(bans))}) get the brand's observed ban/non-ban penetration ratio
-(FRE {coefs['fre_ban_ratio']:.2f}, ALP {coefs['alp_ban_ratio']:.2f}). Whitespace is ceiling x outlets minus current stores.
-Non-core listings (drug, grocery, liquor; mostly Walgreens for FRE) are held at Nov 6 levels. Outlet-level chain flags were
-not in the shared data, so chain share is not a feature. Backtest: fit on Nov 6 only, ranked {len(bt):,} counties by
-predicted ALP whitespace, and checked where the {int(total):,} ALP stores added since Nov 6 landed ({unplaced} could not be
-placed in a county). Caveats: the ceiling assumes other states can reach mature-state penetration at equal density;
-the Overture universe misses ~29% of TPB stores, which were added back as outlets; three weeks of adds is a short test.
+    # ---------------- 3. chain whitespace (30 largest chains, all channels, today's flags)
+    ch = u[u.chain.notna()].groupby("chain").agg(outlets=("outlet_id", "size"), channel=("channel", lambda s: s.mode().iat[0]),
+            fre=("fre_now", "sum"), fre_in_stock=("fre_in_stock_now", "sum"), alp=("alp_now", "sum"),
+            alp_ws_in_fre_stores=("outlet_id", lambda s: int((u.loc[s.index, "fre_now"] & ~u.loc[s.index, "alp_now"]).sum())))
+    top = ch.sort_values("outlets", ascending=False).head(30).copy()
+    top["fre_pen"] = (top.fre / top.outlets).round(3); top["alp_pen"] = (top.alp / top.outlets).round(3)
+    top["alp_share_of_fre_stores"] = (top.alp / top.fre.where(top.fre > 0)).round(3)
+    top["carries_fre"] = top.fre >= 10
+    top = top.sort_values(["carries_fre", "alp_ws_in_fre_stores"], ascending=[False, False])
+    top.to_csv(WS / "chain_whitespace.csv")
+
+    note = f"""# Saturation model (outlet level) - method note
+Data: Nov 6 2026 outlet universe (447,234 outlets; 236,412 core = convenience/gas + tobacco/vape), FRE/ALP flags updated
+to the Nov 28 locator ({st['fre_new_since_nov6']:,} FRE and {st['alp_new_since_nov6']:,} ALP stores added since Nov 6; those
+not matching an outlet are added as new core outlets). Ceiling: logistic model of whether a core outlet carries the brand,
+fit on mature states ({', '.join(mature)}) with outlet channel, chain size, county density / outlets per capita /
+population / chain share / tobacco-vape share, and distance to the nearest brand store (set to the mature-state median when
+predicting, i.e. "if covered like a mature state"). County ceiling = sum of outlet probabilities (expected carriers at maturity), floored at the county's current stores. Flavor-ban states
+({', '.join(sorted(bans))}) are scaled by the observed ban/non-ban ratio. Non-core channels are held at today's stores.
+The model's FY30E store rows are on a Nielsen basis; locator/Nielsen was 1.19x for ALP in Q2'26 and ~2x for FRE in Nov,
+so ceilings are also shown divided by 1.2 and 2.0. Backtest: a propensity model fit on Nov 6 flags only (adds outlet-level
+FRE presence/in-stock, the chain's ALP rate elsewhere and county ALP penetration, both leave-one-out) scores every
+un-carried Nov 6 core outlet; we report the share of actual ALP adds since Nov 6 in the top 10% / 25% of scores. No
+parameters were chosen by looking at the test. Caveats: 3 weeks of adds; locator listings are not sales; ~29% of TPB
+stores were missing from Overture and were imputed (channel/geo); chain names come from Overture and are not cleaned.
 """
     (OUT / "method_note.md").write_text(note)
-    pd.set_option("display.width", 220)
-    print("Mature states used for the fit:", mature)
-    print("\nNational ceiling vs today vs model FY30E:\n", nat.T.to_string(header=False))
-    print("\nTop 12 states by TPB whitespace:\n", pd.read_csv(OUT / "whitespace_by_state.csv").head(12).to_string(index=False))
-    print(f"\nBacktest ({int(total)} ALP adds since Nov 6 placed in counties, {unplaced} unplaced, {len(bt)} counties):\n", res.to_string(index=False))
-    print("\n" + note)
+    pd.set_option("display.width", 250)
+    print("Mature states:", mature)
+    print("\n== National ceiling\n", nat.set_index("brand").T.to_string())
+    print("\n== Top states by whitespace\n", bs.groupby("brand").head(8)[["brand", "state", "core_outlets", "now", "ceiling", "whitespace", "pen_now", "pen_ceiling"]].to_string(index=False))
+    print("\n== Outlet-level backtest (ALP adds since Nov 6)\n", bt.to_string(index=False))
+    print("\n== Chain whitespace (30 largest chains)\n", top[["channel", "outlets", "fre", "fre_in_stock", "alp", "fre_pen", "alp_pen", "alp_share_of_fre_stores", "alp_ws_in_fre_stores"]].to_string())
+    print("\n== Coefficients\n", pd.DataFrame(coef_rows).to_string(index=False))
 
 if __name__ == "__main__":
     main()

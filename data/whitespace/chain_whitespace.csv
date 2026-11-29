@@ -1,0 +1,31 @@
+chain,outlets,channel,fre,fre_in_stock,alp,alp_ws_in_fre_stores,fre_pen,alp_pen,alp_share_of_fre_stores,carries_fre
+Walgreens,7987,drug,4576,2679,3,4574,0.573,0.0,0.001,True
+Circle K,8049,convenience_gas,3939,3147,1346,2911,0.489,0.167,0.342,True
+CASEY'S,1779,convenience_gas,1779,1203,1,1778,1.0,0.001,0.001,True
+Shell,9592,convenience_gas,2611,1826,1402,1510,0.272,0.146,0.537,True
+7-Eleven,10932,convenience_gas,1322,350,153,1223,0.121,0.014,0.116,True
+QuikTrip,1307,convenience_gas,1069,1001,1,1068,0.818,0.001,0.001,True
+bp,7210,convenience_gas,1551,1077,827,927,0.215,0.115,0.533,True
+Chevron,6979,convenience_gas,1564,1111,911,843,0.224,0.131,0.582,True
+Marathon,4449,convenience_gas,1350,1002,694,820,0.303,0.156,0.514,True
+Sunoco,4765,convenience_gas,1104,708,547,698,0.232,0.115,0.495,True
+Exxon,3924,convenience_gas,1002,687,535,588,0.255,0.136,0.534,True
+Wawa,1464,convenience_gas,549,333,4,547,0.375,0.003,0.007,True
+Mobil,3592,convenience_gas,812,553,480,490,0.226,0.134,0.591,True
+Valero,2693,convenience_gas,733,526,381,420,0.272,0.141,0.52,True
+Phillips 66,2276,convenience_gas,425,289,169,286,0.187,0.074,0.398,True
+76,1883,convenience_gas,404,241,175,255,0.215,0.093,0.433,True
+Texaco,1756,convenience_gas,362,264,217,192,0.206,0.124,0.599,True
+Conoco,1624,convenience_gas,316,209,163,179,0.195,0.1,0.516,True
+Citgo,1463,convenience_gas,290,208,178,166,0.198,0.122,0.614,True
+Murphy USA,1716,convenience_gas,158,50,2,158,0.092,0.001,0.013,True
+Sinclair,1527,convenience_gas,255,157,142,143,0.167,0.093,0.557,True
+ampm,1326,convenience_gas,128,62,32,103,0.097,0.024,0.25,True
+Speedway,3200,convenience_gas,62,28,23,53,0.019,0.007,0.371,True
+Dollar General,22987,dollar_discount,51,35,32,32,0.002,0.001,0.627,True
+Save A Lot,1480,grocery,32,19,6,26,0.022,0.004,0.188,True
+Family Dollar,10000,dollar_discount,30,12,14,23,0.003,0.001,0.467,True
+Walmart,5555,dollar_discount,10,4,171,5,0.002,0.031,17.1,True
+Kroger,1854,grocery,9,2,5,6,0.005,0.003,0.556,False
+Big Lots,1652,dollar_discount,5,3,3,5,0.003,0.002,0.6,False
+Publix,1685,grocery,7,5,4,3,0.004,0.002,0.571,False

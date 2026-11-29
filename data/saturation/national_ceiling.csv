@@ -1,3 +1,3 @@
-brand,core_stores_nov6,core_ceiling,core_whitespace,noncore_listings_nov6,all_channel_ceiling,listings_today,model_FY30E,FY30E_vs_ceiling,today_vs_ceiling
-FRE,62056,91751,29695,11957,103708,77429,135843,1.31,0.75
-ALP,26462,42903,16441,3034,45937,30962,88776,1.93,0.67
+brand,core_stores_today,core_ceiling,core_pen_today,core_pen_ceiling,noncore_stores_today (held),ceiling_all_channels,stores_today (outlets carrying),today_vs_ceiling,ceiling / 1.2 (Nielsen basis),ceiling / 2.0 (Nielsen basis),model_FY30E (Nielsen basis),FY30E / (ceiling/1.2),FY30E / (ceiling/2.0),ban_ratio
+FRE,63209,93753,0.267,0.396,12080,105833,75289,0.71,88194,52916,135843,1.54,2.57,0.8
+ALP,26673,45464,0.113,0.192,3033,48497,29706,0.61,40414,24248,88776,2.2,3.66,0.47
