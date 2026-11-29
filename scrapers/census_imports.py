@@ -42,6 +42,23 @@ def pull(start="2022-01"):
         df[c] = pd.to_numeric(df[c], errors="coerce")
     return df
 
+STATE = DATA / "census" / "last_month_seen.txt"
+
+def check_new_month(m):
+    """Print when Census has published a month we have not seen before; remember the latest month."""
+    latest = m.dropna(subset=["GEN_VAL_MO"]).time.max()
+    prev = STATE.read_text().strip() if STATE.exists() else None
+    if prev is None:
+        print(f"Latest Census month with India data: {latest} (first run; baseline stored)")
+    elif latest > prev:
+        new = sorted(t for t in m.dropna(subset=["GEN_VAL_MO"]).time.unique() if t > prev)
+        print("=" * 70 + f"\nNEW CENSUS DATA: {', '.join(new)} now available (last seen {prev}). "
+              "Update the nowcast log (data/census/nowcast_log.csv).\n" + "=" * 70)
+    else:
+        print(f"No new Census month: latest is still {latest}.")
+    STATE.parent.mkdir(parents=True, exist_ok=True); STATE.write_text(latest)
+    return latest
+
 def main():
     df = pull()
     # Census returns per-country rows; country code '-' or blank can be totals depending on query.
@@ -52,6 +69,7 @@ def main():
     m["kg"] = m.GEN_QY1_MO
     m["cans_m"] = m.kg * 1000 / GRAMS_PER_CAN / 1e6
     m.sort_values("time").to_csv(out_path("census", f"monthly_{TODAY}"), index=False)
+    check_new_month(m)
 
     m["quarter"] = pd.PeriodIndex(pd.to_datetime(m["time"]), freq="Q").astype(str)
     q = m.groupby("quarter").agg(months=("time", "count"), value=("GEN_VAL_MO", "sum"),

@@ -1,0 +1,2 @@
+log_date,quarter,latest_census_month,months_of_q4_data,method,runrate_cans_m,ratio_q3,ratio_avg_q2_q3,nowcast_a_q3_ratio_musd,nowcast_b_avg_q2q3_ratio_musd,guidance_low_musd,guidance_high_musd,a_vs_guidance,b_vs_guidance
+2026-11-29,2026Q4,2026-09,0,run-rate: Q4 India 2404.91 cans = Q3 total; net sales/can $3.00,21.305,1.1641,1.1891,74.4,76.0,65.0,75.0,inside,above
