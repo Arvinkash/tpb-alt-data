@@ -21,7 +21,7 @@ cp .env.example .env                                     # add your keys
 | `wayback fre` / `alp` | once | presets for the locator endpoints; web.archive.org must be reachable |
 | `shopify_feed` | weekly | nothing (adds an `is_pouch` flag to separate pouches from merch/rewards items) |
 | `review_counts` | biweekly | run `shopify_feed` first; flavor pages are read from its latest snapshot |
-| `per_variant_reviews` | monthly | nothing for FRE (Yotpo); ALP endpoint not found yet |
+| `per_variant_reviews` | monthly | nothing (FRE: Yotpo; ALP: Loox widget, ~2.5 h because Loox is slow; resumes from cache) |
 | `jobs` | weekly | nothing (ClearCompany feed, tenant `tpbi`) |
 | `trends` | monthly | run from a home/campus network; Google 429s cloud and CI IPs |
 | `reddit_mentions` | weekly/monthly | free Reddit script app keys |
@@ -39,7 +39,7 @@ Not scripted on purpose:
 
 ## Status (2026-11-28)
 Working: shopify_feed, review_counts, fda_authorizations, census_imports, fre_locator, per_variant_reviews (FRE),
-jobs, haypp_reviews, trends (local only). Blocked: ALP reviews (alppouch.com bot challenge; Loox endpoint needed),
+jobs, haypp_reviews, trends (local only). ALP reviews come from loox.io, so alppouch.com is not requested,
 wayback (archive.org unreachable from the cloud environment used for testing), sentiment/reddit (not set up).
 `common.get` raises `BlockedError` if a site serves a bot-challenge page. Back off; don't bypass.
 Haypp sites show a client-side soft age gate; scrapers only read what the server returns to all visitors.
