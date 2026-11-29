@@ -1,0 +1,11 @@
+brand,quarter,locator_avg,locator_readings,fre_in_stock_avg,nielsen_avg,locator_to_nielsen
+ALP,Q3'25,,0,,1116.0,
+ALP,Q4'25,,0,,1853.0,
+ALP,Q1'26,4650.0,1,,3027.0,1.54
+ALP,Q2'26,8893.0,13,,7484.0,1.19
+ALP,Q4'26,30229.0,2,,,
+FRE,Q3'25,,0,,17744.0,
+FRE,Q4'25,,0,,21649.0,
+FRE,Q1'26,,0,,24987.0,
+FRE,Q2'26,,0,,28946.0,
+FRE,Q4'26,75721.0,2,49157.0,,

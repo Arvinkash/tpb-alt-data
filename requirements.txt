@@ -6,3 +6,6 @@ praw>=7.7
 anthropic>=0.40
 python-dotenv>=1.0
 mapbox-vector-tile>=2.0
+shapely>=2.0
+pyshp>=2.3
+openpyxl>=3.1

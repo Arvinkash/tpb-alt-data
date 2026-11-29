@@ -1,0 +1,6 @@
+ranking,share_of_adds_top10%,share_of_adds_top25%
+model: ALP whitespace,0.191,0.301
+model: ALP whitespace x FRE-only stores >2 mi from ALP (cross-sell),0.191,0.323
+naive: core outlets (county size),0.586,0.828
+naive: ALP stores already there,0.68,0.87
+random (expected),0.1,0.25

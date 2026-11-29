@@ -1,0 +1,7 @@
+month,brand,listings,fre_in_stock,source,date
+2026-03,ALP,4650,,ALP website locator via Needham (model Store Data Raw),2026-03-29
+2026-04,ALP,4950,,ALP website locator via Needham (model Store Data Raw),2026-04-26
+2026-05,ALP,10500,,ALP website locator via Needham (model Store Data Raw),2026-05-31
+2026-06,ALP,16454,,ALP website locator via Needham (model Store Data Raw),2026-06-28
+2026-11,ALP,30962,,our scrape (raw),2026-11-28
+2026-11,FRE,77429,48947.0,our scrape (raw),2026-11-28
