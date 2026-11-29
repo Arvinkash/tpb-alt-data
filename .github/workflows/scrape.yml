@@ -1,9 +1,6 @@
 name: scrape
+# Manual runs only: Actions tab -> scrape -> Run workflow. Nothing runs on a schedule.
 on:
-  schedule:
-    - cron: "0 12 * * 1"     # weekly, Monday 12:00 UTC
-    - cron: "0 12 1,15 * *"  # biweekly (1st and 15th)
-    - cron: "0 12 8 * *"     # monthly (8th, after Census releases)
   workflow_dispatch:
     inputs:
       which:
@@ -22,18 +19,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -r requirements.txt
-      - name: pick schedule
-        run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            echo "WHICH=${{ inputs.which }}" >> $GITHUB_ENV
-          else
-            case "${{ github.event.schedule }}" in
-              "0 12 * * 1") echo "WHICH=weekly" >> $GITHUB_ENV ;;
-              "0 12 1,15 * *") echo "WHICH=biweekly" >> $GITHUB_ENV ;;
-              *) echo "WHICH=monthly" >> $GITHUB_ENV ;;
-            esac
-          fi
-      - run: python run_all.py $WHICH
+      - run: python run_all.py ${{ inputs.which }}
         env:
           # trends: Google rate-limits Actions IPs, run it locally. reddit: no keys yet.
           SKIP_MODULES: scrapers.trends,scrapers.reddit_mentions
@@ -43,5 +29,5 @@ jobs:
         if: always()
         run: |
           git config user.name "scraper-bot"; git config user.email "bot@users.noreply.github.com"
-          git add data && git commit -m "data $(date -u +%F) ($WHICH)" || echo "nothing new"
+          git add data && git commit -m "data $(date -u +%F) (${{ inputs.which }})" || echo "nothing new"
           git push

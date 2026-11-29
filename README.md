@@ -28,7 +28,7 @@ cp .env.example .env                                     # add your keys
 | `fda_authorizations` | monthly | nothing; reads FDA's *Nicotine Pouch Products Authorized* page |
 | `sentiment <csv>` | ad hoc | Anthropic API key; CSV with `brand,text` |
 
-Run any one: `python -m scrapers.census_imports`. Run a schedule: `python run_all.py monthly`.
+Run any one: `python -m scrapers.census_imports`. Run a set by hand: `python run_all.py monthly`.
 
 Not scripted on purpose:
 - Haypp re-scrape: use the team's existing `haypp_reviews.py`.
@@ -44,9 +44,12 @@ wayback (archive.org unreachable from the cloud environment used for testing), s
 `common.get` raises `BlockedError` if a site serves a bot-challenge page. Back off; don't bypass.
 Haypp sites show a client-side soft age gate; scrapers only read what the server returns to all visitors.
 
-## Automation
-Push to a private GitHub repo, add keys as repository secrets, and `.github/workflows/scrape.yml`
-runs the weekly/biweekly/monthly sets and commits the data. `trends` and `reddit_mentions` are skipped on Actions (`SKIP_MODULES`); run trends locally. Manual runs (`workflow_dispatch`) default to `all` sets.
+## Running
+All scrapes are run manually; nothing is scheduled.
+- Locally: `python -m scrapers.<name>` for one source, or `python run_all.py weekly|biweekly|monthly|all` for a set.
+- On GitHub (optional): Actions tab -> **scrape** -> **Run workflow**, choose a set. Needs the `CENSUS_API_KEY`
+  repository secret; `trends` and `reddit_mentions` are skipped there. The run commits new data back to the repo.
+The Cadence column in the table above is a suggested rhythm for manual runs, not a schedule.
 
 ## Ground rules
 Check each site's terms and robots.txt, keep the polite delays in `common.py`, never log in or bypass
