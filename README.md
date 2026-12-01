@@ -58,3 +58,7 @@ age gates, and don't store reviewer personal data.
 ## Packaging (alt data package)
 
 `python -m scrapers.package_alt_data` writes `outputs/<date>/` (gitignored): a zip of everything in `data/` with a README manifest, `TPB_Alt_Data_Synthesis_<date>.xlsx`, `TPB_Alt_Data_Comparison_<date>.xlsx` (vs the most recent earlier package and the Nov 6, 2026 baseline in `reference/alt_data`) and `metrics.json` for the next run. Formulas are recalculated with LibreOffice (`tools/xlsx_recalc`); pass `--no-recalc` to skip that.
+
+## Deck charts
+
+`python -m scrapers.charts` rebuilds `charts/*.png` (1600x900) and `charts/sources.md` from the latest files in `data/` and the model in `reference/model` (read-only). Rerun after each scrape (e.g. the December Census month or locator rerun); titles are generated from the numbers, so reread them after a rerun.

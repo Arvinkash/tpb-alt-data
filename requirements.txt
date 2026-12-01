@@ -10,3 +10,4 @@ shapely>=2.0
 pyshp>=2.3
 openpyxl>=3.1
 scikit-learn>=1.4
+matplotlib>=3.8
